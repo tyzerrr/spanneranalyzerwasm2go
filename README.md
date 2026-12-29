@@ -24,9 +24,10 @@ built from the emulator instead.
 
 | Source | Version |
 |---|---|
-| cloud-spanner-emulator | `fc811a1` (patched to drop the PostgreSQL dialect, gRPC, and google-cloud-cpp — see `patches/` in go-spanner-analyzer) |
+| cloud-spanner-emulator | `fc811a1` (patched to drop the PostgreSQL dialect, gRPC, and google-cloud-cpp, and to end two checks that never returned — see `patches/` in go-spanner-analyzer) |
 | ICU | 76.1 (data trimmed to case folding, basic normalization, and the root collation only — see `tools/icu-keep.txt`) |
-| go-spanner-analyzer (generation config) | v0.2.0 — adds `AnalyzeQuery`, so queries and DML are resolved and type-checked against the schema the DDL describes |
+| go-spanner-analyzer (generation config) | v0.3.0 |
+| wasmify | v0.8.0 (`7578e43`), which brings wasm2go v0.9.1; run with the step budget on (`WASM2GO_STEP_BUDGET=1`) |
 | wasm input | 17.4 MB → this Go output |
 
 The generation pipeline (wasmify config, patches, ICU build, wasm2go
@@ -34,36 +35,69 @@ invocation) lives in go-spanner-analyzer's `Makefile` and `tools/`. This
 repository is the pipeline's output, published on its own so consumers don't
 need Bazel, wasmify, or wasm2go to `go get` the result.
 
+### What v0.3.0 changes
+
+- `AnalyzeQuery` without any DDL no longer spins on a query that names an
+  unknown type. The query is now analyzed against an empty schema
+  (`0002-add-facade.patch`).
+- `ValidateDDL` no longer spins on a row deletion policy when the foreign
+  keys of the descendant tables form a cycle. The check now visits each table
+  once (`0003-end-row-deletion-policy-check-on-cycles.patch`).
+- A running call can be stopped, see below. Counting the steps has a cost:
+  v0.2.0, which does not count them, takes about three quarters of the time
+  for the same validation.
+
+## Stopping a call
+
+The generated code counts its steps: the loops and calls it runs. The same
+calls with the same inputs take the same number of steps. `base/steps.go` has
+the methods of `*base.Module` that use the count:
+
+| Method | What it does |
+|---|---|
+| `Interrupt()` | Stops the running code within 65,536 steps, with a panic of `base.ErrInterrupted`. May be called from any goroutine. One request causes one stop; code run after it runs on |
+| `SetStepLimit(n)` | Stops the code with a panic of `base.ErrStepLimit` when it would go beyond `n` more steps; 0 removes the limit. Call it only when no code of the instance runs, or from a host function the code called |
+| `Steps()` | The number of steps taken so far. Exact under the same condition |
+
+Do not call these directly. Use `Checker` in go-spanner-analyzer: a
+`context.Context` stops a check, and `StepLimit` bounds its work. A stopped
+call leaves the instance in an unknown state, and `Checker` replaces the
+instance before it returns.
+
 ## Layout
 
 ```
 data.bin           wasm linear-memory initializer (embedded)
 alias.go           cross-package function aliases (go:linkname)
 wasm2go.go         module constructor, memory setup
-base/              runtime support shared by every part (imports, memory helpers)
+base/              runtime support shared by every part (imports, memory, WASI, step count)
 p0/ .. p11/        the converted code, split into 12 parts
 ```
 
 `base`, `p0`–`p11`, and the repository root are each a **separate Go module**,
 not just separate packages. A single Go module is capped at 500 MiB of
 source (`module source tree too large`), and the converted output here is
-about 749 MB. Splitting it was the only way to publish it as one `go get`-able
+about 600 MB. Splitting it was the only way to publish it as one `go get`-able
 unit. Dependencies run one direction only — `p0`..`p11` depend on `base`,
-and the root depends on `base` and `p11` — so there is no cycle to worry
-about when one part imports a symbol defined in another (`alias.go` re-exports
-those via `go:linkname`).
+each of `p1`..`p11` also on the part before it, and the root on `base` and
+`p11` — so there is no cycle to worry about when one part imports a symbol
+defined in another (`alias.go` re-exports those via `go:linkname`).
 
 Each converted part carries three implementations of the same functions,
 selected by Go's own build tags — nothing project-specific:
 
 | File | Build constraint | Used when |
 |---|---|---|
-| `arm64.s` / `decls_arm64.go` | `arm64` | Apple Silicon, arm64 Linux |
-| `amd64.s` / `decls_amd64.go` | `amd64 && amd64.v2` | amd64 with `GOAMD64=v2`+ |
-| `*_pure.go` | everything else | default amd64 (`GOAMD64=v1`), other CPUs |
+| `arm64.s` / `decls_arm64.go` | `arm64` | arm64 |
+| `amd64.s` / `decls_amd64.go` | `amd64` | amd64, at every `GOAMD64` level |
+| `*_pure.go` / `*_pure_1.go` | `!arm64 && !amd64` | other CPUs |
+
+`decls.go` (`amd64 || arm64`) holds what the two assembly versions share. Not
+every part has a `*_pure_1.go`. Up to v0.2.0 the amd64 assembly needed
+`GOAMD64=v2`; a default amd64 build used the portable Go.
 
 wasm2go emits hand-tuned Go assembly where it can, because it runs several
-times faster than the equivalent portable Go. The `_pure.go` files are the
+times faster than the equivalent portable Go. The `_pure` files are the
 fallback for architectures without a hand-tuned path.
 
 ## An upstream wasm2go bug found while building this
@@ -83,11 +117,27 @@ package's import path is `spanneranalyzerwasm2go`, not
 ## Regenerating
 
 This repository is not meant to be edited directly. To reproduce or update
-it, run the pipeline in go-spanner-analyzer (`make classify build headers
-bridge proto wasm go`), then split the output into nested modules under the
-500 MiB limit and re-tag each one at a matching version. See
-go-spanner-analyzer's `PROGRESS.md` for the exact sequence used to cut this
-version.
+it, work in go-spanner-analyzer, with the patches applied to the emulator and
+ICU built (`tools/build_icu_wasm.sh`):
+
+1. Build the wasm in Docker: `make classify STAGE=full`, `make build`,
+   `make headers`, `make bridge STAGE=full proto wasm`. After a change to the
+   C++ source, run `make wasm-invalidate FILES=...` before `make wasm`: its
+   cache does not look at the content of the sources.
+2. Generate the Go code on the host: `make go-host`, which runs
+   `tools/gen_go_host.sh` and needs `buf` and an empty output directory. It
+   takes about 14 minutes and 14 GB of memory. The script pins Go 1.26.5
+   because the translator reads the assembly output of the Go compiler and
+   cannot read the jump tables of Go 1.27 on amd64. This concerns the
+   generation only; the modules here declare `go 1.25`.
+3. Split the output into the nested modules:
+   `python3 tools/split_bundle.py build/wasm2go-host/internal/wasm2go <this repository> <version>`.
+   It replaces the generated files, writes each `go.mod`, stops if a module is
+   over the 500 MiB limit, and prints the tags in the order to create them
+   (dependencies first).
+
+The settings and the reasons for them are in `tools/gen_go_host.sh`; the log
+of each version is in go-spanner-analyzer's `PROGRESS.md`.
 
 ## License
 

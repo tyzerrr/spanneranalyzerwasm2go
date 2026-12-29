@@ -11,20 +11,28 @@ import (
 )
 
 func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, reserveBytes int) *base.Module {
-	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env}
+	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env, StepsShared: &base.StepBudget{}}
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	__memcap := reserveBytes
 	if __memcap < 39518208 {
 		__memcap = 39518208
 	}
-	m.Memory = make([]byte, 39518208, __memcap)
 	m.MemMu = &sync.Mutex{}
 	m.MemSize = &atomic.Uint64{}
 	m.Threads = &base.ThreadPool{}
+	m.MaxMem = 4294967296
+	m.Memory = base.InitLinearMemory(m, uint64(39518208), uint64(__memcap))
 	m.MemSize.Store(39518208)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.MaxMem = 4294967296
 	m.T0 = make([]any, 22053)
 	m.G0 = int32(33554432)
+	initElemImports_0(m)
+	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
@@ -66,10 +74,6 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_10_17(m)
 	InitElemSeg_10_18(m)
 	InitElemSeg_10_19(m)
-	InitElemSeg_10_20(m)
-	InitElemSeg_10_21(m)
-	InitElemSeg_10_22(m)
-	InitElemSeg_10_23(m)
 	InitElemSeg_11_0(m)
 	InitElemSeg_11_1(m)
 	InitElemSeg_11_2(m)
@@ -119,7 +123,12 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_11_46(m)
 	InitElemSeg_11_47(m)
 	InitElemSeg_11_48(m)
-	m.DataEnd = 39387109
+	InitElemSeg_11_49(m)
+	InitElemSeg_11_50(m)
+	InitElemSeg_11_51(m)
+	InitElemSeg_11_52(m)
+	InitElemSeg_11_53(m)
+	m.DataEnd = 39387141
 	initData_0(m)
 	return m
 }
@@ -133,29 +142,42 @@ func NewWithWASI(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env 
 	return NewWithWASIReserve(wasi_snapshot_preview1, env, 49397760)
 }
 
-// New constructs a *Module using DefaultWASI() for the
-// wasi_snapshot_preview1 import. Use NewWithWASI to plug in a
-// custom implementation (sandboxed FS, captured stdout, ...).
+// New constructs a *Module using NewWASI(WASIConfig{}) for the
+// wasi_snapshot_preview1 import, which gives the guest nothing it
+// is not configured with. Use NewWithWASI to plug in another
+// configuration (NewWASI(HostWASIConfig()), ...) or implementation.
 func New(env base.EnvImports) *base.Module {
-	return NewWithWASI(base.DefaultWASI(), env)
+	return NewWithWASI(base.NewWASI(base.WASIConfig{}), env)
 }
 
 const InitialMemoryBytes = 39518208
 
 func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, memory []byte, memSize uint64) *base.Module {
-	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env}
-	m.Memory = memory
+	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env, StepsShared: &base.StepBudget{}}
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	m.MemMu = &sync.Mutex{}
 	m.MemSize = &atomic.Uint64{}
 	m.Threads = &base.ThreadPool{}
+	m.MaxMem = uint64(len(memory))
+	m.Memory = memory
 	if memSize > 4294836224 {
 		panic("wasm2go: memory size exceeds the implementation limit (4294836224 bytes)")
 	}
+	if memSize > uint64(len(memory)) {
+		panic("wasm2go: memory size exceeds the memory handed in")
+	}
+	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
 	m.MemSize.Store(memSize)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.MaxMem = uint64(len(memory))
 	m.T0 = make([]any, 22053)
 	m.G0 = int32(33554432)
+	initElemImports_0(m)
+	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
@@ -197,10 +219,6 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	InitElemSeg_10_17(m)
 	InitElemSeg_10_18(m)
 	InitElemSeg_10_19(m)
-	InitElemSeg_10_20(m)
-	InitElemSeg_10_21(m)
-	InitElemSeg_10_22(m)
-	InitElemSeg_10_23(m)
 	InitElemSeg_11_0(m)
 	InitElemSeg_11_1(m)
 	InitElemSeg_11_2(m)
@@ -250,23 +268,40 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	InitElemSeg_11_46(m)
 	InitElemSeg_11_47(m)
 	InitElemSeg_11_48(m)
-	m.DataEnd = 39387109
+	InitElemSeg_11_49(m)
+	InitElemSeg_11_50(m)
+	InitElemSeg_11_51(m)
+	InitElemSeg_11_52(m)
+	InitElemSeg_11_53(m)
+	m.DataEnd = 39387141
 	return m
 }
 func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, memory []byte, memSize uint64, globals []uint64) *base.Module {
-	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env}
-	m.Memory = memory
+	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Env: env, StepsShared: &base.StepBudget{}}
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	m.MemMu = &sync.Mutex{}
 	m.MemSize = &atomic.Uint64{}
 	m.Threads = &base.ThreadPool{}
+	m.MaxMem = uint64(len(memory))
+	m.Memory = memory
 	if memSize > 4294836224 {
 		panic("wasm2go: memory size exceeds the implementation limit (4294836224 bytes)")
 	}
+	if memSize > uint64(len(memory)) {
+		panic("wasm2go: memory size exceeds the memory handed in")
+	}
+	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
 	m.MemSize.Store(memSize)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.MaxMem = uint64(len(memory))
 	m.T0 = make([]any, 22053)
 	m.G0 = int32(33554432)
+	initElemImports_0(m)
+	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
@@ -308,10 +343,6 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_10_17(m)
 	InitElemSeg_10_18(m)
 	InitElemSeg_10_19(m)
-	InitElemSeg_10_20(m)
-	InitElemSeg_10_21(m)
-	InitElemSeg_10_22(m)
-	InitElemSeg_10_23(m)
 	InitElemSeg_11_0(m)
 	InitElemSeg_11_1(m)
 	InitElemSeg_11_2(m)
@@ -361,37 +392,104 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_11_46(m)
 	InitElemSeg_11_47(m)
 	InitElemSeg_11_48(m)
-	m.DataEnd = 39387109
+	InitElemSeg_11_49(m)
+	InitElemSeg_11_50(m)
+	InitElemSeg_11_51(m)
+	InitElemSeg_11_52(m)
+	InitElemSeg_11_53(m)
+	m.DataEnd = 39387141
 	base.RestoreGlobals(m, globals)
 	return m
 }
+func initElemImports_0(m *base.Module) {
+	m.T0[9046] = func(m *base.Module, l0 int32, l1 int32) {
+		m.Env.X_ZN9googlesql8internal19GetTopPrivateDomainENSt3__217basic_string_viewIcNS1_11char_traitsIcEEEE(m, l0, l1)
+	}
+	m.T0[9047] = func(m *base.Module, l0 int32, l1 int32) {
+		m.Env.X_ZN9googlesql8internal15GetPublicSuffixENSt3__217basic_string_viewIcNS1_11char_traitsIcEEEE(m, l0, l1)
+	}
+	m.T0[19310] = func(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+		return m.Env.X_ZN9googlesql9functions27StartsWithUtf8WithCollationERKNS_17GoogleSqlCollatorENSt3__217basic_string_viewIcNS4_11char_traitsIcEEEES8_PbPN4absl12lts_202601076StatusE(m, l0, l1, l2, l3, l4)
+	}
+	m.T0[19311] = func(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+		return m.Env.X_ZN9googlesql9functions25EndsWithUtf8WithCollationERKNS_17GoogleSqlCollatorENSt3__217basic_string_viewIcNS4_11char_traitsIcEEEES8_PbPN4absl12lts_202601076StatusE(m, l0, l1, l2, l3, l4)
+	}
+}
 func initData_0(m *base.Module) {
-	copy(m.Memory[33554432:], wasm2goData_data_bin[0:4617702])
-	copy(m.Memory[38173872:], wasm2goData_data_bin[4617702:5830939])
+	copy(m.Memory[33554432:], wasm2goData_data_bin[0:4617718])
+	copy(m.Memory[38173888:], wasm2goData_data_bin[4617718:5830971])
+}
+
+// InstallDataSegments copies the module's active data segments into
+// memory, as New does into the memory it allocates. NewWithMemory takes
+// its memory as it is: a fresh memory (all zeros, InitialMemoryBytes
+// long or more) gets the segments from here first.
+func InstallDataSegments(memory []byte) {
+	m := &base.Module{}
+	m.Memory = memory
+	initData_0(m)
 }
 func Initialize(m *base.Module) {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	Fn61(m)
 }
 func WasmAlloc(m *base.Module, l0 int32) int32 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	return Fn62(m, l0)
 }
 func WasmFree(m *base.Module, l0 int32) {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	Fn63(m, l0)
 }
 func WasmifyGetTypeName(m *base.Module, l0 int32, l1 int32) int64 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	return Fn87(m, l0, l1)
 }
 func WasmInit(m *base.Module) int32 {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	return Fn89(m)
 }
 func WasmShutdown(m *base.Module) {
+	defer func(old bool) {
+		base.SetPanicOnFault(old)
+		if r := recover(); r != nil {
+			panic(base.MemoryAccessTrap(m, r))
+		}
+	}(base.SetPanicOnFault(true))
 	Fn90(m)
 }
 func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
+	defer base.SetPanicOnFault(base.SetPanicOnFault(true))
 	savedG0 := m.G0
 	defer func() {
 		r := recover()
 		if r != nil {
+			r = base.MemoryAccessTrap(m, r)
 			m.G0 = savedG0
 			if trapErr, trapIsErr := r.(error); trapIsErr {
 				err = fmt.Errorf("wasm trap: %w", trapErr)
@@ -404,10 +502,12 @@ func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
 	return
 }
 func Inv_0_1(m *base.Module, l0, l1 int32) (packed int64, err error) {
+	defer base.SetPanicOnFault(base.SetPanicOnFault(true))
 	savedG0 := m.G0
 	defer func() {
 		r := recover()
 		if r != nil {
+			r = base.MemoryAccessTrap(m, r)
 			m.G0 = savedG0
 			if trapErr, trapIsErr := r.(error); trapIsErr {
 				err = fmt.Errorf("wasm trap: %w", trapErr)
@@ -420,10 +520,12 @@ func Inv_0_1(m *base.Module, l0, l1 int32) (packed int64, err error) {
 	return
 }
 func Inv_0_2(m *base.Module, l0, l1 int32) (packed int64, err error) {
+	defer base.SetPanicOnFault(base.SetPanicOnFault(true))
 	savedG0 := m.G0
 	defer func() {
 		r := recover()
 		if r != nil {
+			r = base.MemoryAccessTrap(m, r)
 			m.G0 = savedG0
 			if trapErr, trapIsErr := r.(error); trapIsErr {
 				err = fmt.Errorf("wasm trap: %w", trapErr)
@@ -435,8 +537,34 @@ func Inv_0_2(m *base.Module, l0, l1 int32) (packed int64, err error) {
 	packed = Fn86(m, l0, l1)
 	return
 }
+
+// Memory returns the linear memory. A memory in a guarded reservation
+// (on 64-bit linux and darwin) lives outside the Go heap, so
+// the slice is valid only while m is reachable and its memory has
+// not been released.
 func Memory(m *base.Module) []byte {
 	return m.Memory
+}
+
+// GrowMemory grows the module's linear memory by pages wasm pages (64 KiB
+// each), as memory.grow does when the guest executes it, and returns the
+// previous size in pages, or -1 when the memory cannot grow that far. It is
+// the embedder's side of memory.grow: a module that imports its memory is
+// given its size this way before it runs. It must not be called while
+// guest code runs on another goroutine, unless the memory is shared.
+func GrowMemory(m *base.Module, pages int32) int32 {
+	return base.MemoryGrow(m, pages)
+}
+
+// ReleaseMemory gives back now the address space the runtime reserved for
+// the module's linear memory (on 64-bit linux and darwin), instead of when
+// the garbage collector finds the module unreachable: a process that makes
+// modules faster than it collects them runs out of address space. Nothing
+// may run the module's code or touch its memory any more; the module is left
+// without a memory. A memory the constructor was handed stays its caller's
+// to release (UnmapMemory), and a heap memory the collector's.
+func ReleaseMemory(m *base.Module) {
+	base.ReleaseMemory(m)
 }
 
 //go:embed data.bin
