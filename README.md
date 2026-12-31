@@ -26,7 +26,7 @@ built from the emulator instead.
 |---|---|
 | cloud-spanner-emulator | `fc811a1` (patched to drop the PostgreSQL dialect, gRPC, and google-cloud-cpp, to end two checks that never returned, to look up schema nodes in hash sets, and to keep schemas between checks — see `patches/` in go-spanner-analyzer) |
 | ICU | 76.1 (data trimmed to case folding, basic normalization, and the root collation only — see `tools/icu-keep.txt`) |
-| go-spanner-analyzer (generation config) | v0.4.0 |
+| go-spanner-analyzer (generation config) | v0.4.1 |
 | wasmify | v0.8.0 (`7578e43`), which brings wasm2go v0.9.1; run with the step budget on (`WASM2GO_STEP_BUDGET=1`) |
 | wasm input | 17.4 MB → this Go output |
 
@@ -34,6 +34,24 @@ The generation pipeline (wasmify config, patches, ICU build, wasm2go
 invocation) lives in go-spanner-analyzer's `Makefile` and `tools/`. This
 repository is the pipeline's output, published on its own so consumers don't
 need Bazel, wasmify, or wasm2go to `go get` the result.
+
+### What v0.4.1 changes
+
+The error handling of GoogleSQL (`googlesql/common/errors.cc`) is linked.
+In v0.2.0 to v0.4.0 it was missing, because the build wrote it and the
+emulator's `common/errors.cc` to one object file, and its 8 functions were
+imports that do nothing. The emulator's sources are the same as in v0.4.0.
+
+| Input | v0.4.0 | v0.4.1 |
+|---|---|---|
+| Some function calls with the wrong arguments, in a query, a view or a check constraint. `SELECT MAX(Tags, 1) FROM T` on an array column, `SELECT ARRAY_CONCAT([Name], @p) FROM T` | a trap: memory access out of bounds | the emulator's error, `MAX is not defined for arguments of type ARRAY<STRING>` |
+| A correct `CREATE FUNCTION`, `AddOne(x INT64) RETURNS INT64 AS (x + 1)` | `Status accessed after move.`, and for a remote function an error with no message | accepted |
+| An unknown named argument to `GENERATE_DATE_ARRAY`, `ARRAY_IS_DISTINCT`, `ARRAY_CONCAT_AGG` or `ARRAY_CONCAT` | `No matching signature …` with the signatures | the message of that function |
+
+Of 2,835 recorded checks these 27 answers change and no other. The steps
+of a check differ by 0.23% at most. The module imports 37 functions of
+`env` where it imported 45, and go-spanner-analyzer's build now fails when
+that list changes.
 
 ### What v0.4.0 changes
 

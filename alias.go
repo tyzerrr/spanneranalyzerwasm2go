@@ -5,35 +5,38 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn61 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn61
-func Fn61(*base.Module)
+//go:linkname Fn53 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn53
+func Fn53(*base.Module)
 
-//go:linkname Fn62 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn62
-func Fn62(*base.Module, int32) int32
+//go:linkname Fn54 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn54
+func Fn54(*base.Module, int32) int32
 
-//go:linkname Fn63 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn63
-func Fn63(*base.Module, int32)
+//go:linkname Fn55 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn55
+func Fn55(*base.Module, int32)
 
-//go:linkname Fn64 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn64
-func Fn64(*base.Module, int32, int32) int64
+//go:linkname Fn56 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn56
+func Fn56(*base.Module, int32, int32) int64
 
-//go:linkname Fn85 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn85
-func Fn85(*base.Module, int32, int32) int64
+//go:linkname Fn77 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn77
+func Fn77(*base.Module, int32, int32) int64
 
-//go:linkname Fn86 github.com/tyzerrr/spanneranalyzerwasm2go/p10.Fn86
-func Fn86(*base.Module, int32, int32) int64
+//go:linkname Fn78 github.com/tyzerrr/spanneranalyzerwasm2go/p10.Fn78
+func Fn78(*base.Module, int32, int32) int64
 
-//go:linkname Fn87 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn87
-func Fn87(*base.Module, int32, int32) int64
+//go:linkname Fn79 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn79
+func Fn79(*base.Module, int32, int32) int64
 
-//go:linkname Fn88 github.com/tyzerrr/spanneranalyzerwasm2go/p10.Fn88
-func Fn88(*base.Module, int32, int32) int64
+//go:linkname Fn80 github.com/tyzerrr/spanneranalyzerwasm2go/p10.Fn80
+func Fn80(*base.Module, int32, int32) int64
 
-//go:linkname Fn90 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn90
-func Fn90(*base.Module) int32
+//go:linkname Fn82 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn82
+func Fn82(*base.Module) int32
 
-//go:linkname Fn91 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn91
-func Fn91(*base.Module)
+//go:linkname Fn83 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn83
+func Fn83(*base.Module)
+
+//go:linkname InitElemSeg_0_0 github.com/tyzerrr/spanneranalyzerwasm2go/p0.InitElemSeg_0_0
+func InitElemSeg_0_0(m *base.Module)
 
 //go:linkname InitElemSeg_10_0 github.com/tyzerrr/spanneranalyzerwasm2go/p10.InitElemSeg_10_0
 func InitElemSeg_10_0(m *base.Module)
@@ -256,9 +259,6 @@ func InitElemSeg_11_9(m *base.Module)
 
 //go:linkname InitElemSeg_1_0 github.com/tyzerrr/spanneranalyzerwasm2go/p1.InitElemSeg_1_0
 func InitElemSeg_1_0(m *base.Module)
-
-//go:linkname InitElemSeg_2_0 github.com/tyzerrr/spanneranalyzerwasm2go/p2.InitElemSeg_2_0
-func InitElemSeg_2_0(m *base.Module)
 
 //go:linkname InitElemSeg_3_0 github.com/tyzerrr/spanneranalyzerwasm2go/p3.InitElemSeg_3_0
 func InitElemSeg_3_0(m *base.Module)

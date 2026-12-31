@@ -29,11 +29,11 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	m.Memory = base.InitLinearMemory(m, uint64(39518208), uint64(__memcap))
 	m.MemSize.Store(39518208)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 22063)
+	m.T0 = make([]any, 22067)
 	m.G0 = int32(33554432)
 	initElemImports_0(m)
+	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
-	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
 	InitElemSeg_4_0(m)
 	InitElemSeg_5_0(m)
@@ -126,7 +126,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_11_51(m)
 	InitElemSeg_11_52(m)
 	InitElemSeg_11_53(m)
-	m.DataEnd = 39387461
+	m.DataEnd = 39389253
 	initData_0(m)
 	return m
 }
@@ -172,11 +172,11 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
 	m.MemSize.Store(memSize)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 22063)
+	m.T0 = make([]any, 22067)
 	m.G0 = int32(33554432)
 	initElemImports_0(m)
+	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
-	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
 	InitElemSeg_4_0(m)
 	InitElemSeg_5_0(m)
@@ -269,7 +269,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	InitElemSeg_11_51(m)
 	InitElemSeg_11_52(m)
 	InitElemSeg_11_53(m)
-	m.DataEnd = 39387461
+	m.DataEnd = 39389253
 	return m
 }
 func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, memory []byte, memSize uint64, globals []uint64) *base.Module {
@@ -294,11 +294,11 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
 	m.MemSize.Store(memSize)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 22063)
+	m.T0 = make([]any, 22067)
 	m.G0 = int32(33554432)
 	initElemImports_0(m)
+	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
-	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
 	InitElemSeg_4_0(m)
 	InitElemSeg_5_0(m)
@@ -391,7 +391,7 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_11_51(m)
 	InitElemSeg_11_52(m)
 	InitElemSeg_11_53(m)
-	m.DataEnd = 39387461
+	m.DataEnd = 39389253
 	base.RestoreGlobals(m, globals)
 	return m
 }
@@ -410,8 +410,8 @@ func initElemImports_0(m *base.Module) {
 	}
 }
 func initData_0(m *base.Module) {
-	copy(m.Memory[33554432:], wasm2goData_data_bin[0:4618054])
-	copy(m.Memory[38174224:], wasm2goData_data_bin[4618054:5831291])
+	copy(m.Memory[33554432:], wasm2goData_data_bin[0:4618950])
+	copy(m.Memory[38175120:], wasm2goData_data_bin[4618950:5833083])
 }
 
 // InstallDataSegments copies the module's active data segments into
@@ -430,7 +430,7 @@ func Initialize(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn61(m)
+	Fn53(m)
 }
 func WasmAlloc(m *base.Module, l0 int32) int32 {
 	defer func(old bool) {
@@ -439,7 +439,7 @@ func WasmAlloc(m *base.Module, l0 int32) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn62(m, l0)
+	return Fn54(m, l0)
 }
 func WasmFree(m *base.Module, l0 int32) {
 	defer func(old bool) {
@@ -448,7 +448,7 @@ func WasmFree(m *base.Module, l0 int32) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn63(m, l0)
+	Fn55(m, l0)
 }
 func WasmifyGetTypeName(m *base.Module, l0 int32, l1 int32) int64 {
 	defer func(old bool) {
@@ -457,7 +457,7 @@ func WasmifyGetTypeName(m *base.Module, l0 int32, l1 int32) int64 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn88(m, l0, l1)
+	return Fn80(m, l0, l1)
 }
 func WasmInit(m *base.Module) int32 {
 	defer func(old bool) {
@@ -466,7 +466,7 @@ func WasmInit(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn90(m)
+	return Fn82(m)
 }
 func WasmShutdown(m *base.Module) {
 	defer func(old bool) {
@@ -475,7 +475,7 @@ func WasmShutdown(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn91(m)
+	Fn83(m)
 }
 func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
 	defer base.SetPanicOnFault(base.SetPanicOnFault(true))
@@ -492,7 +492,7 @@ func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
 			}
 		}
 	}()
-	packed = Fn64(m, l0, l1)
+	packed = Fn56(m, l0, l1)
 	return
 }
 func Inv_0_1(m *base.Module, l0, l1 int32) (packed int64, err error) {
@@ -510,7 +510,7 @@ func Inv_0_1(m *base.Module, l0, l1 int32) (packed int64, err error) {
 			}
 		}
 	}()
-	packed = Fn85(m, l0, l1)
+	packed = Fn77(m, l0, l1)
 	return
 }
 func Inv_0_2(m *base.Module, l0, l1 int32) (packed int64, err error) {
@@ -528,7 +528,7 @@ func Inv_0_2(m *base.Module, l0, l1 int32) (packed int64, err error) {
 			}
 		}
 	}()
-	packed = Fn86(m, l0, l1)
+	packed = Fn78(m, l0, l1)
 	return
 }
 func Inv_0_3(m *base.Module, l0, l1 int32) (packed int64, err error) {
@@ -546,7 +546,7 @@ func Inv_0_3(m *base.Module, l0, l1 int32) (packed int64, err error) {
 			}
 		}
 	}()
-	packed = Fn87(m, l0, l1)
+	packed = Fn79(m, l0, l1)
 	return
 }
 

@@ -3,5 +3,5 @@ module github.com/tyzerrr/spanneranalyzerwasm2go/p0
 go 1.25
 
 require (
-	github.com/tyzerrr/spanneranalyzerwasm2go/base v0.4.0
+	github.com/tyzerrr/spanneranalyzerwasm2go/base v0.4.1
 )
