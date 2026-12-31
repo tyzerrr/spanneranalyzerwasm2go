@@ -24,9 +24,9 @@ built from the emulator instead.
 
 | Source | Version |
 |---|---|
-| cloud-spanner-emulator | `fc811a1` (patched to drop the PostgreSQL dialect, gRPC, and google-cloud-cpp, and to end two checks that never returned — see `patches/` in go-spanner-analyzer) |
+| cloud-spanner-emulator | `fc811a1` (patched to drop the PostgreSQL dialect, gRPC, and google-cloud-cpp, to end two checks that never returned, and to look up schema nodes in hash sets — see `patches/` in go-spanner-analyzer) |
 | ICU | 76.1 (data trimmed to case folding, basic normalization, and the root collation only — see `tools/icu-keep.txt`) |
-| go-spanner-analyzer (generation config) | v0.3.0 |
+| go-spanner-analyzer (generation config) | v0.3.1 |
 | wasmify | v0.8.0 (`7578e43`), which brings wasm2go v0.9.1; run with the step budget on (`WASM2GO_STEP_BUDGET=1`) |
 | wasm input | 17.4 MB → this Go output |
 
@@ -34,6 +34,30 @@ The generation pipeline (wasmify config, patches, ICU build, wasm2go
 invocation) lives in go-spanner-analyzer's `Makefile` and `tools/`. This
 repository is the pipeline's output, published on its own so consumers don't
 need Bazel, wasmify, or wasm2go to `go get` the result.
+
+### What v0.3.1 changes
+
+`ValidateDDL` and `AnalyzeQuery` take far less work on a large schema. The
+answers are the same.
+
+For every DDL statement the emulator copies the whole schema, and for every
+node it copied it searched the list of all nodes from the start. That lookup
+is now a hash set (`0004-look-up-node-kinds-in-hash-sets.patch`). Measured on
+one core of an Apple M-series processor:
+
+| `ValidateDDL` | v0.3.0 | v0.3.1 |
+|---|---|---|
+| 50 tables of 5 columns, 1 index each | 82 million steps, 0.21 s | 18 million steps, 0.15 s |
+| 62 tables of 32 columns, 3 indexes each | 6.9 billion steps, 9.3 s | 0.33 billion steps, 2.2 s |
+| 62 tables of 102 columns, 3 indexes each | 46 billion steps, 46 s | 0.91 billion steps, 4.5 s |
+| 62 tables of 302 columns, 3 indexes each | 352 billion steps, 4 min 44 s | 2.6 billion steps, 13 s |
+| 250 tables of 32 columns, no index | 27 billion steps, 29 s | 0.65 billion steps, 3.2 s |
+
+A small query takes what it took: 0.6 million steps, 6 ms.
+
+The steps that are left are heavier: v0.3.1 runs 0.13 to 0.21 billion of them
+per second on that core, where v0.3.0 ran 0.4 to 1.2 billion. A step limit
+chosen for v0.3.0 is far too generous now.
 
 ### What v0.3.0 changes
 

@@ -205,7 +205,7 @@ func Fn281(*base.Module, int32, int32) int32
 //go:linkname Fn283 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn283
 func Fn283(*base.Module, int32) int32
 
-//go:linkname Fn286 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn286
+//go:linkname Fn286 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn286
 func Fn286(*base.Module, int32, int32) int32
 
 //go:linkname Fn292 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn292
@@ -631,6 +631,9 @@ func Fn900(*base.Module, int32, int32)
 //go:linkname Fn916 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn916
 func Fn916(*base.Module, int32, int32)
 
+//go:linkname Fn932 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn932
+func Fn932(*base.Module, int32, int32) int32
+
 //go:linkname Fn933 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn933
 func Fn933(*base.Module, int32, int32, int32, int32)
 
@@ -928,7 +931,7 @@ func Fn1659(*base.Module, int32, int32) int32
 //go:linkname Fn1660 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn1660
 func Fn1660(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn1661 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn1661
+//go:linkname Fn1661 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn1661
 func Fn1661(*base.Module, int32, int32)
 
 //go:linkname Fn1662 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn1662
@@ -2053,77 +2056,77 @@ func Fn4192(*base.Module, int32)
 //go:linkname Fn4228 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4228
 func Fn4228(*base.Module, int32, int32)
 
-//go:linkname Fn4243 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn4243
-func Fn4243(*base.Module, int32, int32) int32
+//go:linkname Fn4240 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn4240
+func Fn4240(*base.Module, int32, int32) int32
 
-//go:linkname Fn4249 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn4249
-func Fn4249(*base.Module, int32, int32)
+//go:linkname Fn4246 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn4246
+func Fn4246(*base.Module, int32, int32)
 
-//go:linkname Fn4254 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn4254
-func Fn4254(*base.Module, int32) int32
+//go:linkname Fn4251 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn4251
+func Fn4251(*base.Module, int32) int32
 
-//go:linkname Fn4255 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4255
-func Fn4255(*base.Module, int32) int32
+//go:linkname Fn4252 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4252
+func Fn4252(*base.Module, int32) int32
 
-//go:linkname Fn4256 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4256
-func Fn4256(*base.Module, int32) int32
+//go:linkname Fn4253 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4253
+func Fn4253(*base.Module, int32) int32
 
-//go:linkname Fn4271 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4271
-func Fn4271(*base.Module, int32) int32
+//go:linkname Fn4268 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4268
+func Fn4268(*base.Module, int32) int32
 
-//go:linkname Fn4287 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4287
-func Fn4287(*base.Module, int32)
+//go:linkname Fn4284 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4284
+func Fn4284(*base.Module, int32)
 
-//go:linkname Fn4291 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4291
-func Fn4291(*base.Module, int32) int32
+//go:linkname Fn4288 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4288
+func Fn4288(*base.Module, int32) int32
 
-//go:linkname Fn4292 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4292
-func Fn4292(*base.Module, int32, int32, int32)
+//go:linkname Fn4289 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4289
+func Fn4289(*base.Module, int32, int32, int32)
 
-//go:linkname Fn4293 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4293
-func Fn4293(*base.Module, int32, int32) int32
+//go:linkname Fn4290 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4290
+func Fn4290(*base.Module, int32, int32) int32
 
-//go:linkname Fn4297 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4297
-func Fn4297(*base.Module, int32) int32
+//go:linkname Fn4294 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4294
+func Fn4294(*base.Module, int32) int32
 
-//go:linkname Fn4298 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4298
-func Fn4298(*base.Module, int32) int32
+//go:linkname Fn4295 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4295
+func Fn4295(*base.Module, int32) int32
 
-//go:linkname Fn4300 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4300
-func Fn4300(*base.Module, int32, int32, int32)
+//go:linkname Fn4297 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4297
+func Fn4297(*base.Module, int32, int32, int32)
 
-//go:linkname Fn4301 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn4301
-func Fn4301(*base.Module, int32, int32)
+//go:linkname Fn4298 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn4298
+func Fn4298(*base.Module, int32, int32)
+
+//go:linkname Fn4305 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4305
+func Fn4305(*base.Module, int32) int32
+
+//go:linkname Fn4306 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4306
+func Fn4306(*base.Module, int32, int32, int32)
+
+//go:linkname Fn4307 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4307
+func Fn4307(*base.Module, int32, int32) int32
 
 //go:linkname Fn4308 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4308
-func Fn4308(*base.Module, int32) int32
+func Fn4308(*base.Module, int32, int32) int32
 
-//go:linkname Fn4309 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4309
-func Fn4309(*base.Module, int32, int32, int32)
+//go:linkname Fn4318 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4318
+func Fn4318(*base.Module, int32, int32, int32)
 
-//go:linkname Fn4310 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4310
-func Fn4310(*base.Module, int32, int32) int32
+//go:linkname Fn4322 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4322
+func Fn4322(*base.Module, int32)
 
-//go:linkname Fn4311 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4311
-func Fn4311(*base.Module, int32, int32) int32
+//go:linkname Fn4324 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4324
+func Fn4324(*base.Module, int32, int32)
 
-//go:linkname Fn4321 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4321
-func Fn4321(*base.Module, int32, int32, int32)
+//go:linkname Fn4331 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4331
+func Fn4331(*base.Module, int32) int32
 
-//go:linkname Fn4325 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4325
-func Fn4325(*base.Module, int32)
+//go:linkname Fn4332 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4332
+func Fn4332(*base.Module, int32, int32, int32)
 
-//go:linkname Fn4327 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn4327
-func Fn4327(*base.Module, int32, int32)
-
-//go:linkname Fn4334 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4334
-func Fn4334(*base.Module, int32) int32
-
-//go:linkname Fn4335 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4335
-func Fn4335(*base.Module, int32, int32, int32)
-
-//go:linkname Fn4391 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4391
-func Fn4391(*base.Module, int32) int32
+//go:linkname Fn4388 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4388
+func Fn4388(*base.Module, int32) int32
 
 //go:linkname Fn4434 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn4434
 func Fn4434(*base.Module, int32) int32
@@ -2806,596 +2809,599 @@ func Fn5980(*base.Module, int32, int32, int32) int32
 //go:linkname Fn5982 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn5982
 func Fn5982(*base.Module, int32, int32) int32
 
+//go:linkname Fn6009 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6009
+func Fn6009(*base.Module, int32, int32, int32, int32, int32)
+
 //go:linkname Fn6011 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6011
-func Fn6011(*base.Module, int32, int32, int32, int32, int32)
+func Fn6011(*base.Module, int32) int32
+
+//go:linkname Fn6012 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6012
+func Fn6012(*base.Module, int32) int32
 
 //go:linkname Fn6013 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6013
 func Fn6013(*base.Module, int32) int32
 
 //go:linkname Fn6014 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6014
-func Fn6014(*base.Module, int32) int32
+func Fn6014(*base.Module, int64) int32
 
-//go:linkname Fn6015 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6015
-func Fn6015(*base.Module, int32) int32
+//go:linkname Fn6015 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6015
+func Fn6015(*base.Module, int64) int32
 
-//go:linkname Fn6016 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6016
-func Fn6016(*base.Module, int64) int32
+//go:linkname Fn6019 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6019
+func Fn6019(*base.Module, int64, int32, int32)
 
-//go:linkname Fn6017 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6017
-func Fn6017(*base.Module, int64) int32
+//go:linkname Fn6021 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6021
+func Fn6021(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn6021 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6021
-func Fn6021(*base.Module, int64, int32, int32)
-
-//go:linkname Fn6023 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6023
-func Fn6023(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn6024 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6024
+func Fn6024(*base.Module, int32, int32, int32) int32
 
 //go:linkname Fn6026 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6026
 func Fn6026(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn6028 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6028
-func Fn6028(*base.Module, int32, int32, int32) int32
+//go:linkname Fn6029 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6029
+func Fn6029(*base.Module)
 
-//go:linkname Fn6031 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6031
-func Fn6031(*base.Module)
+//go:linkname Fn6033 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn6033
+func Fn6033(*base.Module, int32)
 
-//go:linkname Fn6035 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn6035
-func Fn6035(*base.Module, int32)
+//go:linkname Fn6035 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6035
+func Fn6035(*base.Module, int32, int32)
 
-//go:linkname Fn6037 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6037
-func Fn6037(*base.Module, int32, int32)
+//go:linkname Fn6038 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6038
+func Fn6038(*base.Module, int32, int32, int32) int32
 
 //go:linkname Fn6040 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6040
-func Fn6040(*base.Module, int32, int32, int32) int32
+func Fn6040(*base.Module)
+
+//go:linkname Fn6041 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6041
+func Fn6041(*base.Module, int32)
 
 //go:linkname Fn6042 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6042
-func Fn6042(*base.Module)
+func Fn6042(*base.Module, int32)
 
-//go:linkname Fn6043 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6043
-func Fn6043(*base.Module, int32)
+//go:linkname Fn6051 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6051
+func Fn6051(*base.Module, int32, int32) int32
 
-//go:linkname Fn6044 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6044
-func Fn6044(*base.Module, int32)
+//go:linkname Fn6052 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6052
+func Fn6052(*base.Module, int32)
 
 //go:linkname Fn6053 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6053
-func Fn6053(*base.Module, int32, int32) int32
+func Fn6053(*base.Module, int32) int32
 
 //go:linkname Fn6054 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6054
-func Fn6054(*base.Module, int32)
+func Fn6054(*base.Module, int32) int32
 
-//go:linkname Fn6055 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6055
-func Fn6055(*base.Module, int32) int32
+//go:linkname Fn6055 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6055
+func Fn6055(*base.Module, int32, int32)
 
-//go:linkname Fn6056 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6056
-func Fn6056(*base.Module, int32) int32
+//go:linkname Fn6070 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6070
+func Fn6070(*base.Module, int32) int32
 
-//go:linkname Fn6057 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6057
-func Fn6057(*base.Module, int32, int32)
+//go:linkname Fn6132 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6132
+func Fn6132(*base.Module, int32, int32) int32
 
-//go:linkname Fn6072 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6072
-func Fn6072(*base.Module, int32) int32
+//go:linkname Fn6135 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6135
+func Fn6135(*base.Module, int32, int32)
 
-//go:linkname Fn6134 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6134
-func Fn6134(*base.Module, int32, int32) int32
+//go:linkname Fn6144 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6144
+func Fn6144(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn6137 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6137
-func Fn6137(*base.Module, int32, int32)
+//go:linkname Fn6146 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6146
+func Fn6146(*base.Module, int32)
 
-//go:linkname Fn6146 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6146
-func Fn6146(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn6249 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6249
+func Fn6249(*base.Module, int32)
 
-//go:linkname Fn6148 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6148
-func Fn6148(*base.Module, int32)
+//go:linkname Fn6266 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6266
+func Fn6266(*base.Module, int32)
 
-//go:linkname Fn6251 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6251
-func Fn6251(*base.Module, int32)
+//go:linkname Fn6270 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn6270
+func Fn6270(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6268 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6268
-func Fn6268(*base.Module, int32)
+//go:linkname Fn6280 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6280
+func Fn6280(*base.Module, int32, int32)
 
-//go:linkname Fn6272 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn6272
-func Fn6272(*base.Module, int32, int32, int32)
-
-//go:linkname Fn6282 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6282
-func Fn6282(*base.Module, int32, int32)
+//go:linkname Fn6286 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6286
+func Fn6286(*base.Module, int32)
 
 //go:linkname Fn6288 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6288
 func Fn6288(*base.Module, int32)
 
+//go:linkname Fn6289 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6289
+func Fn6289(*base.Module, int32, int32)
+
 //go:linkname Fn6290 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6290
-func Fn6290(*base.Module, int32)
+func Fn6290(*base.Module, int32, int32)
 
-//go:linkname Fn6291 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6291
-func Fn6291(*base.Module, int32, int32)
+//go:linkname Fn6311 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6311
+func Fn6311(*base.Module, int32)
 
-//go:linkname Fn6292 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6292
-func Fn6292(*base.Module, int32, int32)
+//go:linkname Fn6337 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6337
+func Fn6337(*base.Module, int32, int32)
 
-//go:linkname Fn6313 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6313
-func Fn6313(*base.Module, int32)
+//go:linkname Fn6347 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6347
+func Fn6347(*base.Module, int32)
 
-//go:linkname Fn6339 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6339
-func Fn6339(*base.Module, int32, int32)
+//go:linkname Fn6350 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6350
+func Fn6350(*base.Module, int32)
 
-//go:linkname Fn6349 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6349
-func Fn6349(*base.Module, int32)
+//go:linkname Fn6351 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6351
+func Fn6351(*base.Module, int32, int32) int32
 
 //go:linkname Fn6352 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6352
 func Fn6352(*base.Module, int32)
 
 //go:linkname Fn6353 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6353
-func Fn6353(*base.Module, int32, int32) int32
+func Fn6353(*base.Module, int32)
 
 //go:linkname Fn6354 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6354
-func Fn6354(*base.Module, int32)
+func Fn6354(*base.Module, int32, int32)
 
-//go:linkname Fn6355 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6355
-func Fn6355(*base.Module, int32)
+//go:linkname Fn6384 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6384
+func Fn6384(*base.Module, int32) int32
 
-//go:linkname Fn6356 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6356
-func Fn6356(*base.Module, int32, int32)
+//go:linkname Fn6430 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6430
+func Fn6430(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6386 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6386
-func Fn6386(*base.Module, int32) int32
+//go:linkname Fn6432 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6432
+func Fn6432(*base.Module, int32, int32)
 
-//go:linkname Fn6432 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6432
-func Fn6432(*base.Module, int32, int32, int32)
+//go:linkname Fn6433 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6433
+func Fn6433(*base.Module, int32)
 
-//go:linkname Fn6434 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6434
-func Fn6434(*base.Module, int32, int32)
+//go:linkname Fn6449 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6449
+func Fn6449(*base.Module, int32, int32)
 
-//go:linkname Fn6435 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6435
-func Fn6435(*base.Module, int32)
+//go:linkname Fn6453 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6453
+func Fn6453(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6451 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6451
-func Fn6451(*base.Module, int32, int32)
+//go:linkname Fn6456 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6456
+func Fn6456(*base.Module, int32)
 
-//go:linkname Fn6455 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6455
-func Fn6455(*base.Module, int32, int32, int32)
+//go:linkname Fn6461 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6461
+func Fn6461(*base.Module, int32)
 
-//go:linkname Fn6458 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6458
-func Fn6458(*base.Module, int32)
+//go:linkname Fn6464 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn6464
+func Fn6464(*base.Module, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn6463 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6463
-func Fn6463(*base.Module, int32)
+//go:linkname Fn6466 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6466
+func Fn6466(*base.Module, int32, int32)
 
-//go:linkname Fn6466 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn6466
-func Fn6466(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn6470 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6470
+func Fn6470(*base.Module, int32, int32)
 
-//go:linkname Fn6468 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6468
-func Fn6468(*base.Module, int32, int32)
+//go:linkname Fn6471 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6471
+func Fn6471(*base.Module, int32, int32) int32
 
-//go:linkname Fn6472 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6472
-func Fn6472(*base.Module, int32, int32)
+//go:linkname Fn6480 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6480
+func Fn6480(*base.Module, int32, int32) int32
 
-//go:linkname Fn6473 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6473
-func Fn6473(*base.Module, int32, int32) int32
+//go:linkname Fn6484 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6484
+func Fn6484(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6482 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6482
-func Fn6482(*base.Module, int32, int32) int32
+//go:linkname Fn6485 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6485
+func Fn6485(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn6486 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6486
-func Fn6486(*base.Module, int32, int32, int32)
+//go:linkname Fn6490 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6490
+func Fn6490(*base.Module, int32, int32) int32
 
-//go:linkname Fn6487 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6487
-func Fn6487(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn6500 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6500
+func Fn6500(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6492 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6492
-func Fn6492(*base.Module, int32, int32) int32
+//go:linkname Fn6503 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6503
+func Fn6503(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn6502 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6502
-func Fn6502(*base.Module, int32, int32, int32)
+//go:linkname Fn6508 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6508
+func Fn6508(*base.Module, int32, int32)
 
-//go:linkname Fn6505 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6505
-func Fn6505(*base.Module, int32, int32, int32) int32
+//go:linkname Fn6509 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6509
+func Fn6509(*base.Module, int32)
 
-//go:linkname Fn6510 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6510
-func Fn6510(*base.Module, int32, int32)
+//go:linkname Fn6512 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6512
+func Fn6512(*base.Module, int32)
 
-//go:linkname Fn6511 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6511
-func Fn6511(*base.Module, int32)
+//go:linkname Fn6517 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6517
+func Fn6517(*base.Module, int32)
 
-//go:linkname Fn6514 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6514
-func Fn6514(*base.Module, int32)
+//go:linkname Fn6522 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6522
+func Fn6522(*base.Module, int32)
 
-//go:linkname Fn6519 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6519
-func Fn6519(*base.Module, int32)
+//go:linkname Fn6527 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn6527
+func Fn6527(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn6524 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6524
-func Fn6524(*base.Module, int32)
+//go:linkname Fn6531 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6531
+func Fn6531(*base.Module, int32, int32) int32
 
-//go:linkname Fn6529 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn6529
-func Fn6529(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn6532 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6532
+func Fn6532(*base.Module, int32, int32) int32
 
-//go:linkname Fn6533 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6533
-func Fn6533(*base.Module, int32, int32) int32
+//go:linkname Fn6533 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn6533
+func Fn6533(*base.Module, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn6534 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6534
-func Fn6534(*base.Module, int32, int32) int32
+//go:linkname Fn6543 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn6543
+func Fn6543(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn6535 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn6535
-func Fn6535(*base.Module, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn6550 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6550
+func Fn6550(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6545 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn6545
-func Fn6545(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn6562 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6562
+func Fn6562(*base.Module, int32)
 
-//go:linkname Fn6552 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6552
-func Fn6552(*base.Module, int32, int32, int32)
+//go:linkname Fn6564 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6564
+func Fn6564(*base.Module, int32, int32) int32
 
-//go:linkname Fn6564 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6564
-func Fn6564(*base.Module, int32)
+//go:linkname Fn6566 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6566
+func Fn6566(*base.Module, int32)
 
-//go:linkname Fn6566 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6566
-func Fn6566(*base.Module, int32, int32) int32
+//go:linkname Fn6567 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6567
+func Fn6567(*base.Module, int32, int32)
 
-//go:linkname Fn6568 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6568
-func Fn6568(*base.Module, int32)
+//go:linkname Fn6570 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6570
+func Fn6570(*base.Module, int32, int32) int32
 
-//go:linkname Fn6569 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6569
-func Fn6569(*base.Module, int32, int32)
-
-//go:linkname Fn6572 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6572
-func Fn6572(*base.Module, int32, int32) int32
+//go:linkname Fn6580 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6580
+func Fn6580(*base.Module, int32, int32) int32
 
 //go:linkname Fn6582 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6582
-func Fn6582(*base.Module, int32, int32) int32
+func Fn6582(*base.Module, int32)
 
 //go:linkname Fn6584 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6584
-func Fn6584(*base.Module, int32)
+func Fn6584(*base.Module, int32, int32) int32
+
+//go:linkname Fn6585 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6585
+func Fn6585(*base.Module, int32)
 
 //go:linkname Fn6586 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6586
 func Fn6586(*base.Module, int32, int32) int32
 
-//go:linkname Fn6587 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6587
-func Fn6587(*base.Module, int32)
-
 //go:linkname Fn6588 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6588
 func Fn6588(*base.Module, int32, int32) int32
 
-//go:linkname Fn6590 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6590
-func Fn6590(*base.Module, int32, int32) int32
+//go:linkname Fn6592 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6592
+func Fn6592(*base.Module, int32) int32
 
-//go:linkname Fn6594 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6594
-func Fn6594(*base.Module, int32) int32
+//go:linkname Fn6593 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6593
+func Fn6593(*base.Module, int32, int32) int32
 
-//go:linkname Fn6595 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6595
-func Fn6595(*base.Module, int32, int32) int32
+//go:linkname Fn6600 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6600
+func Fn6600(*base.Module, int32, int32) int32
 
-//go:linkname Fn6602 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6602
-func Fn6602(*base.Module, int32, int32) int32
+//go:linkname Fn6601 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6601
+func Fn6601(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn6603 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6603
-func Fn6603(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn6604 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6604
+func Fn6604(*base.Module, int32, int32)
+
+//go:linkname Fn6605 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6605
+func Fn6605(*base.Module, int32, int32)
 
 //go:linkname Fn6606 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6606
 func Fn6606(*base.Module, int32, int32)
 
-//go:linkname Fn6607 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6607
-func Fn6607(*base.Module, int32, int32)
+//go:linkname Fn6609 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn6609
+func Fn6609(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn6608 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6608
-func Fn6608(*base.Module, int32, int32)
+//go:linkname Fn6624 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6624
+func Fn6624(*base.Module, int32, int32) int32
 
-//go:linkname Fn6611 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn6611
-func Fn6611(*base.Module, int32, int32, int32, int32, int32)
-
-//go:linkname Fn6626 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6626
-func Fn6626(*base.Module, int32, int32) int32
+//go:linkname Fn6630 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6630
+func Fn6630(*base.Module, int32, int32) int32
 
 //go:linkname Fn6632 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6632
-func Fn6632(*base.Module, int32, int32) int32
+func Fn6632(*base.Module, int32)
 
-//go:linkname Fn6634 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6634
-func Fn6634(*base.Module, int32)
+//go:linkname Fn6637 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6637
+func Fn6637(*base.Module, int32, int32)
 
-//go:linkname Fn6639 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6639
-func Fn6639(*base.Module, int32, int32)
+//go:linkname Fn6644 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6644
+func Fn6644(*base.Module, int32, int32)
 
 //go:linkname Fn6646 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6646
-func Fn6646(*base.Module, int32, int32)
+func Fn6646(*base.Module, int32, int32) int32
 
-//go:linkname Fn6648 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6648
-func Fn6648(*base.Module, int32, int32) int32
+//go:linkname Fn6651 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6651
+func Fn6651(*base.Module, int32, int32) int32
 
-//go:linkname Fn6653 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6653
-func Fn6653(*base.Module, int32, int32) int32
+//go:linkname Fn6658 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6658
+func Fn6658(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6660 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6660
-func Fn6660(*base.Module, int32, int32, int32)
+//go:linkname Fn6659 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6659
+func Fn6659(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6661 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6661
-func Fn6661(*base.Module, int32, int32, int32)
+//go:linkname Fn6660 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6660
+func Fn6660(*base.Module, int32, int32) int32
 
-//go:linkname Fn6662 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6662
-func Fn6662(*base.Module, int32, int32) int32
+//go:linkname Fn6664 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6664
+func Fn6664(*base.Module, int32, int32) int32
 
-//go:linkname Fn6666 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6666
-func Fn6666(*base.Module, int32, int32) int32
+//go:linkname Fn6665 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6665
+func Fn6665(*base.Module, int32)
 
-//go:linkname Fn6667 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6667
-func Fn6667(*base.Module, int32)
+//go:linkname Fn6671 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6671
+func Fn6671(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6673 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6673
-func Fn6673(*base.Module, int32, int32, int32)
+//go:linkname Fn6677 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6677
+func Fn6677(*base.Module, int32)
 
-//go:linkname Fn6679 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6679
-func Fn6679(*base.Module, int32)
+//go:linkname Fn6701 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6701
+func Fn6701(*base.Module, int32, int32) int32
 
-//go:linkname Fn6703 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6703
-func Fn6703(*base.Module, int32, int32) int32
+//go:linkname Fn6702 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6702
+func Fn6702(*base.Module, int32, int32) int32
 
-//go:linkname Fn6704 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6704
-func Fn6704(*base.Module, int32, int32) int32
+//go:linkname Fn6706 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6706
+func Fn6706(*base.Module, int32, int64) int32
 
 //go:linkname Fn6708 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6708
 func Fn6708(*base.Module, int32, int64) int32
 
-//go:linkname Fn6710 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6710
-func Fn6710(*base.Module, int32, int64) int32
+//go:linkname Fn6712 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6712
+func Fn6712(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn6714 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6714
-func Fn6714(*base.Module, int32, int32, int32) int32
+//go:linkname Fn6713 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6713
+func Fn6713(*base.Module, int32, int64) int32
 
-//go:linkname Fn6715 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6715
-func Fn6715(*base.Module, int32, int64) int32
+//go:linkname Fn6717 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6717
+func Fn6717(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn6719 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6719
-func Fn6719(*base.Module, int32, int32, int32) int32
+//go:linkname Fn6719 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6719
+func Fn6719(*base.Module, int32, int64) int32
 
-//go:linkname Fn6721 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6721
-func Fn6721(*base.Module, int32, int64) int32
+//go:linkname Fn6720 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6720
+func Fn6720(*base.Module, int32, int32) int32
 
-//go:linkname Fn6722 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6722
-func Fn6722(*base.Module, int32, int32) int32
+//go:linkname Fn6728 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6728
+func Fn6728(*base.Module, int32, int32)
 
-//go:linkname Fn6730 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6730
-func Fn6730(*base.Module, int32, int32)
+//go:linkname Fn6740 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6740
+func Fn6740(*base.Module, int32, int32)
 
-//go:linkname Fn6742 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6742
-func Fn6742(*base.Module, int32, int32)
+//go:linkname Fn6744 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6744
+func Fn6744(*base.Module, int32, int32) int32
 
 //go:linkname Fn6746 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6746
 func Fn6746(*base.Module, int32, int32) int32
 
-//go:linkname Fn6748 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6748
-func Fn6748(*base.Module, int32, int32) int32
+//go:linkname Fn6752 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6752
+func Fn6752(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn6754 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6754
-func Fn6754(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn6761 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6761
+func Fn6761(*base.Module, int32, int32)
 
 //go:linkname Fn6763 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6763
-func Fn6763(*base.Module, int32, int32)
+func Fn6763(*base.Module, int32, int32) int32
 
-//go:linkname Fn6765 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6765
-func Fn6765(*base.Module, int32, int32) int32
+//go:linkname Fn6768 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6768
+func Fn6768(*base.Module, int32, int32) int32
 
 //go:linkname Fn6770 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6770
 func Fn6770(*base.Module, int32, int32) int32
 
-//go:linkname Fn6772 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6772
-func Fn6772(*base.Module, int32, int32) int32
+//go:linkname Fn6775 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6775
+func Fn6775(*base.Module, int32) int32
 
-//go:linkname Fn6777 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6777
-func Fn6777(*base.Module, int32) int32
+//go:linkname Fn6791 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn6791
+func Fn6791(*base.Module, int32, int64, int64, int64)
 
-//go:linkname Fn6793 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn6793
-func Fn6793(*base.Module, int32, int64, int64, int64)
+//go:linkname Fn6799 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6799
+func Fn6799(*base.Module, int32, int64, int64, int64)
 
-//go:linkname Fn6801 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6801
-func Fn6801(*base.Module, int32, int64, int64, int64)
+//go:linkname Fn6815 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6815
+func Fn6815(*base.Module, int32, int32) int32
 
-//go:linkname Fn6817 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6817
-func Fn6817(*base.Module, int32, int32) int32
+//go:linkname Fn6824 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6824
+func Fn6824(*base.Module, int32, int64)
 
-//go:linkname Fn6826 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6826
-func Fn6826(*base.Module, int32, int64)
+//go:linkname Fn6825 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6825
+func Fn6825(*base.Module, int32, int32) int32
 
-//go:linkname Fn6827 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6827
-func Fn6827(*base.Module, int32, int32) int32
+//go:linkname Fn6827 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6827
+func Fn6827(*base.Module, int32) float64
 
-//go:linkname Fn6829 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6829
-func Fn6829(*base.Module, int32) float64
+//go:linkname Fn6830 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6830
+func Fn6830(*base.Module, int32, int32) int32
 
-//go:linkname Fn6832 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6832
-func Fn6832(*base.Module, int32, int32) int32
+//go:linkname Fn6838 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6838
+func Fn6838(*base.Module, int32, int32)
 
-//go:linkname Fn6840 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6840
-func Fn6840(*base.Module, int32, int32)
+//go:linkname Fn6844 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6844
+func Fn6844(*base.Module, int32, int32)
 
-//go:linkname Fn6846 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6846
-func Fn6846(*base.Module, int32, int32)
+//go:linkname Fn6845 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6845
+func Fn6845(*base.Module, int32, int32)
 
-//go:linkname Fn6847 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6847
-func Fn6847(*base.Module, int32, int32)
+//go:linkname Fn6854 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn6854
+func Fn6854(*base.Module, int32, int64, int32) int32
 
-//go:linkname Fn6856 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn6856
-func Fn6856(*base.Module, int32, int64, int32) int32
+//go:linkname Fn6863 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn6863
+func Fn6863(*base.Module, int32, int32, int64)
 
-//go:linkname Fn6865 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn6865
-func Fn6865(*base.Module, int32, int32, int64)
+//go:linkname Fn6897 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6897
+func Fn6897(*base.Module, int32, int32, int32, int32, int64)
 
-//go:linkname Fn6899 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6899
-func Fn6899(*base.Module, int32, int32, int32, int32, int64)
+//go:linkname Fn6905 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6905
+func Fn6905(*base.Module, int32) float64
 
-//go:linkname Fn6907 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6907
-func Fn6907(*base.Module, int32) float64
+//go:linkname Fn6906 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6906
+func Fn6906(*base.Module, int32, int32)
 
-//go:linkname Fn6908 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6908
-func Fn6908(*base.Module, int32, int32)
+//go:linkname Fn6913 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6913
+func Fn6913(*base.Module, int32, int32)
 
-//go:linkname Fn6915 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6915
-func Fn6915(*base.Module, int32, int32)
+//go:linkname Fn6918 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6918
+func Fn6918(*base.Module, int32, int32)
 
 //go:linkname Fn6920 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6920
 func Fn6920(*base.Module, int32, int32)
 
-//go:linkname Fn6922 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6922
-func Fn6922(*base.Module, int32, int32)
+//go:linkname Fn6921 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6921
+func Fn6921(*base.Module, int32) int32
 
-//go:linkname Fn6923 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6923
-func Fn6923(*base.Module, int32) int32
+//go:linkname Fn6926 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6926
+func Fn6926(*base.Module, int32, int32)
 
-//go:linkname Fn6928 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6928
-func Fn6928(*base.Module, int32, int32)
+//go:linkname Fn6939 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6939
+func Fn6939(*base.Module, int32, int32) int32
 
-//go:linkname Fn6941 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6941
-func Fn6941(*base.Module, int32, int32) int32
+//go:linkname Fn6948 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6948
+func Fn6948(*base.Module, int32, int32)
 
-//go:linkname Fn6950 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn6950
-func Fn6950(*base.Module, int32, int32)
+//go:linkname Fn6949 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6949
+func Fn6949(*base.Module, int32, int32)
 
-//go:linkname Fn6951 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6951
-func Fn6951(*base.Module, int32, int32)
+//go:linkname Fn6963 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn6963
+func Fn6963(*base.Module, int32)
 
-//go:linkname Fn6965 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn6965
-func Fn6965(*base.Module, int32)
+//go:linkname Fn6970 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6970
+func Fn6970(*base.Module, int32) int32
 
 //go:linkname Fn6972 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6972
 func Fn6972(*base.Module, int32) int32
 
-//go:linkname Fn6974 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6974
-func Fn6974(*base.Module, int32) int32
+//go:linkname Fn6979 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6979
+func Fn6979(*base.Module, int32) int32
 
-//go:linkname Fn6981 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6981
-func Fn6981(*base.Module, int32) int32
+//go:linkname Fn6980 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6980
+func Fn6980(*base.Module, int32) int32
 
-//go:linkname Fn6982 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6982
-func Fn6982(*base.Module, int32) int32
+//go:linkname Fn6986 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6986
+func Fn6986(*base.Module, int32) int32
 
 //go:linkname Fn6988 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6988
-func Fn6988(*base.Module, int32) int32
+func Fn6988(*base.Module, int32, int32) int32
 
-//go:linkname Fn6990 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn6990
-func Fn6990(*base.Module, int32, int32) int32
+//go:linkname Fn6994 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6994
+func Fn6994(*base.Module, int32, int32)
 
-//go:linkname Fn6996 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn6996
-func Fn6996(*base.Module, int32, int32)
+//go:linkname Fn7004 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7004
+func Fn7004(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7006 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7006
-func Fn7006(*base.Module, int32, int32, int32)
+//go:linkname Fn7010 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7010
+func Fn7010(*base.Module, int32, int32) int32
 
-//go:linkname Fn7012 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7012
-func Fn7012(*base.Module, int32, int32) int32
+//go:linkname Fn7030 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn7030
+func Fn7030(*base.Module, int32, int32) int32
 
-//go:linkname Fn7032 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn7032
+//go:linkname Fn7032 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7032
 func Fn7032(*base.Module, int32, int32) int32
+
+//go:linkname Fn7033 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7033
+func Fn7033(*base.Module, int32, int32) int32
 
 //go:linkname Fn7034 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7034
 func Fn7034(*base.Module, int32, int32) int32
 
-//go:linkname Fn7035 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7035
-func Fn7035(*base.Module, int32, int32) int32
+//go:linkname Fn7037 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7037
+func Fn7037(*base.Module, int32, int32)
 
-//go:linkname Fn7036 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7036
-func Fn7036(*base.Module, int32, int32) int32
+//go:linkname Fn7040 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn7040
+func Fn7040(*base.Module, int32)
 
-//go:linkname Fn7039 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7039
-func Fn7039(*base.Module, int32, int32)
+//go:linkname Fn7042 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7042
+func Fn7042(*base.Module, int32) int32
 
-//go:linkname Fn7042 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn7042
-func Fn7042(*base.Module, int32)
+//go:linkname Fn7046 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7046
+func Fn7046(*base.Module, int32, int32) int32
 
-//go:linkname Fn7044 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7044
-func Fn7044(*base.Module, int32) int32
+//go:linkname Fn7054 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7054
+func Fn7054(*base.Module, int32)
 
-//go:linkname Fn7048 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7048
-func Fn7048(*base.Module, int32, int32) int32
+//go:linkname Fn7068 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7068
+func Fn7068(*base.Module, int32)
 
-//go:linkname Fn7056 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7056
-func Fn7056(*base.Module, int32)
+//go:linkname Fn7111 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7111
+func Fn7111(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7070 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7070
-func Fn7070(*base.Module, int32)
+//go:linkname Fn7122 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7122
+func Fn7122(*base.Module, int32, int32) int32
 
-//go:linkname Fn7113 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7113
-func Fn7113(*base.Module, int32, int32, int32)
+//go:linkname Fn7125 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn7125
+func Fn7125(*base.Module, int32, int32)
 
-//go:linkname Fn7124 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7124
-func Fn7124(*base.Module, int32, int32) int32
+//go:linkname Fn7129 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7129
+func Fn7129(*base.Module, int32)
 
-//go:linkname Fn7127 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn7127
-func Fn7127(*base.Module, int32, int32)
+//go:linkname Fn7168 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7168
+func Fn7168(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7131 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7131
-func Fn7131(*base.Module, int32)
+//go:linkname Fn7176 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7176
+func Fn7176(*base.Module, int32)
 
-//go:linkname Fn7170 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7170
-func Fn7170(*base.Module, int32, int32, int32)
+//go:linkname Fn7222 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7222
+func Fn7222(*base.Module, int32) int32
 
-//go:linkname Fn7178 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7178
-func Fn7178(*base.Module, int32)
+//go:linkname Fn7248 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn7248
+func Fn7248(*base.Module, int32)
 
-//go:linkname Fn7224 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7224
-func Fn7224(*base.Module, int32) int32
+//go:linkname Fn7470 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7470
+func Fn7470(*base.Module, int32) int32
 
-//go:linkname Fn7250 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn7250
-func Fn7250(*base.Module, int32)
+//go:linkname Fn7478 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7478
+func Fn7478(*base.Module, int32) int32
 
-//go:linkname Fn7466 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7466
-func Fn7466(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn7489 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7489
+func Fn7489(*base.Module, int32) int32
 
-//go:linkname Fn7496 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7496
-func Fn7496(*base.Module, int32) int32
+//go:linkname Fn7506 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7506
+func Fn7506(*base.Module, int32) int32
 
-//go:linkname Fn7504 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7504
-func Fn7504(*base.Module, int32) int32
+//go:linkname Fn7549 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7549
+func Fn7549(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn7515 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn7515
-func Fn7515(*base.Module, int32) int32
+//go:linkname Fn7594 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7594
+func Fn7594(*base.Module, int32)
 
-//go:linkname Fn7532 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7532
-func Fn7532(*base.Module, int32) int32
+//go:linkname Fn7598 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn7598
+func Fn7598(*base.Module, int32, int32, int32, int64, int64, int32) int32
 
-//go:linkname Fn7596 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7596
-func Fn7596(*base.Module, int32)
-
-//go:linkname Fn7600 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn7600
-func Fn7600(*base.Module, int32, int32, int32, int64, int64, int32) int32
+//go:linkname Fn7610 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7610
+func Fn7610(*base.Module, int32)
 
 //go:linkname Fn7612 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7612
 func Fn7612(*base.Module, int32)
 
-//go:linkname Fn7614 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7614
-func Fn7614(*base.Module, int32)
+//go:linkname Fn7632 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7632
+func Fn7632(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7634 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7634
 func Fn7634(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7636 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7636
-func Fn7636(*base.Module, int32, int32, int32)
+//go:linkname Fn7670 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7670
+func Fn7670(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7672 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7672
-func Fn7672(*base.Module, int32, int32, int32)
+//go:linkname Fn7673 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7673
+func Fn7673(*base.Module, int32, int32, int32)
+
+//go:linkname Fn7674 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7674
+func Fn7674(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7675 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7675
 func Fn7675(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7676 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7676
-func Fn7676(*base.Module, int32, int32, int32)
+//go:linkname Fn7680 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7680
+func Fn7680(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7677 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7677
-func Fn7677(*base.Module, int32, int32, int32)
+//go:linkname Fn7684 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7684
+func Fn7684(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7682 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7682
-func Fn7682(*base.Module, int32, int32, int32)
+//go:linkname Fn7689 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7689
+func Fn7689(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7686 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7686
-func Fn7686(*base.Module, int32, int32, int32)
+//go:linkname Fn7690 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7690
+func Fn7690(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7691 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7691
 func Fn7691(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7692 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7692
-func Fn7692(*base.Module, int32, int32, int32)
-
 //go:linkname Fn7693 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7693
 func Fn7693(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7695 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7695
-func Fn7695(*base.Module, int32, int32, int32)
+//go:linkname Fn7697 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7697
+func Fn7697(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7699 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7699
-func Fn7699(*base.Module, int32, int32, int32)
+//go:linkname Fn7701 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7701
+func Fn7701(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7703 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7703
 func Fn7703(*base.Module, int32, int32, int32)
@@ -3403,20 +3409,20 @@ func Fn7703(*base.Module, int32, int32, int32)
 //go:linkname Fn7705 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7705
 func Fn7705(*base.Module, int32, int32, int32)
 
+//go:linkname Fn7706 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7706
+func Fn7706(*base.Module, int32, int32, int32)
+
 //go:linkname Fn7707 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7707
 func Fn7707(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7708 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7708
-func Fn7708(*base.Module, int32, int32, int32)
+//go:linkname Fn7711 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7711
+func Fn7711(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7709 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7709
-func Fn7709(*base.Module, int32, int32, int32)
+//go:linkname Fn7715 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7715
+func Fn7715(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7713 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7713
-func Fn7713(*base.Module, int32, int32, int32)
-
-//go:linkname Fn7717 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7717
-func Fn7717(*base.Module, int32, int32, int32)
+//go:linkname Fn7716 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7716
+func Fn7716(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7718 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7718
 func Fn7718(*base.Module, int32, int32, int32)
@@ -3424,53 +3430,53 @@ func Fn7718(*base.Module, int32, int32, int32)
 //go:linkname Fn7720 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7720
 func Fn7720(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7722 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7722
-func Fn7722(*base.Module, int32, int32, int32)
+//go:linkname Fn7734 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7734
+func Fn7734(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7736 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7736
-func Fn7736(*base.Module, int32, int32, int32)
+//go:linkname Fn7739 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7739
+func Fn7739(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7741 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7741
-func Fn7741(*base.Module, int32, int32, int32)
+//go:linkname Fn7746 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7746
+func Fn7746(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7748 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7748
-func Fn7748(*base.Module, int32, int32, int32)
+//go:linkname Fn7753 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7753
+func Fn7753(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7755 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7755
-func Fn7755(*base.Module, int32, int32, int32)
+//go:linkname Fn7756 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7756
+func Fn7756(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7758 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7758
-func Fn7758(*base.Module, int32, int32, int32)
+//go:linkname Fn7763 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7763
+func Fn7763(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7765 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7765
 func Fn7765(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7767 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7767
-func Fn7767(*base.Module, int32, int32, int32)
+//go:linkname Fn7778 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7778
+func Fn7778(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7780 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7780
-func Fn7780(*base.Module, int32, int32, int32)
+//go:linkname Fn7781 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7781
+func Fn7781(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7783 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7783
-func Fn7783(*base.Module, int32, int32, int32)
+//go:linkname Fn7789 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7789
+func Fn7789(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7791 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7791
-func Fn7791(*base.Module, int32, int32, int32)
+//go:linkname Fn7809 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7809
+func Fn7809(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7811 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7811
 func Fn7811(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7813 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7813
-func Fn7813(*base.Module, int32, int32, int32)
+//go:linkname Fn7821 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7821
+func Fn7821(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7823 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7823
-func Fn7823(*base.Module, int32, int32, int32)
+//go:linkname Fn7829 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7829
+func Fn7829(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7831 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7831
-func Fn7831(*base.Module, int32, int32, int32)
+//go:linkname Fn7834 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7834
+func Fn7834(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7836 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7836
-func Fn7836(*base.Module, int32, int32, int32)
+//go:linkname Fn7835 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7835
+func Fn7835(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7837 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7837
 func Fn7837(*base.Module, int32, int32, int32)
@@ -3478,20 +3484,23 @@ func Fn7837(*base.Module, int32, int32, int32)
 //go:linkname Fn7839 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7839
 func Fn7839(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7841 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7841
-func Fn7841(*base.Module, int32, int32, int32)
+//go:linkname Fn7840 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7840
+func Fn7840(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7842 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7842
-func Fn7842(*base.Module, int32, int32, int32)
+//go:linkname Fn7850 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7850
+func Fn7850(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7852 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7852
-func Fn7852(*base.Module, int32, int32, int32)
+//go:linkname Fn7855 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7855
+func Fn7855(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7857 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7857
-func Fn7857(*base.Module, int32, int32, int32)
+//go:linkname Fn7858 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7858
+func Fn7858(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7860 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7860
-func Fn7860(*base.Module, int32, int32, int32)
+//go:linkname Fn7861 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7861
+func Fn7861(*base.Module, int32, int32, int32)
+
+//go:linkname Fn7862 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7862
+func Fn7862(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7863 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7863
 func Fn7863(*base.Module, int32, int32, int32)
@@ -3505,20 +3514,20 @@ func Fn7865(*base.Module, int32, int32, int32)
 //go:linkname Fn7866 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7866
 func Fn7866(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7867 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7867
-func Fn7867(*base.Module, int32, int32, int32)
+//go:linkname Fn7869 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7869
+func Fn7869(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7868 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7868
-func Fn7868(*base.Module, int32, int32, int32)
+//go:linkname Fn7882 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7882
+func Fn7882(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7871 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7871
-func Fn7871(*base.Module, int32, int32, int32)
+//go:linkname Fn7895 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7895
+func Fn7895(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7884 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7884
-func Fn7884(*base.Module, int32, int32, int32)
+//go:linkname Fn7914 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7914
+func Fn7914(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7897 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7897
-func Fn7897(*base.Module, int32, int32, int32)
+//go:linkname Fn7915 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7915
+func Fn7915(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7916 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7916
 func Fn7916(*base.Module, int32, int32, int32)
@@ -3529,1019 +3538,1016 @@ func Fn7917(*base.Module, int32, int32, int32)
 //go:linkname Fn7918 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7918
 func Fn7918(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7919 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7919
-func Fn7919(*base.Module, int32, int32, int32)
+//go:linkname Fn7933 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7933
+func Fn7933(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7920 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7920
-func Fn7920(*base.Module, int32, int32, int32)
-
-//go:linkname Fn7935 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7935
-func Fn7935(*base.Module, int32, int32, int32)
+//go:linkname Fn7939 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7939
+func Fn7939(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7941 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7941
 func Fn7941(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7943 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7943
-func Fn7943(*base.Module, int32, int32, int32)
+//go:linkname Fn7974 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7974
+func Fn7974(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7976 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7976
-func Fn7976(*base.Module, int32, int32, int32)
+//go:linkname Fn7977 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7977
+func Fn7977(*base.Module, int32, int32, int32)
 
 //go:linkname Fn7979 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7979
 func Fn7979(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7981 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7981
-func Fn7981(*base.Module, int32, int32, int32)
+//go:linkname Fn7982 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7982
+func Fn7982(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7984 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7984
-func Fn7984(*base.Module, int32, int32, int32)
+//go:linkname Fn7985 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7985
+func Fn7985(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7987 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7987
-func Fn7987(*base.Module, int32, int32, int32)
+//go:linkname Fn7988 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7988
+func Fn7988(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7990 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7990
-func Fn7990(*base.Module, int32, int32, int32)
+//go:linkname Fn7999 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn7999
+func Fn7999(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8001 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8001
-func Fn8001(*base.Module, int32, int32, int32)
+//go:linkname Fn8002 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8002
+func Fn8002(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8004 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8004
-func Fn8004(*base.Module, int32, int32, int32)
+//go:linkname Fn8005 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8005
+func Fn8005(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8007 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8007
-func Fn8007(*base.Module, int32, int32, int32)
+//go:linkname Fn8047 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8047
+func Fn8047(*base.Module, int32, int32, int32)
 
 //go:linkname Fn8049 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8049
 func Fn8049(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8051 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8051
-func Fn8051(*base.Module, int32, int32, int32)
+//go:linkname Fn8054 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8054
+func Fn8054(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8056 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8056
-func Fn8056(*base.Module, int32, int32, int32)
+//go:linkname Fn8084 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8084
+func Fn8084(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8086 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8086
-func Fn8086(*base.Module, int32, int32, int32)
+//go:linkname Fn8092 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8092
+func Fn8092(*base.Module, int32, int32, int32)
 
 //go:linkname Fn8094 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8094
 func Fn8094(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8096 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8096
-func Fn8096(*base.Module, int32, int32, int32)
+//go:linkname Fn8095 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8095
+func Fn8095(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8097 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8097
-func Fn8097(*base.Module, int32, int32, int32)
+//go:linkname Fn8110 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8110
+func Fn8110(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8112 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8112
-func Fn8112(*base.Module, int32, int32, int32)
+//go:linkname Fn8113 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8113
+func Fn8113(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8115 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8115
-func Fn8115(*base.Module, int32, int32, int32)
+//go:linkname Fn8116 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8116
+func Fn8116(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8118 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8118
-func Fn8118(*base.Module, int32, int32, int32)
+//go:linkname Fn8124 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8124
+func Fn8124(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8126 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8126
-func Fn8126(*base.Module, int32, int32, int32)
+//go:linkname Fn8128 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8128
+func Fn8128(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8130 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8130
-func Fn8130(*base.Module, int32, int32, int32)
+//go:linkname Fn8131 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8131
+func Fn8131(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8133 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8133
-func Fn8133(*base.Module, int32, int32, int32)
+//go:linkname Fn8141 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8141
+func Fn8141(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8143 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8143
-func Fn8143(*base.Module, int32, int32, int32)
+//go:linkname Fn8151 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8151
+func Fn8151(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8153 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8153
-func Fn8153(*base.Module, int32, int32, int32)
+//go:linkname Fn8152 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8152
+func Fn8152(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8154 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8154
-func Fn8154(*base.Module, int32, int32, int32)
+//go:linkname Fn8704 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8704
+func Fn8704(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8706 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8706
-func Fn8706(*base.Module, int32, int32, int32)
+//go:linkname Fn8708 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8708
+func Fn8708(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8710 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8710
-func Fn8710(*base.Module, int32, int32, int32)
+//go:linkname Fn8734 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8734
+func Fn8734(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8736 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8736
-func Fn8736(*base.Module, int32, int32, int32)
+//go:linkname Fn8760 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8760
+func Fn8760(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8762 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8762
-func Fn8762(*base.Module, int32, int32, int32)
+//go:linkname Fn8769 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8769
+func Fn8769(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8771 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8771
-func Fn8771(*base.Module, int32, int32, int32)
+//go:linkname Fn8833 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8833
+func Fn8833(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8835 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8835
-func Fn8835(*base.Module, int32, int32, int32)
+//go:linkname Fn8834 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8834
+func Fn8834(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8836 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn8836
-func Fn8836(*base.Module, int32, int32, int32)
+//go:linkname Fn9229 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn9229
+func Fn9229(*base.Module, int32, int32)
 
-//go:linkname Fn9231 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn9231
-func Fn9231(*base.Module, int32, int32)
+//go:linkname Fn9233 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9233
+func Fn9233(*base.Module, int32, int32)
 
-//go:linkname Fn9235 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9235
-func Fn9235(*base.Module, int32, int32)
+//go:linkname Fn9234 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn9234
+func Fn9234(*base.Module, int32, int32)
 
-//go:linkname Fn9236 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn9236
-func Fn9236(*base.Module, int32, int32)
+//go:linkname Fn9235 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn9235
+func Fn9235(*base.Module, int32)
 
-//go:linkname Fn9237 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn9237
-func Fn9237(*base.Module, int32)
+//go:linkname Fn9296 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9296
+func Fn9296(*base.Module, int32) int32
 
-//go:linkname Fn9298 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9298
-func Fn9298(*base.Module, int32) int32
+//go:linkname Fn9308 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9308
+func Fn9308(*base.Module, int32, int32)
 
-//go:linkname Fn9310 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9310
-func Fn9310(*base.Module, int32, int32)
+//go:linkname Fn9827 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9827
+func Fn9827(*base.Module, int32, int32) int32
 
 //go:linkname Fn9829 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9829
-func Fn9829(*base.Module, int32, int32) int32
+func Fn9829(*base.Module, int32)
 
 //go:linkname Fn9831 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9831
-func Fn9831(*base.Module, int32)
+func Fn9831(*base.Module, int32, int32) int32
 
-//go:linkname Fn9833 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9833
-func Fn9833(*base.Module, int32, int32) int32
+//go:linkname Fn9851 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9851
+func Fn9851(*base.Module, int32, int32) int32
 
-//go:linkname Fn9853 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9853
-func Fn9853(*base.Module, int32, int32) int32
+//go:linkname Fn9854 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn9854
+func Fn9854(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn9856 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn9856
-func Fn9856(*base.Module, int32, int32, int32) int32
+//go:linkname Fn9855 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9855
+func Fn9855(*base.Module, int32, int32, int32)
 
-//go:linkname Fn9857 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9857
-func Fn9857(*base.Module, int32, int32, int32)
+//go:linkname Fn9877 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9877
+func Fn9877(*base.Module, int32, int32)
 
-//go:linkname Fn9879 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9879
-func Fn9879(*base.Module, int32, int32)
+//go:linkname Fn9884 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn9884
+func Fn9884(*base.Module, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn9886 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn9886
-func Fn9886(*base.Module, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn9925 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9925
+func Fn9925(*base.Module, int32) int32
 
-//go:linkname Fn9927 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9927
-func Fn9927(*base.Module, int32) int32
+//go:linkname Fn9930 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn9930
+func Fn9930(*base.Module, int32, int32, int32)
 
-//go:linkname Fn9932 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn9932
-func Fn9932(*base.Module, int32, int32, int32)
+//go:linkname Fn9938 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9938
+func Fn9938(*base.Module, int32)
 
-//go:linkname Fn9940 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9940
-func Fn9940(*base.Module, int32)
+//go:linkname Fn9939 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9939
+func Fn9939(*base.Module, int32)
 
-//go:linkname Fn9941 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9941
-func Fn9941(*base.Module, int32)
+//go:linkname Fn9942 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn9942
+func Fn9942(*base.Module, int32, int32, int32)
 
-//go:linkname Fn9944 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn9944
-func Fn9944(*base.Module, int32, int32, int32)
+//go:linkname Fn9949 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9949
+func Fn9949(*base.Module, int32, int32)
 
-//go:linkname Fn9951 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9951
-func Fn9951(*base.Module, int32, int32)
+//go:linkname Fn9965 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn9965
+func Fn9965(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn9967 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn9967
-func Fn9967(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn9968 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9968
+func Fn9968(*base.Module, int32, int32) int32
 
-//go:linkname Fn9970 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9970
-func Fn9970(*base.Module, int32, int32) int32
+//go:linkname Fn9981 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9981
+func Fn9981(*base.Module, int32, int32)
 
 //go:linkname Fn9983 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9983
-func Fn9983(*base.Module, int32, int32)
+func Fn9983(*base.Module, int32)
 
-//go:linkname Fn9985 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9985
-func Fn9985(*base.Module, int32)
+//go:linkname Fn9987 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9987
+func Fn9987(*base.Module, int32, int32)
 
-//go:linkname Fn9989 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9989
-func Fn9989(*base.Module, int32, int32)
+//go:linkname Fn9988 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9988
+func Fn9988(*base.Module, int32, int32)
 
-//go:linkname Fn9990 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn9990
-func Fn9990(*base.Module, int32, int32)
+//go:linkname Fn10005 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10005
+func Fn10005(*base.Module, int32, int32, int64)
 
-//go:linkname Fn10007 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10007
-func Fn10007(*base.Module, int32, int32, int64)
+//go:linkname Fn10049 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10049
+func Fn10049(*base.Module, int32)
 
-//go:linkname Fn10051 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10051
-func Fn10051(*base.Module, int32)
+//go:linkname Fn10058 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn10058
+func Fn10058(*base.Module, int32, int32, int32)
 
-//go:linkname Fn10060 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn10060
-func Fn10060(*base.Module, int32, int32, int32)
+//go:linkname Fn10065 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10065
+func Fn10065(*base.Module, int32, int32, int32)
 
-//go:linkname Fn10067 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10067
-func Fn10067(*base.Module, int32, int32, int32)
+//go:linkname Fn10086 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10086
+func Fn10086(*base.Module, int32, int32)
 
-//go:linkname Fn10088 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10088
-func Fn10088(*base.Module, int32, int32)
+//go:linkname Fn10104 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10104
+func Fn10104(*base.Module, int32)
 
-//go:linkname Fn10106 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10106
-func Fn10106(*base.Module, int32)
+//go:linkname Fn10123 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn10123
+func Fn10123(*base.Module, int32, int32) int32
 
-//go:linkname Fn10125 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn10125
-func Fn10125(*base.Module, int32, int32) int32
+//go:linkname Fn10127 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10127
+func Fn10127(*base.Module, int32, int32, int32)
 
-//go:linkname Fn10129 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10129
-func Fn10129(*base.Module, int32, int32, int32)
+//go:linkname Fn10133 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10133
+func Fn10133(*base.Module, int32)
 
-//go:linkname Fn10135 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10135
-func Fn10135(*base.Module, int32)
+//go:linkname Fn10137 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10137
+func Fn10137(*base.Module, int32)
 
-//go:linkname Fn10139 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10139
-func Fn10139(*base.Module, int32)
+//go:linkname Fn10186 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10186
+func Fn10186(*base.Module, int32, int32, int32)
 
-//go:linkname Fn10188 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10188
-func Fn10188(*base.Module, int32, int32, int32)
+//go:linkname Fn10197 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10197
+func Fn10197(*base.Module, int32, int32) int32
+
+//go:linkname Fn10198 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10198
+func Fn10198(*base.Module, int32, int32) int32
 
 //go:linkname Fn10199 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10199
-func Fn10199(*base.Module, int32, int32) int32
+func Fn10199(*base.Module, int32, int32)
 
-//go:linkname Fn10200 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10200
-func Fn10200(*base.Module, int32, int32) int32
+//go:linkname Fn10226 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10226
+func Fn10226(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn10201 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10201
-func Fn10201(*base.Module, int32, int32)
+//go:linkname Fn10247 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10247
+func Fn10247(*base.Module, int32, int32) int32
 
-//go:linkname Fn10228 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10228
-func Fn10228(*base.Module, int32, int32, int32) int32
-
-//go:linkname Fn10249 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10249
-func Fn10249(*base.Module, int32, int32) int32
-
-//go:linkname Fn10250 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10250
-func Fn10250(*base.Module, int32, int32) int32
+//go:linkname Fn10248 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10248
+func Fn10248(*base.Module, int32, int32) int32
 
 //go:linkname Fn10251 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10251
-func Fn10251(*base.Module, int32, int32) int32
+func Fn10251(*base.Module, int32)
 
-//go:linkname Fn10253 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10253
-func Fn10253(*base.Module, int32)
+//go:linkname Fn10252 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10252
+func Fn10252(*base.Module, int32) int32
 
-//go:linkname Fn10254 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10254
-func Fn10254(*base.Module, int32) int32
+//go:linkname Fn10282 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10282
+func Fn10282(*base.Module, int32)
 
-//go:linkname Fn10284 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10284
-func Fn10284(*base.Module, int32)
+//go:linkname Fn10287 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn10287
+func Fn10287(*base.Module, int32, int32) int32
 
-//go:linkname Fn10289 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn10289
-func Fn10289(*base.Module, int32, int32) int32
+//go:linkname Fn10290 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10290
+func Fn10290(*base.Module) int32
 
-//go:linkname Fn10292 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10292
-func Fn10292(*base.Module) int32
+//go:linkname Fn10298 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10298
+func Fn10298(*base.Module, int32) int32
 
-//go:linkname Fn10300 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10300
-func Fn10300(*base.Module, int32) int32
+//go:linkname Fn10301 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10301
+func Fn10301(*base.Module, int32, int32, int32) int32
+
+//go:linkname Fn10302 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10302
+func Fn10302(*base.Module, int32, int32, int32) int32
 
 //go:linkname Fn10303 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10303
-func Fn10303(*base.Module, int32, int32, int32) int32
-
-//go:linkname Fn10304 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10304
-func Fn10304(*base.Module, int32, int32, int32) int32
+func Fn10303(*base.Module, int32, int32, int32, int32) int32
 
 //go:linkname Fn10305 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10305
-func Fn10305(*base.Module, int32, int32, int32, int32) int32
+func Fn10305(*base.Module, int32) int32
 
-//go:linkname Fn10307 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10307
-func Fn10307(*base.Module, int32) int32
+//go:linkname Fn10306 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10306
+func Fn10306(*base.Module, int32) int32
 
-//go:linkname Fn10308 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10308
-func Fn10308(*base.Module, int32) int32
+//go:linkname Fn10308 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10308
+func Fn10308(*base.Module, int32, int32)
 
-//go:linkname Fn10310 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10310
-func Fn10310(*base.Module, int32, int32)
+//go:linkname Fn10311 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10311
+func Fn10311(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn10313 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10313
-func Fn10313(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10314 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10314
+func Fn10314(*base.Module, int32, int32) int32
 
-//go:linkname Fn10316 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10316
-func Fn10316(*base.Module, int32, int32) int32
+//go:linkname Fn10318 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10318
+func Fn10318(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn10320 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10320
-func Fn10320(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10323 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10323
+func Fn10323(*base.Module, int32, int32) int32
 
-//go:linkname Fn10325 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10325
-func Fn10325(*base.Module, int32, int32) int32
+//go:linkname Fn10350 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10350
+func Fn10350(*base.Module, int32)
 
-//go:linkname Fn10352 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10352
-func Fn10352(*base.Module, int32)
+//go:linkname Fn10356 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10356
+func Fn10356(*base.Module, int32) int32
 
-//go:linkname Fn10358 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10358
+//go:linkname Fn10358 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10358
 func Fn10358(*base.Module, int32) int32
 
-//go:linkname Fn10360 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10360
-func Fn10360(*base.Module, int32) int32
+//go:linkname Fn10373 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10373
+func Fn10373(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn10375 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10375
-func Fn10375(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn10385 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10385
+func Fn10385(*base.Module, int32) int32
 
-//go:linkname Fn10387 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10387
-func Fn10387(*base.Module, int32) int32
+//go:linkname Fn10389 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10389
+func Fn10389(*base.Module, int32) int32
 
-//go:linkname Fn10391 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10391
-func Fn10391(*base.Module, int32) int32
+//go:linkname Fn10410 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10410
+func Fn10410(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn10412 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10412
-func Fn10412(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn10423 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10423
+func Fn10423(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn10425 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn10425
-func Fn10425(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10452 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10452
+func Fn10452(*base.Module, int32)
 
-//go:linkname Fn10454 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10454
-func Fn10454(*base.Module, int32)
+//go:linkname Fn10560 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10560
+func Fn10560(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn10562 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10562
-func Fn10562(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10610 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10610
+func Fn10610(*base.Module, int32)
 
-//go:linkname Fn10612 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10612
-func Fn10612(*base.Module, int32)
+//go:linkname Fn10631 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10631
+func Fn10631(*base.Module, int32)
 
-//go:linkname Fn10633 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10633
-func Fn10633(*base.Module, int32)
+//go:linkname Fn10632 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10632
+func Fn10632(*base.Module, int32)
 
-//go:linkname Fn10634 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10634
-func Fn10634(*base.Module, int32)
+//go:linkname Fn10638 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10638
+func Fn10638(*base.Module, int32) int32
 
-//go:linkname Fn10640 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10640
-func Fn10640(*base.Module, int32) int32
+//go:linkname Fn10644 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10644
+func Fn10644(*base.Module, int32)
 
-//go:linkname Fn10646 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10646
-func Fn10646(*base.Module, int32)
+//go:linkname Fn10647 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10647
+func Fn10647(*base.Module, int32)
 
-//go:linkname Fn10649 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10649
-func Fn10649(*base.Module, int32)
+//go:linkname Fn10650 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10650
+func Fn10650(*base.Module, int32, int32)
 
-//go:linkname Fn10652 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10652
-func Fn10652(*base.Module, int32, int32)
+//go:linkname Fn10654 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10654
+func Fn10654(*base.Module, int32)
 
-//go:linkname Fn10656 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10656
-func Fn10656(*base.Module, int32)
+//go:linkname Fn10663 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10663
+func Fn10663(*base.Module, int32, int32) int32
 
-//go:linkname Fn10665 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10665
-func Fn10665(*base.Module, int32, int32) int32
+//go:linkname Fn10694 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10694
+func Fn10694(*base.Module, int32)
 
-//go:linkname Fn10696 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10696
-func Fn10696(*base.Module, int32)
+//go:linkname Fn10702 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10702
+func Fn10702(*base.Module, int32) int32
 
-//go:linkname Fn10704 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10704
-func Fn10704(*base.Module, int32) int32
+//go:linkname Fn10719 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10719
+func Fn10719(*base.Module, int32) int32
 
-//go:linkname Fn10721 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10721
-func Fn10721(*base.Module, int32) int32
+//go:linkname Fn10731 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10731
+func Fn10731(*base.Module, int32, int32)
 
-//go:linkname Fn10733 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10733
-func Fn10733(*base.Module, int32, int32)
+//go:linkname Fn10747 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10747
+func Fn10747(*base.Module, int32) int32
 
-//go:linkname Fn10749 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10749
-func Fn10749(*base.Module, int32) int32
+//go:linkname Fn10762 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10762
+func Fn10762(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn10764 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10764
-func Fn10764(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10771 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10771
+func Fn10771(*base.Module, int32, int32) int32
 
-//go:linkname Fn10773 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10773
-func Fn10773(*base.Module, int32, int32) int32
+//go:linkname Fn10778 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10778
+func Fn10778(*base.Module, int32) int32
 
-//go:linkname Fn10780 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10780
-func Fn10780(*base.Module, int32) int32
+//go:linkname Fn10779 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10779
+func Fn10779(*base.Module, int32)
 
-//go:linkname Fn10781 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10781
-func Fn10781(*base.Module, int32)
+//go:linkname Fn10787 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10787
+func Fn10787(*base.Module, int32) int32
 
-//go:linkname Fn10789 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn10789
-func Fn10789(*base.Module, int32) int32
+//go:linkname Fn10791 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10791
+func Fn10791(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn10793 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10793
-func Fn10793(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10800 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10800
+func Fn10800(*base.Module, int32) int32
 
-//go:linkname Fn10802 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10802
-func Fn10802(*base.Module, int32) int32
+//go:linkname Fn10804 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10804
+func Fn10804(*base.Module, int32) int32
 
-//go:linkname Fn10806 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10806
-func Fn10806(*base.Module, int32) int32
+//go:linkname Fn10805 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn10805
+func Fn10805(*base.Module, int32, int32)
 
-//go:linkname Fn10807 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn10807
-func Fn10807(*base.Module, int32, int32)
+//go:linkname Fn10813 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10813
+func Fn10813(*base.Module, int32)
 
-//go:linkname Fn10815 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10815
-func Fn10815(*base.Module, int32)
+//go:linkname Fn10830 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10830
+func Fn10830(*base.Module, int32, int32)
 
-//go:linkname Fn10832 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10832
-func Fn10832(*base.Module, int32, int32)
+//go:linkname Fn10831 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10831
+func Fn10831(*base.Module, int32) int32
 
-//go:linkname Fn10833 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10833
-func Fn10833(*base.Module, int32) int32
+//go:linkname Fn10834 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10834
+func Fn10834(*base.Module, int32) int32
 
-//go:linkname Fn10836 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10836
-func Fn10836(*base.Module, int32) int32
+//go:linkname Fn10882 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10882
+func Fn10882(*base.Module, int32, int32, int32)
+
+//go:linkname Fn10883 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10883
+func Fn10883(*base.Module, int32, int32) int32
 
 //go:linkname Fn10884 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10884
-func Fn10884(*base.Module, int32, int32, int32)
+func Fn10884(*base.Module, int32) int32
 
-//go:linkname Fn10885 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10885
-func Fn10885(*base.Module, int32, int32) int32
+//go:linkname Fn10887 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10887
+func Fn10887(*base.Module, int32) int32
 
-//go:linkname Fn10886 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10886
-func Fn10886(*base.Module, int32) int32
+//go:linkname Fn10888 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10888
+func Fn10888(*base.Module, int32, int32, int32)
 
-//go:linkname Fn10889 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10889
-func Fn10889(*base.Module, int32) int32
+//go:linkname Fn10889 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10889
+func Fn10889(*base.Module, int32, int32)
 
-//go:linkname Fn10890 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10890
-func Fn10890(*base.Module, int32, int32, int32)
+//go:linkname Fn10892 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10892
+func Fn10892(*base.Module, int32) int32
 
-//go:linkname Fn10891 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10891
-func Fn10891(*base.Module, int32, int32)
+//go:linkname Fn10893 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10893
+func Fn10893(*base.Module, int32) int32
 
-//go:linkname Fn10894 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10894
+//go:linkname Fn10894 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10894
 func Fn10894(*base.Module, int32) int32
 
-//go:linkname Fn10895 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10895
+//go:linkname Fn10895 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10895
 func Fn10895(*base.Module, int32) int32
 
-//go:linkname Fn10896 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10896
-func Fn10896(*base.Module, int32) int32
+//go:linkname Fn10896 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10896
+func Fn10896(*base.Module, int32, int32, int32)
 
-//go:linkname Fn10897 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn10897
-func Fn10897(*base.Module, int32) int32
+//go:linkname Fn10897 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10897
+func Fn10897(*base.Module, int32, int32, int32)
 
-//go:linkname Fn10898 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10898
-func Fn10898(*base.Module, int32, int32, int32)
+//go:linkname Fn10903 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10903
+func Fn10903(*base.Module, int32) int32
 
-//go:linkname Fn10899 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10899
-func Fn10899(*base.Module, int32, int32, int32)
+//go:linkname Fn10929 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10929
+func Fn10929(*base.Module, int32) int32
 
-//go:linkname Fn10905 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10905
-func Fn10905(*base.Module, int32) int32
+//go:linkname Fn10940 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10940
+func Fn10940(*base.Module, int32) int32
 
-//go:linkname Fn10931 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10931
-func Fn10931(*base.Module, int32) int32
+//go:linkname Fn10946 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10946
+func Fn10946(*base.Module, int32) int32
 
-//go:linkname Fn10942 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10942
-func Fn10942(*base.Module, int32) int32
+//go:linkname Fn10957 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10957
+func Fn10957(*base.Module, int32) int32
 
-//go:linkname Fn10948 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10948
-func Fn10948(*base.Module, int32) int32
+//go:linkname Fn10967 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10967
+func Fn10967(*base.Module, int32) int32
 
-//go:linkname Fn10959 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10959
-func Fn10959(*base.Module, int32) int32
+//go:linkname Fn10971 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10971
+func Fn10971(*base.Module, int32) int32
 
-//go:linkname Fn10969 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10969
-func Fn10969(*base.Module, int32) int32
+//go:linkname Fn11000 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11000
+func Fn11000(*base.Module, int32) int32
 
-//go:linkname Fn10973 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn10973
-func Fn10973(*base.Module, int32) int32
+//go:linkname Fn11023 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11023
+func Fn11023(*base.Module, int32) int32
 
-//go:linkname Fn11002 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11002
-func Fn11002(*base.Module, int32) int32
+//go:linkname Fn11034 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11034
+func Fn11034(*base.Module, int32, int32) int32
 
-//go:linkname Fn11025 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11025
-func Fn11025(*base.Module, int32) int32
+//go:linkname Fn11097 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn11097
+func Fn11097(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn11036 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11036
-func Fn11036(*base.Module, int32, int32) int32
+//go:linkname Fn11134 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11134
+func Fn11134(*base.Module, int32)
 
-//go:linkname Fn11099 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn11099
-func Fn11099(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn11135 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11135
+func Fn11135(*base.Module, int32, int32)
 
-//go:linkname Fn11136 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11136
-func Fn11136(*base.Module, int32)
+//go:linkname Fn11138 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11138
+func Fn11138(*base.Module, int32, int32)
 
-//go:linkname Fn11137 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11137
-func Fn11137(*base.Module, int32, int32)
+//go:linkname Fn11142 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11142
+func Fn11142(*base.Module, int32)
 
-//go:linkname Fn11140 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11140
-func Fn11140(*base.Module, int32, int32)
+//go:linkname Fn11143 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11143
+func Fn11143(*base.Module, int32)
 
 //go:linkname Fn11145 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11145
-func Fn11145(*base.Module, int32)
+func Fn11145(*base.Module, int32, int32)
 
-//go:linkname Fn11147 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11147
-func Fn11147(*base.Module, int32, int32)
+//go:linkname Fn11148 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11148
+func Fn11148(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11150 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11150
-func Fn11150(*base.Module, int32, int32, int32)
+//go:linkname Fn11185 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11185
+func Fn11185(*base.Module, int32)
 
-//go:linkname Fn11187 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11187
-func Fn11187(*base.Module, int32)
+//go:linkname Fn11187 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11187
+func Fn11187(*base.Module, int32, int32)
 
-//go:linkname Fn11189 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11189
-func Fn11189(*base.Module, int32, int32)
+//go:linkname Fn11197 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11197
+func Fn11197(*base.Module, int32)
 
-//go:linkname Fn11203 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11203
-func Fn11203(*base.Module, int32, int32)
+//go:linkname Fn11201 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11201
+func Fn11201(*base.Module, int32, int32)
 
-//go:linkname Fn11206 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11206
-func Fn11206(*base.Module, int32, int32) int32
+//go:linkname Fn11204 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11204
+func Fn11204(*base.Module, int32, int32) int32
 
-//go:linkname Fn11214 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11214
-func Fn11214(*base.Module, int32) int32
+//go:linkname Fn11212 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11212
+func Fn11212(*base.Module, int32) int32
 
-//go:linkname Fn11228 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11228
-func Fn11228(*base.Module, int32) int32
+//go:linkname Fn11226 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11226
+func Fn11226(*base.Module, int32) int32
 
-//go:linkname Fn11236 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11236
-func Fn11236(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn11234 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11234
+func Fn11234(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn11237 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11237
-func Fn11237(*base.Module, int32, int64, int32, int32, int32, int32) int32
+//go:linkname Fn11235 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11235
+func Fn11235(*base.Module, int32, int64, int32, int32, int32, int32) int32
 
-//go:linkname Fn11242 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11242
-func Fn11242(*base.Module, int32, int32) int32
+//go:linkname Fn11240 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11240
+func Fn11240(*base.Module, int32, int32) int32
 
-//go:linkname Fn11243 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11243
-func Fn11243(*base.Module, int32) int32
+//go:linkname Fn11241 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11241
+func Fn11241(*base.Module, int32) int32
 
-//go:linkname Fn11244 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11244
-func Fn11244(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn11242 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11242
+func Fn11242(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn11265 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11265
+//go:linkname Fn11263 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11263
+func Fn11263(*base.Module, int32, int32)
+
+//go:linkname Fn11264 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11264
+func Fn11264(*base.Module, int32, int32)
+
+//go:linkname Fn11265 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11265
 func Fn11265(*base.Module, int32, int32)
 
 //go:linkname Fn11266 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11266
-func Fn11266(*base.Module, int32, int32)
+func Fn11266(*base.Module, int32)
 
-//go:linkname Fn11267 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11267
-func Fn11267(*base.Module, int32, int32)
+//go:linkname Fn11269 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11269
+func Fn11269(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn11268 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11268
-func Fn11268(*base.Module, int32)
+//go:linkname Fn11270 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11270
+func Fn11270(*base.Module, int32, int32) int32
 
-//go:linkname Fn11271 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11271
-func Fn11271(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11277 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11277
+func Fn11277(*base.Module, int32, int32) int32
 
-//go:linkname Fn11272 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11272
-func Fn11272(*base.Module, int32, int32) int32
+//go:linkname Fn11293 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11293
+func Fn11293(*base.Module, int32, int32) int32
 
-//go:linkname Fn11279 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11279
-func Fn11279(*base.Module, int32, int32) int32
+//go:linkname Fn11294 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11294
+func Fn11294(*base.Module, int32, int32) int32
 
-//go:linkname Fn11295 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11295
-func Fn11295(*base.Module, int32, int32) int32
+//go:linkname Fn11295 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11295
+func Fn11295(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11296 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11296
-func Fn11296(*base.Module, int32, int32) int32
+//go:linkname Fn11296 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11296
+func Fn11296(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn11297 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11297
-func Fn11297(*base.Module, int32, int32, int32)
-
-//go:linkname Fn11298 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11298
+//go:linkname Fn11298 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11298
 func Fn11298(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn11300 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11300
-func Fn11300(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11305 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11305
+func Fn11305(*base.Module, int32, int32) int32
 
 //go:linkname Fn11307 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11307
-func Fn11307(*base.Module, int32, int32) int32
+func Fn11307(*base.Module, int32, int32)
 
-//go:linkname Fn11309 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11309
-func Fn11309(*base.Module, int32, int32)
+//go:linkname Fn11314 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11314
+func Fn11314(*base.Module, int32, int32, int32) int32
+
+//go:linkname Fn11315 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11315
+func Fn11315(*base.Module, int32)
 
 //go:linkname Fn11316 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11316
 func Fn11316(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn11317 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11317
-func Fn11317(*base.Module, int32)
+//go:linkname Fn11320 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11320
+func Fn11320(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11318 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11318
-func Fn11318(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11322 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11322
+func Fn11322(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11322 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11322
-func Fn11322(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11387 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11387
+func Fn11387(*base.Module, int32, int32)
 
-//go:linkname Fn11324 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11324
-func Fn11324(*base.Module, int32, int32, int32)
+//go:linkname Fn11414 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11414
+func Fn11414(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn11389 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11389
-func Fn11389(*base.Module, int32, int32)
+//go:linkname Fn11420 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11420
+func Fn11420(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11416 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11416
-func Fn11416(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11421 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11421
+func Fn11421(*base.Module, int32) int32
 
-//go:linkname Fn11422 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11422
-func Fn11422(*base.Module, int32, int32, int32)
+//go:linkname Fn11449 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11449
+func Fn11449(*base.Module, int32)
 
-//go:linkname Fn11423 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11423
-func Fn11423(*base.Module, int32) int32
+//go:linkname Fn11452 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11452
+func Fn11452(*base.Module, int32)
 
-//go:linkname Fn11451 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11451
-func Fn11451(*base.Module, int32)
+//go:linkname Fn11475 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11475
+func Fn11475(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11454 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11454
-func Fn11454(*base.Module, int32)
+//go:linkname Fn11480 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11480
+func Fn11480(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11477 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11477
-func Fn11477(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11521 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11521
+func Fn11521(*base.Module, int32, int32)
 
-//go:linkname Fn11482 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11482
-func Fn11482(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11522 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11522
+func Fn11522(*base.Module, int32)
 
-//go:linkname Fn11523 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11523
-func Fn11523(*base.Module, int32, int32)
-
-//go:linkname Fn11524 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11524
-func Fn11524(*base.Module, int32)
+//go:linkname Fn11529 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11529
+func Fn11529(*base.Module, int32)
 
 //go:linkname Fn11531 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11531
-func Fn11531(*base.Module, int32)
+func Fn11531(*base.Module, int32) int32
 
-//go:linkname Fn11533 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11533
-func Fn11533(*base.Module, int32) int32
+//go:linkname Fn11533 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11533
+func Fn11533(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn11535 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11535
-func Fn11535(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11535 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11535
+func Fn11535(*base.Module, int32) int32
 
 //go:linkname Fn11537 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11537
-func Fn11537(*base.Module, int32) int32
+func Fn11537(*base.Module, int32) int64
 
 //go:linkname Fn11539 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11539
 func Fn11539(*base.Module, int32) int64
 
-//go:linkname Fn11541 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11541
-func Fn11541(*base.Module, int32) int64
+//go:linkname Fn11544 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11544
+func Fn11544(*base.Module, int32) int32
 
-//go:linkname Fn11546 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11546
-func Fn11546(*base.Module, int32) int32
+//go:linkname Fn11548 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11548
+func Fn11548(*base.Module, int32)
 
-//go:linkname Fn11550 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11550
-func Fn11550(*base.Module, int32)
+//go:linkname Fn11551 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11551
+func Fn11551(*base.Module, int32) int32
 
-//go:linkname Fn11553 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11553
-func Fn11553(*base.Module, int32) int32
+//go:linkname Fn11559 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11559
+func Fn11559(*base.Module, int32)
 
-//go:linkname Fn11561 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11561
-func Fn11561(*base.Module, int32)
+//go:linkname Fn11568 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11568
+func Fn11568(*base.Module, int32, int32) int32
 
-//go:linkname Fn11570 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11570
-func Fn11570(*base.Module, int32, int32) int32
+//go:linkname Fn11573 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11573
+func Fn11573(*base.Module, int32, int64) int32
 
-//go:linkname Fn11575 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11575
-func Fn11575(*base.Module, int32, int64) int32
+//go:linkname Fn11574 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11574
+func Fn11574(*base.Module, int32)
 
 //go:linkname Fn11576 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11576
-func Fn11576(*base.Module, int32)
+func Fn11576(*base.Module, int32, int32)
 
-//go:linkname Fn11578 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11578
+//go:linkname Fn11578 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11578
 func Fn11578(*base.Module, int32, int32)
 
 //go:linkname Fn11580 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11580
 func Fn11580(*base.Module, int32, int32)
 
-//go:linkname Fn11582 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11582
-func Fn11582(*base.Module, int32, int32)
+//go:linkname Fn11585 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11585
+func Fn11585(*base.Module, int32, int32)
 
-//go:linkname Fn11587 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11587
-func Fn11587(*base.Module, int32, int32)
+//go:linkname Fn11587 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn11587
+func Fn11587(*base.Module, int32) int32
 
-//go:linkname Fn11589 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn11589
+//go:linkname Fn11589 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11589
 func Fn11589(*base.Module, int32) int32
 
-//go:linkname Fn11591 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11591
-func Fn11591(*base.Module, int32) int32
+//go:linkname Fn11596 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11596
+func Fn11596(*base.Module, int32, int32) int32
 
-//go:linkname Fn11598 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11598
-func Fn11598(*base.Module, int32, int32) int32
+//go:linkname Fn11603 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11603
+func Fn11603(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11605 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11605
-func Fn11605(*base.Module, int32, int32, int32)
+//go:linkname Fn11604 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11604
+func Fn11604(*base.Module, int32, int32)
 
 //go:linkname Fn11606 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11606
-func Fn11606(*base.Module, int32, int32)
+func Fn11606(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11608 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11608
-func Fn11608(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11674 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11674
+func Fn11674(*base.Module, int32)
 
-//go:linkname Fn11676 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11676
-func Fn11676(*base.Module, int32)
+//go:linkname Fn11679 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11679
+func Fn11679(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11681 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11681
-func Fn11681(*base.Module, int32, int32, int32)
+//go:linkname Fn11684 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11684
+func Fn11684(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11686 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11686
-func Fn11686(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11687 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11687
+func Fn11687(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11689 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11689
-func Fn11689(*base.Module, int32, int32, int32)
+//go:linkname Fn11688 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11688
+func Fn11688(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn11690 github.com/tyzerrr/spanneranalyzerwasm2go/p1.Fn11690
-func Fn11690(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11691 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11691
+func Fn11691(*base.Module, int32, int32)
 
-//go:linkname Fn11693 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11693
-func Fn11693(*base.Module, int32, int32)
+//go:linkname Fn11697 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11697
+func Fn11697(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11699 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11699
-func Fn11699(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11732 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11732
+func Fn11732(*base.Module, int32)
 
-//go:linkname Fn11734 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11734
-func Fn11734(*base.Module, int32)
+//go:linkname Fn11738 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11738
+func Fn11738(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11737 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11737
-func Fn11737(*base.Module, int32)
+//go:linkname Fn11767 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11767
+func Fn11767(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11740 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11740
-func Fn11740(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11796 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11796
+func Fn11796(*base.Module, int32, int32)
 
-//go:linkname Fn11769 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11769
-func Fn11769(*base.Module, int32, int32, int32)
+//go:linkname Fn11797 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11797
+func Fn11797(*base.Module, int32) int32
 
-//go:linkname Fn11798 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11798
-func Fn11798(*base.Module, int32, int32)
+//go:linkname Fn11810 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11810
+func Fn11810(*base.Module, int64, int32, int32, int32) int32
 
-//go:linkname Fn11799 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11799
-func Fn11799(*base.Module, int32) int32
+//go:linkname Fn11813 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11813
+func Fn11813(*base.Module, int32, int32) int32
 
-//go:linkname Fn11812 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11812
-func Fn11812(*base.Module, int64, int32, int32, int32) int32
+//go:linkname Fn11814 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11814
+func Fn11814(*base.Module, int32, int32) int32
 
-//go:linkname Fn11815 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11815
-func Fn11815(*base.Module, int32, int32) int32
+//go:linkname Fn11816 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11816
+func Fn11816(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn11816 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11816
-func Fn11816(*base.Module, int32, int32) int32
+//go:linkname Fn11817 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11817
+func Fn11817(*base.Module, int32) int32
 
-//go:linkname Fn11818 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11818
-func Fn11818(*base.Module, int32, int32, int32) int32
+//go:linkname Fn11819 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11819
+func Fn11819(*base.Module, int32, int32, int32, int64, int32, int32) int32
 
-//go:linkname Fn11819 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11819
-func Fn11819(*base.Module, int32) int32
+//go:linkname Fn11822 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11822
+func Fn11822(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn11821 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11821
-func Fn11821(*base.Module, int32, int32, int32, int64, int32, int32) int32
+//go:linkname Fn11838 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11838
+func Fn11838(*base.Module, int32, int32) int32
 
-//go:linkname Fn11824 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11824
-func Fn11824(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn11848 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11848
+func Fn11848(*base.Module, int32, int32) int32
 
-//go:linkname Fn11840 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11840
-func Fn11840(*base.Module, int32, int32) int32
+//go:linkname Fn11849 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11849
+func Fn11849(*base.Module, int32) int32
 
-//go:linkname Fn11850 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11850
-func Fn11850(*base.Module, int32, int32) int32
-
-//go:linkname Fn11851 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11851
-func Fn11851(*base.Module, int32) int32
+//go:linkname Fn11853 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11853
+func Fn11853(*base.Module, int32, int32) int32
 
 //go:linkname Fn11855 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11855
-func Fn11855(*base.Module, int32, int32) int32
+func Fn11855(*base.Module, int32)
 
-//go:linkname Fn11857 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11857
-func Fn11857(*base.Module, int32)
+//go:linkname Fn11860 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11860
+func Fn11860(*base.Module, int32)
 
-//go:linkname Fn11862 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11862
-func Fn11862(*base.Module, int32)
+//go:linkname Fn11867 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11867
+func Fn11867(*base.Module, int32)
 
-//go:linkname Fn11869 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11869
-func Fn11869(*base.Module, int32)
+//go:linkname Fn11868 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11868
+func Fn11868(*base.Module, int32)
 
-//go:linkname Fn11870 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11870
-func Fn11870(*base.Module, int32)
+//go:linkname Fn11870 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11870
+func Fn11870(*base.Module, int32, int32) int32
+
+//go:linkname Fn11871 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11871
+func Fn11871(*base.Module, int32, int32) int32
 
 //go:linkname Fn11872 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11872
 func Fn11872(*base.Module, int32, int32) int32
 
-//go:linkname Fn11873 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11873
-func Fn11873(*base.Module, int32, int32) int32
+//go:linkname Fn11875 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11875
+func Fn11875(*base.Module, int32)
 
-//go:linkname Fn11874 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11874
-func Fn11874(*base.Module, int32, int32) int32
+//go:linkname Fn11884 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11884
+func Fn11884(*base.Module, int32)
 
-//go:linkname Fn11877 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11877
-func Fn11877(*base.Module, int32)
+//go:linkname Fn11885 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn11885
+func Fn11885(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11886 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11886
-func Fn11886(*base.Module, int32)
+//go:linkname Fn11887 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn11887
+func Fn11887(*base.Module, int32, int32)
 
-//go:linkname Fn11887 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn11887
-func Fn11887(*base.Module, int32, int32, int32)
+//go:linkname Fn11890 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11890
+func Fn11890(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11889 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn11889
-func Fn11889(*base.Module, int32, int32)
+//go:linkname Fn11897 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11897
+func Fn11897(*base.Module, int32, int64, int32, int32, int32, int32) int32
 
-//go:linkname Fn11892 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11892
-func Fn11892(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11900 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11900
+func Fn11900(*base.Module, int32) int32
 
-//go:linkname Fn11899 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11899
-func Fn11899(*base.Module, int32, int64, int32, int32, int32, int32) int32
+//go:linkname Fn11901 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11901
+func Fn11901(*base.Module, int32, int32, int32)
 
-//go:linkname Fn11902 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11902
-func Fn11902(*base.Module, int32) int32
+//go:linkname Fn11915 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11915
+func Fn11915(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11903 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn11903
-func Fn11903(*base.Module, int32, int32, int32)
+//go:linkname Fn11933 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11933
+func Fn11933(*base.Module, int32, int32)
 
-//go:linkname Fn11917 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn11917
-func Fn11917(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn11936 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11936
+func Fn11936(*base.Module, int32, int32, int32, int64, int32, int64) int32
 
-//go:linkname Fn11935 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11935
-func Fn11935(*base.Module, int32, int32)
+//go:linkname Fn11937 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11937
+func Fn11937(*base.Module, int32, int32, int32, int64, int32, int64) int32
 
-//go:linkname Fn11938 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn11938
-func Fn11938(*base.Module, int32, int32, int32, int64, int32, int64) int32
+//go:linkname Fn12007 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12007
+func Fn12007(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn11939 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn11939
-func Fn11939(*base.Module, int32, int32, int32, int64, int32, int64) int32
+//go:linkname Fn12043 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12043
+func Fn12043(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn12009 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12009
-func Fn12009(*base.Module, int32, int32, int32, int32)
-
-//go:linkname Fn12045 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12045
-func Fn12045(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn12108 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12108
+func Fn12108(*base.Module, int32, int32) int32
 
 //go:linkname Fn12110 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12110
 func Fn12110(*base.Module, int32, int32) int32
 
-//go:linkname Fn12112 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12112
-func Fn12112(*base.Module, int32, int32) int32
+//go:linkname Fn12145 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12145
+func Fn12145(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn12147 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12147
-func Fn12147(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn12149 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12149
+func Fn12149(*base.Module, int32, int32) int32
 
-//go:linkname Fn12151 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12151
-func Fn12151(*base.Module, int32, int32) int32
+//go:linkname Fn12150 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12150
+func Fn12150(*base.Module, int32)
 
-//go:linkname Fn12152 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12152
-func Fn12152(*base.Module, int32)
+//go:linkname Fn12153 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12153
+func Fn12153(*base.Module, int32, int32) int32
 
-//go:linkname Fn12155 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12155
-func Fn12155(*base.Module, int32, int32) int32
+//go:linkname Fn12154 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12154
+func Fn12154(*base.Module, int32) int32
 
 //go:linkname Fn12156 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12156
 func Fn12156(*base.Module, int32) int32
 
-//go:linkname Fn12158 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12158
-func Fn12158(*base.Module, int32) int32
+//go:linkname Fn12157 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12157
+func Fn12157(*base.Module, int32, int32) int32
 
-//go:linkname Fn12159 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12159
-func Fn12159(*base.Module, int32, int32) int32
+//go:linkname Fn12160 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12160
+func Fn12160(*base.Module, int32, int32) int32
 
-//go:linkname Fn12162 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12162
-func Fn12162(*base.Module, int32, int32) int32
+//go:linkname Fn12163 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12163
+func Fn12163(*base.Module, int32, int32) int32
 
-//go:linkname Fn12165 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12165
-func Fn12165(*base.Module, int32, int32) int32
+//go:linkname Fn12164 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12164
+func Fn12164(*base.Module, int32, int32) int32
 
-//go:linkname Fn12166 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12166
+//go:linkname Fn12165 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12165
+func Fn12165(*base.Module, int32, int32)
+
+//go:linkname Fn12166 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn12166
 func Fn12166(*base.Module, int32, int32) int32
 
-//go:linkname Fn12167 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12167
-func Fn12167(*base.Module, int32, int32)
+//go:linkname Fn12174 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12174
+func Fn12174(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn12168 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn12168
-func Fn12168(*base.Module, int32, int32) int32
+//go:linkname Fn12175 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12175
+func Fn12175(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn12176 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12176
-func Fn12176(*base.Module, int32, int32, int32) int32
+//go:linkname Fn12178 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12178
+func Fn12178(*base.Module, int32, int32) int32
 
-//go:linkname Fn12177 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12177
-func Fn12177(*base.Module, int32, int32, int32) int32
+//go:linkname Fn12191 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn12191
+func Fn12191(*base.Module, int64, int32, int32, int32) int32
 
-//go:linkname Fn12180 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12180
-func Fn12180(*base.Module, int32, int32) int32
+//go:linkname Fn12199 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12199
+func Fn12199(*base.Module, int32, int32)
 
-//go:linkname Fn12193 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn12193
-func Fn12193(*base.Module, int64, int32, int32, int32) int32
+//go:linkname Fn12200 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12200
+func Fn12200(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn12201 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12201
-func Fn12201(*base.Module, int32, int32)
+//go:linkname Fn12201 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12201
+func Fn12201(*base.Module, int32, int32, int32)
 
-//go:linkname Fn12202 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12202
-func Fn12202(*base.Module, int32, int32, int32) int32
+//go:linkname Fn12204 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12204
+func Fn12204(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn12203 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12203
-func Fn12203(*base.Module, int32, int32, int32)
+//go:linkname Fn12212 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12212
+func Fn12212(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn12206 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12206
-func Fn12206(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn12214 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12214
+func Fn12214(*base.Module, int32, int32, int32)
 
-//go:linkname Fn12214 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12214
-func Fn12214(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn12223 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12223
+func Fn12223(*base.Module, int32, int32) int32
 
-//go:linkname Fn12216 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12216
-func Fn12216(*base.Module, int32, int32, int32)
+//go:linkname Fn12224 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12224
+func Fn12224(*base.Module, int32, int32) int32
 
-//go:linkname Fn12225 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12225
+//go:linkname Fn12225 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12225
 func Fn12225(*base.Module, int32, int32) int32
 
-//go:linkname Fn12226 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12226
-func Fn12226(*base.Module, int32, int32) int32
+//go:linkname Fn12241 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12241
+func Fn12241(*base.Module, int32, int32) int32
 
-//go:linkname Fn12227 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12227
-func Fn12227(*base.Module, int32, int32) int32
+//go:linkname Fn12256 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12256
+func Fn12256(*base.Module, int32) int32
 
-//go:linkname Fn12243 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12243
-func Fn12243(*base.Module, int32, int32) int32
+//go:linkname Fn12364 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn12364
+func Fn12364(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn12258 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12258
-func Fn12258(*base.Module, int32) int32
-
-//go:linkname Fn12366 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn12366
-func Fn12366(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn12380 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12380
+func Fn12380(*base.Module, int32)
 
 //go:linkname Fn12382 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12382
 func Fn12382(*base.Module, int32)
 
-//go:linkname Fn12384 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12384
-func Fn12384(*base.Module, int32)
+//go:linkname Fn12402 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12402
+func Fn12402(*base.Module, int32, int32, int32)
 
-//go:linkname Fn12404 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12404
-func Fn12404(*base.Module, int32, int32, int32)
+//go:linkname Fn12411 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn12411
+func Fn12411(*base.Module, int32, int32)
 
-//go:linkname Fn12413 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn12413
-func Fn12413(*base.Module, int32, int32)
+//go:linkname Fn12437 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn12437
+func Fn12437(*base.Module, int32, int32, int32)
 
-//go:linkname Fn12439 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn12439
-func Fn12439(*base.Module, int32, int32, int32)
+//go:linkname Fn12441 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12441
+func Fn12441(*base.Module, int32, int32)
 
-//go:linkname Fn12443 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12443
-func Fn12443(*base.Module, int32, int32)
+//go:linkname Fn12457 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12457
+func Fn12457(*base.Module, int32, int32)
 
-//go:linkname Fn12459 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12459
-func Fn12459(*base.Module, int32, int32)
+//go:linkname Fn12464 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12464
+func Fn12464(*base.Module, int32, int32) int32
 
-//go:linkname Fn12466 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12466
-func Fn12466(*base.Module, int32, int32) int32
+//go:linkname Fn12468 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12468
+func Fn12468(*base.Module, int32) int32
 
-//go:linkname Fn12470 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12470
-func Fn12470(*base.Module, int32) int32
+//go:linkname Fn12477 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12477
+func Fn12477(*base.Module, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn12479 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12479
-func Fn12479(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn12480 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12480
+func Fn12480(*base.Module, int32, int32)
 
-//go:linkname Fn12482 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12482
-func Fn12482(*base.Module, int32, int32)
+//go:linkname Fn12482 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12482
+func Fn12482(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn12484 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12484
-func Fn12484(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn12494 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12494
+func Fn12494(*base.Module, int32, int32) int32
 
-//go:linkname Fn12496 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12496
-func Fn12496(*base.Module, int32, int32) int32
+//go:linkname Fn12501 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12501
+func Fn12501(*base.Module, int32, int32)
 
-//go:linkname Fn12503 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12503
-func Fn12503(*base.Module, int32, int32)
+//go:linkname Fn12502 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12502
+func Fn12502(*base.Module, int32) int32
 
 //go:linkname Fn12504 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12504
-func Fn12504(*base.Module, int32) int32
+func Fn12504(*base.Module, int32, int32)
 
-//go:linkname Fn12506 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12506
-func Fn12506(*base.Module, int32, int32)
+//go:linkname Fn12505 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12505
+func Fn12505(*base.Module, int32, int32)
 
-//go:linkname Fn12507 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12507
-func Fn12507(*base.Module, int32, int32)
+//go:linkname Fn12529 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12529
+func Fn12529(*base.Module, int32, int32)
 
-//go:linkname Fn12531 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12531
-func Fn12531(*base.Module, int32, int32)
+//go:linkname Fn12533 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12533
+func Fn12533(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn12535 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12535
-func Fn12535(*base.Module, int32, int32, int32) int32
+//go:linkname Fn12545 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12545
+func Fn12545(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn12547 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12547
-func Fn12547(*base.Module, int32, int32, int32) int32
+//go:linkname Fn12550 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12550
+func Fn12550(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn12552 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12552
-func Fn12552(*base.Module, int32, int32, int32) int32
+//go:linkname Fn12551 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12551
+func Fn12551(*base.Module, int32, int32) int32
 
-//go:linkname Fn12553 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12553
-func Fn12553(*base.Module, int32, int32) int32
+//go:linkname Fn12557 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12557
+func Fn12557(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn12559 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12559
-func Fn12559(*base.Module, int32, int32, int32) int32
+//go:linkname Fn12562 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12562
+func Fn12562(*base.Module, int32) int32
 
 //go:linkname Fn12564 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12564
 func Fn12564(*base.Module, int32) int32
 
-//go:linkname Fn12566 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12566
-func Fn12566(*base.Module, int32) int32
+//go:linkname Fn12570 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12570
+func Fn12570(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn12572 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12572
-func Fn12572(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn12602 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12602
+func Fn12602(*base.Module, int32)
 
-//go:linkname Fn12604 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12604
-func Fn12604(*base.Module, int32)
+//go:linkname Fn12620 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12620
+func Fn12620(*base.Module, int32)
 
-//go:linkname Fn12622 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12622
-func Fn12622(*base.Module, int32)
+//go:linkname Fn12643 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12643
+func Fn12643(*base.Module, int32)
 
-//go:linkname Fn12645 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12645
-func Fn12645(*base.Module, int32)
+//go:linkname Fn12676 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12676
+func Fn12676(*base.Module, int32) int32
 
-//go:linkname Fn12678 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12678
-func Fn12678(*base.Module, int32) int32
+//go:linkname Fn12686 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12686
+func Fn12686(*base.Module, int32) int32
 
-//go:linkname Fn12688 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12688
-func Fn12688(*base.Module, int32) int32
+//go:linkname Fn12689 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12689
+func Fn12689(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn12691 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12691
-func Fn12691(*base.Module, int32, int32, int32) int32
+//go:linkname Fn12696 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12696
+func Fn12696(*base.Module, int32, int32)
 
-//go:linkname Fn12698 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12698
-func Fn12698(*base.Module, int32, int32)
+//go:linkname Fn12703 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12703
+func Fn12703(*base.Module, int32) int32
 
-//go:linkname Fn12705 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12705
-func Fn12705(*base.Module, int32) int32
+//go:linkname Fn12711 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12711
+func Fn12711(*base.Module, int32) int32
 
 //go:linkname Fn12713 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12713
 func Fn12713(*base.Module, int32) int32
 
-//go:linkname Fn12715 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12715
-func Fn12715(*base.Module, int32) int32
+//go:linkname Fn12719 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12719
+func Fn12719(*base.Module, int32) int32
 
-//go:linkname Fn12721 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12721
-func Fn12721(*base.Module, int32) int32
+//go:linkname Fn12726 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12726
+func Fn12726(*base.Module, int32) int32
 
 //go:linkname Fn12728 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12728
 func Fn12728(*base.Module, int32) int32
@@ -4549,1406 +4555,1406 @@ func Fn12728(*base.Module, int32) int32
 //go:linkname Fn12730 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12730
 func Fn12730(*base.Module, int32) int32
 
-//go:linkname Fn12732 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12732
-func Fn12732(*base.Module, int32) int32
+//go:linkname Fn12743 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn12743
+func Fn12743(*base.Module, int32) int32
 
-//go:linkname Fn12745 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn12745
-func Fn12745(*base.Module, int32) int32
+//go:linkname Fn12746 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12746
+func Fn12746(*base.Module, int32) int32
 
-//go:linkname Fn12748 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12748
-func Fn12748(*base.Module, int32) int32
+//go:linkname Fn12747 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12747
+func Fn12747(*base.Module, int32) int32
 
-//go:linkname Fn12749 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12749
-func Fn12749(*base.Module, int32) int32
+//go:linkname Fn12781 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12781
+func Fn12781(*base.Module, int32, int32, int32)
 
-//go:linkname Fn12783 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn12783
-func Fn12783(*base.Module, int32, int32, int32)
+//go:linkname Fn12789 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12789
+func Fn12789(*base.Module, int32, int32) int32
 
-//go:linkname Fn12791 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12791
-func Fn12791(*base.Module, int32, int32) int32
+//go:linkname Fn12810 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12810
+func Fn12810(*base.Module, int32, int32)
 
-//go:linkname Fn12812 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12812
-func Fn12812(*base.Module, int32, int32)
+//go:linkname Fn12865 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12865
+func Fn12865(*base.Module, int32, int32)
 
-//go:linkname Fn12867 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn12867
-func Fn12867(*base.Module, int32, int32)
+//go:linkname Fn12874 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12874
+func Fn12874(*base.Module, int32)
 
-//go:linkname Fn12876 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12876
-func Fn12876(*base.Module, int32)
+//go:linkname Fn12892 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12892
+func Fn12892(*base.Module, int32)
 
-//go:linkname Fn12894 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12894
-func Fn12894(*base.Module, int32)
+//go:linkname Fn12914 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12914
+func Fn12914(*base.Module, int32)
 
-//go:linkname Fn12916 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12916
-func Fn12916(*base.Module, int32)
+//go:linkname Fn12941 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12941
+func Fn12941(*base.Module, int32)
 
-//go:linkname Fn12943 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12943
-func Fn12943(*base.Module, int32)
+//go:linkname Fn12946 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12946
+func Fn12946(*base.Module, int32)
 
 //go:linkname Fn12948 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12948
-func Fn12948(*base.Module, int32)
+func Fn12948(*base.Module, int32, int32)
 
-//go:linkname Fn12950 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12950
-func Fn12950(*base.Module, int32, int32)
+//go:linkname Fn12968 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12968
+func Fn12968(*base.Module, int32) int32
 
-//go:linkname Fn12970 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12970
-func Fn12970(*base.Module, int32) int32
+//go:linkname Fn12981 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12981
+func Fn12981(*base.Module, int32)
 
-//go:linkname Fn12983 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12983
-func Fn12983(*base.Module, int32)
+//go:linkname Fn12985 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12985
+func Fn12985(*base.Module, int32)
 
-//go:linkname Fn12987 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn12987
-func Fn12987(*base.Module, int32)
+//go:linkname Fn13003 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13003
+func Fn13003(*base.Module, int32, int32) int32
 
-//go:linkname Fn13005 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13005
-func Fn13005(*base.Module, int32, int32) int32
+//go:linkname Fn13016 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13016
+func Fn13016(*base.Module, int32)
 
-//go:linkname Fn13018 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13018
-func Fn13018(*base.Module, int32)
+//go:linkname Fn13106 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13106
+func Fn13106(*base.Module, int32, int32)
 
-//go:linkname Fn13108 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13108
-func Fn13108(*base.Module, int32, int32)
+//go:linkname Fn13141 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13141
+func Fn13141(*base.Module, int32, int32, int32)
 
-//go:linkname Fn13143 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13143
-func Fn13143(*base.Module, int32, int32, int32)
+//go:linkname Fn13188 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13188
+func Fn13188(*base.Module, int32)
 
-//go:linkname Fn13190 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13190
-func Fn13190(*base.Module, int32)
+//go:linkname Fn13204 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13204
+func Fn13204(*base.Module, int32, int32)
 
-//go:linkname Fn13206 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13206
-func Fn13206(*base.Module, int32, int32)
+//go:linkname Fn13252 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13252
+func Fn13252(*base.Module, int32)
 
-//go:linkname Fn13254 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13254
-func Fn13254(*base.Module, int32)
+//go:linkname Fn13256 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13256
+func Fn13256(*base.Module, int32)
 
-//go:linkname Fn13258 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13258
-func Fn13258(*base.Module, int32)
+//go:linkname Fn13375 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13375
+func Fn13375(*base.Module, int32, int32)
 
-//go:linkname Fn13377 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13377
-func Fn13377(*base.Module, int32, int32)
+//go:linkname Fn13397 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13397
+func Fn13397(*base.Module, int32)
 
-//go:linkname Fn13399 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13399
-func Fn13399(*base.Module, int32)
+//go:linkname Fn13451 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13451
+func Fn13451(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn13453 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13453
-func Fn13453(*base.Module, int32, int32, int32) int32
+//go:linkname Fn13454 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13454
+func Fn13454(*base.Module, int32, int32)
 
-//go:linkname Fn13456 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13456
-func Fn13456(*base.Module, int32, int32)
+//go:linkname Fn13475 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13475
+func Fn13475(*base.Module, int32) int32
 
-//go:linkname Fn13477 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13477
-func Fn13477(*base.Module, int32) int32
+//go:linkname Fn13517 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13517
+func Fn13517(*base.Module, int32)
 
-//go:linkname Fn13519 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13519
-func Fn13519(*base.Module, int32)
+//go:linkname Fn13665 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13665
+func Fn13665(*base.Module, int32)
 
-//go:linkname Fn13667 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13667
-func Fn13667(*base.Module, int32)
+//go:linkname Fn13669 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13669
+func Fn13669(*base.Module, int32)
 
-//go:linkname Fn13671 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13671
-func Fn13671(*base.Module, int32)
+//go:linkname Fn13675 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13675
+func Fn13675(*base.Module, int32, int32, int32)
 
-//go:linkname Fn13677 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13677
-func Fn13677(*base.Module, int32, int32, int32)
+//go:linkname Fn13683 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13683
+func Fn13683(*base.Module)
 
 //go:linkname Fn13685 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13685
 func Fn13685(*base.Module)
 
-//go:linkname Fn13687 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13687
-func Fn13687(*base.Module)
+//go:linkname Fn13688 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13688
+func Fn13688(*base.Module, int32)
 
-//go:linkname Fn13690 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13690
-func Fn13690(*base.Module, int32)
+//go:linkname Fn13697 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn13697
+func Fn13697(*base.Module, int32, int32, int32)
 
-//go:linkname Fn13699 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn13699
-func Fn13699(*base.Module, int32, int32, int32)
+//go:linkname Fn13701 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13701
+func Fn13701(*base.Module, int32, int32)
 
-//go:linkname Fn13703 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13703
-func Fn13703(*base.Module, int32, int32)
+//go:linkname Fn13709 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13709
+func Fn13709(*base.Module, int32, int32) int32
 
-//go:linkname Fn13711 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13711
-func Fn13711(*base.Module, int32, int32) int32
+//go:linkname Fn13712 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13712
+func Fn13712(*base.Module, int32)
 
-//go:linkname Fn13714 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13714
-func Fn13714(*base.Module, int32)
+//go:linkname Fn13716 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13716
+func Fn13716(*base.Module, int32) int32
 
-//go:linkname Fn13718 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13718
-func Fn13718(*base.Module, int32) int32
+//go:linkname Fn13720 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13720
+func Fn13720(*base.Module, int32)
 
-//go:linkname Fn13722 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13722
-func Fn13722(*base.Module, int32)
+//go:linkname Fn13725 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13725
+func Fn13725(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn13727 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13727
-func Fn13727(*base.Module, int32, int32, int32) int32
+//go:linkname Fn13726 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13726
+func Fn13726(*base.Module, int32, int32, int32) int32
 
 //go:linkname Fn13728 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13728
-func Fn13728(*base.Module, int32, int32, int32) int32
+func Fn13728(*base.Module, int32) int32
 
-//go:linkname Fn13730 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13730
-func Fn13730(*base.Module, int32) int32
+//go:linkname Fn13735 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13735
+func Fn13735(*base.Module, int32)
 
-//go:linkname Fn13737 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13737
-func Fn13737(*base.Module, int32)
+//go:linkname Fn13736 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13736
+func Fn13736(*base.Module, int32, int32)
 
 //go:linkname Fn13738 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13738
-func Fn13738(*base.Module, int32, int32)
+func Fn13738(*base.Module, int32) int32
 
-//go:linkname Fn13740 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13740
-func Fn13740(*base.Module, int32) int32
+//go:linkname Fn13739 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13739
+func Fn13739(*base.Module, int32, int32)
 
-//go:linkname Fn13741 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13741
-func Fn13741(*base.Module, int32, int32)
+//go:linkname Fn13793 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13793
+func Fn13793(*base.Module, int32, int32) int32
 
 //go:linkname Fn13795 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13795
-func Fn13795(*base.Module, int32, int32) int32
+func Fn13795(*base.Module, int32) int32
 
-//go:linkname Fn13797 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13797
-func Fn13797(*base.Module, int32) int32
+//go:linkname Fn13798 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13798
+func Fn13798(*base.Module, int32, int32)
 
-//go:linkname Fn13800 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13800
-func Fn13800(*base.Module, int32, int32)
+//go:linkname Fn13799 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13799
+func Fn13799(*base.Module, int32, int32)
 
-//go:linkname Fn13801 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13801
-func Fn13801(*base.Module, int32, int32)
+//go:linkname Fn13824 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13824
+func Fn13824(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn13826 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13826
-func Fn13826(*base.Module, int32, int32, int32) int32
+//go:linkname Fn13837 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn13837
+func Fn13837(*base.Module, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn13839 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn13839
-func Fn13839(*base.Module, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn13894 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13894
+func Fn13894(*base.Module, int32, int32, int32)
 
-//go:linkname Fn13896 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13896
-func Fn13896(*base.Module, int32, int32, int32)
+//go:linkname Fn13896 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13896
+func Fn13896(*base.Module, int32)
 
-//go:linkname Fn13898 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13898
-func Fn13898(*base.Module, int32)
+//go:linkname Fn13902 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13902
+func Fn13902(*base.Module, int32, int32, int32)
 
-//go:linkname Fn13904 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13904
-func Fn13904(*base.Module, int32, int32, int32)
+//go:linkname Fn13909 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13909
+func Fn13909(*base.Module, int32, int32)
 
-//go:linkname Fn13911 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13911
-func Fn13911(*base.Module, int32, int32)
+//go:linkname Fn13912 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13912
+func Fn13912(*base.Module, int32) int32
 
-//go:linkname Fn13914 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13914
-func Fn13914(*base.Module, int32) int32
+//go:linkname Fn13913 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13913
+func Fn13913(*base.Module, int32)
 
-//go:linkname Fn13915 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13915
-func Fn13915(*base.Module, int32)
+//go:linkname Fn13917 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13917
+func Fn13917(*base.Module, int32)
 
-//go:linkname Fn13919 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13919
-func Fn13919(*base.Module, int32)
+//go:linkname Fn13920 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13920
+func Fn13920(*base.Module, int32, int32) int32
 
-//go:linkname Fn13922 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13922
-func Fn13922(*base.Module, int32, int32) int32
+//go:linkname Fn13929 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13929
+func Fn13929(*base.Module, int32) int32
 
 //go:linkname Fn13931 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13931
 func Fn13931(*base.Module, int32) int32
 
-//go:linkname Fn13933 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13933
-func Fn13933(*base.Module, int32) int32
+//go:linkname Fn13935 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13935
+func Fn13935(*base.Module, int32, int32)
 
-//go:linkname Fn13937 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn13937
-func Fn13937(*base.Module, int32, int32)
+//go:linkname Fn13951 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13951
+func Fn13951(*base.Module, int32, int32, int32)
 
-//go:linkname Fn13953 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13953
-func Fn13953(*base.Module, int32, int32, int32)
+//go:linkname Fn13952 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13952
+func Fn13952(*base.Module, int32, int32) int32
 
-//go:linkname Fn13954 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn13954
-func Fn13954(*base.Module, int32, int32) int32
+//go:linkname Fn13988 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13988
+func Fn13988(*base.Module, int32, int32)
 
-//go:linkname Fn13990 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13990
-func Fn13990(*base.Module, int32, int32)
+//go:linkname Fn13991 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13991
+func Fn13991(*base.Module, int32, int32) int32
 
-//go:linkname Fn13993 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn13993
-func Fn13993(*base.Module, int32, int32) int32
+//go:linkname Fn14002 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn14002
+func Fn14002(*base.Module) int32
 
-//go:linkname Fn14004 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn14004
-func Fn14004(*base.Module) int32
+//go:linkname Fn14025 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14025
+func Fn14025(*base.Module, int32)
 
-//go:linkname Fn14027 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14027
-func Fn14027(*base.Module, int32)
+//go:linkname Fn14032 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14032
+func Fn14032(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn14034 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14034
-func Fn14034(*base.Module, int32, int32, int32) int32
+//go:linkname Fn14060 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14060
+func Fn14060(*base.Module, int32, int32, int32, int32) int32
 
 //go:linkname Fn14062 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14062
 func Fn14062(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn14064 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14064
-func Fn14064(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn14111 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14111
+func Fn14111(*base.Module, int32, int32, int32)
 
-//go:linkname Fn14113 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14113
-func Fn14113(*base.Module, int32, int32, int32)
+//go:linkname Fn14115 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn14115
+func Fn14115(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn14117 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn14117
-func Fn14117(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn14150 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14150
+func Fn14150(*base.Module, int32) int32
 
-//go:linkname Fn14152 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14152
-func Fn14152(*base.Module, int32) int32
+//go:linkname Fn14192 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14192
+func Fn14192(*base.Module, int32, int32, int32, int32, int32) int32
+
+//go:linkname Fn14193 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14193
+func Fn14193(*base.Module, int32, int32, int32, int32, int32) int32
 
 //go:linkname Fn14194 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14194
 func Fn14194(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn14195 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14195
-func Fn14195(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn14256 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14256
+func Fn14256(*base.Module, int32, int32) int32
 
-//go:linkname Fn14196 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14196
-func Fn14196(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn14290 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14290
+func Fn14290(*base.Module, int32, int32)
 
-//go:linkname Fn14258 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14258
-func Fn14258(*base.Module, int32, int32) int32
+//go:linkname Fn14491 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn14491
+func Fn14491(*base.Module, int32, int32)
 
-//go:linkname Fn14292 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14292
-func Fn14292(*base.Module, int32, int32)
+//go:linkname Fn14518 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14518
+func Fn14518(*base.Module, int32, int32) int32
 
-//go:linkname Fn14493 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn14493
-func Fn14493(*base.Module, int32, int32)
+//go:linkname Fn14545 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14545
+func Fn14545(*base.Module, int32)
 
-//go:linkname Fn14520 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14520
-func Fn14520(*base.Module, int32, int32) int32
-
-//go:linkname Fn14547 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14547
-func Fn14547(*base.Module, int32)
+//go:linkname Fn14575 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14575
+func Fn14575(*base.Module, int32) int32
 
 //go:linkname Fn14577 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14577
 func Fn14577(*base.Module, int32) int32
 
+//go:linkname Fn14578 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14578
+func Fn14578(*base.Module, int32, int32, int32)
+
 //go:linkname Fn14579 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14579
-func Fn14579(*base.Module, int32) int32
+func Fn14579(*base.Module, int32, int32)
 
 //go:linkname Fn14580 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14580
-func Fn14580(*base.Module, int32, int32, int32)
+func Fn14580(*base.Module, int32) int32
 
-//go:linkname Fn14581 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14581
-func Fn14581(*base.Module, int32, int32)
+//go:linkname Fn14603 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14603
+func Fn14603(*base.Module, int32, float64) int32
 
-//go:linkname Fn14582 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14582
-func Fn14582(*base.Module, int32) int32
+//go:linkname Fn14623 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14623
+func Fn14623(*base.Module, int32) int32
 
-//go:linkname Fn14605 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14605
-func Fn14605(*base.Module, int32, float64) int32
+//go:linkname Fn14646 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14646
+func Fn14646(*base.Module, int32, int32, float64, int32)
 
-//go:linkname Fn14625 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14625
-func Fn14625(*base.Module, int32) int32
+//go:linkname Fn14655 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14655
+func Fn14655(*base.Module, int32, int64)
 
-//go:linkname Fn14648 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14648
-func Fn14648(*base.Module, int32, int32, float64, int32)
+//go:linkname Fn14663 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14663
+func Fn14663(*base.Module, int32, int32)
 
-//go:linkname Fn14657 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14657
-func Fn14657(*base.Module, int32, int64)
+//go:linkname Fn14669 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14669
+func Fn14669(*base.Module, int32, int64) int32
 
-//go:linkname Fn14665 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14665
-func Fn14665(*base.Module, int32, int32)
+//go:linkname Fn14776 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14776
+func Fn14776(*base.Module, int32)
 
-//go:linkname Fn14671 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14671
-func Fn14671(*base.Module, int32, int64) int32
+//go:linkname Fn14780 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14780
+func Fn14780(*base.Module, int32, int32) int32
 
-//go:linkname Fn14778 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14778
-func Fn14778(*base.Module, int32)
+//go:linkname Fn14785 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14785
+func Fn14785(*base.Module, int32, int64) int64
 
-//go:linkname Fn14782 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14782
-func Fn14782(*base.Module, int32, int32) int32
+//go:linkname Fn14800 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14800
+func Fn14800(*base.Module, int32, int32) int32
 
-//go:linkname Fn14787 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14787
-func Fn14787(*base.Module, int32, int64) int64
+//go:linkname Fn14807 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn14807
+func Fn14807(*base.Module, int32, int32)
 
-//go:linkname Fn14802 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14802
-func Fn14802(*base.Module, int32, int32) int32
+//go:linkname Fn14810 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn14810
+func Fn14810(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn14809 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn14809
-func Fn14809(*base.Module, int32, int32)
+//go:linkname Fn14840 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14840
+func Fn14840(*base.Module, int32)
 
-//go:linkname Fn14812 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn14812
-func Fn14812(*base.Module, int32, int32, int32) int32
+//go:linkname Fn14865 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14865
+func Fn14865(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn14842 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14842
-func Fn14842(*base.Module, int32)
+//go:linkname Fn14909 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14909
+func Fn14909(*base.Module, int32) int32
 
-//go:linkname Fn14867 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14867
-func Fn14867(*base.Module, int32, int32, int32) int32
+//go:linkname Fn14955 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14955
+func Fn14955(*base.Module, int32) int32
 
-//go:linkname Fn14911 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14911
-func Fn14911(*base.Module, int32) int32
-
-//go:linkname Fn14957 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn14957
-func Fn14957(*base.Module, int32) int32
+//go:linkname Fn14956 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14956
+func Fn14956(*base.Module, int32, int32, int32)
 
 //go:linkname Fn14958 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14958
-func Fn14958(*base.Module, int32, int32, int32)
+func Fn14958(*base.Module, int32) int32
 
-//go:linkname Fn14960 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14960
-func Fn14960(*base.Module, int32) int32
+//go:linkname Fn14978 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn14978
+func Fn14978(*base.Module, int32, int32)
 
-//go:linkname Fn14980 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn14980
-func Fn14980(*base.Module, int32, int32)
+//go:linkname Fn14983 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14983
+func Fn14983(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn14985 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn14985
-func Fn14985(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn14997 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14997
+func Fn14997(*base.Module, int32, int32)
 
-//go:linkname Fn14999 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn14999
-func Fn14999(*base.Module, int32, int32)
+//go:linkname Fn15012 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15012
+func Fn15012(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn15014 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15014
+//go:linkname Fn15014 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15014
 func Fn15014(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn15016 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15016
-func Fn15016(*base.Module, int32, int32, int32) int32
+//go:linkname Fn15021 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15021
+func Fn15021(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn15023 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15023
-func Fn15023(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn15022 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15022
+func Fn15022(*base.Module, int32)
 
-//go:linkname Fn15024 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15024
-func Fn15024(*base.Module, int32)
+//go:linkname Fn15156 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15156
+func Fn15156(*base.Module, int32) int32
 
-//go:linkname Fn15158 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15158
-func Fn15158(*base.Module, int32) int32
+//go:linkname Fn15157 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15157
+func Fn15157(*base.Module, int32)
 
-//go:linkname Fn15159 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15159
-func Fn15159(*base.Module, int32)
+//go:linkname Fn15200 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15200
+func Fn15200(*base.Module, int32)
 
-//go:linkname Fn15202 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15202
-func Fn15202(*base.Module, int32)
+//go:linkname Fn15203 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15203
+func Fn15203(*base.Module, int32, int32)
 
-//go:linkname Fn15205 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15205
-func Fn15205(*base.Module, int32, int32)
+//go:linkname Fn15210 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn15210
+func Fn15210(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn15212 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn15212
-func Fn15212(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn15215 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15215
+func Fn15215(*base.Module, int32)
 
-//go:linkname Fn15217 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15217
-func Fn15217(*base.Module, int32)
+//go:linkname Fn15230 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15230
+func Fn15230(*base.Module, int32) int32
 
-//go:linkname Fn15232 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15232
-func Fn15232(*base.Module, int32) int32
+//go:linkname Fn15246 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15246
+func Fn15246(*base.Module, int32, int32)
 
-//go:linkname Fn15248 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15248
-func Fn15248(*base.Module, int32, int32)
+//go:linkname Fn15316 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn15316
+func Fn15316(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn15318 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn15318
-func Fn15318(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn15325 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn15325
+func Fn15325(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn15327 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn15327
-func Fn15327(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn15328 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15328
+func Fn15328(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn15330 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15330
-func Fn15330(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn15332 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn15332
+func Fn15332(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn15334 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn15334
-func Fn15334(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn15349 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn15349
+func Fn15349(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn15351 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn15351
-func Fn15351(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn15359 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15359
+func Fn15359(*base.Module, int32, int32)
 
-//go:linkname Fn15361 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15361
-func Fn15361(*base.Module, int32, int32)
+//go:linkname Fn15365 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn15365
+func Fn15365(*base.Module, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn15367 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn15367
-func Fn15367(*base.Module, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn15432 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15432
+func Fn15432(*base.Module, int32)
 
-//go:linkname Fn15434 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15434
-func Fn15434(*base.Module, int32)
+//go:linkname Fn15433 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15433
+func Fn15433(*base.Module, int32, int32)
 
 //go:linkname Fn15435 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15435
-func Fn15435(*base.Module, int32, int32)
+func Fn15435(*base.Module, int32)
 
-//go:linkname Fn15437 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15437
-func Fn15437(*base.Module, int32)
+//go:linkname Fn15436 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15436
+func Fn15436(*base.Module, int32)
 
-//go:linkname Fn15438 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15438
-func Fn15438(*base.Module, int32)
+//go:linkname Fn15471 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15471
+func Fn15471(*base.Module, int32, int32)
 
-//go:linkname Fn15473 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15473
-func Fn15473(*base.Module, int32, int32)
+//go:linkname Fn15497 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15497
+func Fn15497(*base.Module, int32, int32)
 
-//go:linkname Fn15499 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15499
-func Fn15499(*base.Module, int32, int32)
+//go:linkname Fn15537 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15537
+func Fn15537(*base.Module, int32)
 
-//go:linkname Fn15539 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15539
-func Fn15539(*base.Module, int32)
+//go:linkname Fn15540 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15540
+func Fn15540(*base.Module, int32) int32
 
-//go:linkname Fn15542 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15542
-func Fn15542(*base.Module, int32) int32
+//go:linkname Fn15547 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15547
+func Fn15547(*base.Module, int32) int32
 
-//go:linkname Fn15549 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15549
-func Fn15549(*base.Module, int32) int32
+//go:linkname Fn15548 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15548
+func Fn15548(*base.Module, int32) int32
 
-//go:linkname Fn15550 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15550
-func Fn15550(*base.Module, int32) int32
+//go:linkname Fn15572 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15572
+func Fn15572(*base.Module, int32) int32
 
-//go:linkname Fn15574 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15574
-func Fn15574(*base.Module, int32) int32
+//go:linkname Fn15578 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15578
+func Fn15578(*base.Module, int32) int32
 
 //go:linkname Fn15580 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15580
-func Fn15580(*base.Module, int32) int32
+func Fn15580(*base.Module, int32, int32)
 
 //go:linkname Fn15582 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15582
 func Fn15582(*base.Module, int32, int32)
 
-//go:linkname Fn15584 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15584
-func Fn15584(*base.Module, int32, int32)
+//go:linkname Fn15601 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn15601
+func Fn15601(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn15603 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn15603
-func Fn15603(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn15621 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15621
+func Fn15621(*base.Module, int32)
 
-//go:linkname Fn15623 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15623
-func Fn15623(*base.Module, int32)
+//go:linkname Fn15626 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15626
+func Fn15626(*base.Module, int32)
 
-//go:linkname Fn15628 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15628
-func Fn15628(*base.Module, int32)
+//go:linkname Fn15643 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15643
+func Fn15643(*base.Module, int32, int32)
 
-//go:linkname Fn15645 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15645
-func Fn15645(*base.Module, int32, int32)
+//go:linkname Fn15651 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15651
+func Fn15651(*base.Module, int32, int32)
 
-//go:linkname Fn15653 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15653
-func Fn15653(*base.Module, int32, int32)
+//go:linkname Fn15657 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15657
+func Fn15657(*base.Module, int32, int32, int32)
 
-//go:linkname Fn15659 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15659
-func Fn15659(*base.Module, int32, int32, int32)
+//go:linkname Fn15659 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15659
+func Fn15659(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn15661 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15661
-func Fn15661(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn15660 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15660
+func Fn15660(*base.Module, int32, int32, int32)
 
-//go:linkname Fn15662 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15662
-func Fn15662(*base.Module, int32, int32, int32)
+//go:linkname Fn15665 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15665
+func Fn15665(*base.Module, int32)
+
+//go:linkname Fn15666 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15666
+func Fn15666(*base.Module, int32)
 
 //go:linkname Fn15667 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15667
 func Fn15667(*base.Module, int32)
 
 //go:linkname Fn15668 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15668
-func Fn15668(*base.Module, int32)
+func Fn15668(*base.Module, int32, int32)
 
-//go:linkname Fn15669 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15669
-func Fn15669(*base.Module, int32)
+//go:linkname Fn15681 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15681
+func Fn15681(*base.Module, int32)
 
-//go:linkname Fn15670 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15670
-func Fn15670(*base.Module, int32, int32)
-
-//go:linkname Fn15683 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15683
-func Fn15683(*base.Module, int32)
+//go:linkname Fn15682 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15682
+func Fn15682(*base.Module, int32, int32)
 
 //go:linkname Fn15684 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15684
-func Fn15684(*base.Module, int32, int32)
+func Fn15684(*base.Module, int32)
+
+//go:linkname Fn15685 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15685
+func Fn15685(*base.Module, int32, int32)
 
 //go:linkname Fn15686 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15686
 func Fn15686(*base.Module, int32)
 
-//go:linkname Fn15687 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15687
-func Fn15687(*base.Module, int32, int32)
+//go:linkname Fn15690 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15690
+func Fn15690(*base.Module, int32)
 
-//go:linkname Fn15688 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15688
-func Fn15688(*base.Module, int32)
+//go:linkname Fn15691 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15691
+func Fn15691(*base.Module, int32)
 
-//go:linkname Fn15692 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15692
-func Fn15692(*base.Module, int32)
+//go:linkname Fn15693 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15693
+func Fn15693(*base.Module, int32, int32)
 
-//go:linkname Fn15693 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15693
-func Fn15693(*base.Module, int32)
+//go:linkname Fn15710 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15710
+func Fn15710(*base.Module, int32)
 
-//go:linkname Fn15695 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15695
-func Fn15695(*base.Module, int32, int32)
+//go:linkname Fn15715 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15715
+func Fn15715(*base.Module, int32, int32)
 
-//go:linkname Fn15712 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15712
-func Fn15712(*base.Module, int32)
+//go:linkname Fn15739 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn15739
+func Fn15739(*base.Module, int32) int64
 
-//go:linkname Fn15717 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15717
-func Fn15717(*base.Module, int32, int32)
+//go:linkname Fn15754 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15754
+func Fn15754(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn15741 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn15741
-func Fn15741(*base.Module, int32) int64
+//go:linkname Fn15755 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15755
+func Fn15755(*base.Module, int32, int32, int32)
 
-//go:linkname Fn15756 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15756
-func Fn15756(*base.Module, int32, int32, int32) int32
+//go:linkname Fn15756 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15756
+func Fn15756(*base.Module, int32, int32)
 
 //go:linkname Fn15757 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15757
-func Fn15757(*base.Module, int32, int32, int32)
+func Fn15757(*base.Module, int32, int32)
 
-//go:linkname Fn15758 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15758
-func Fn15758(*base.Module, int32, int32)
+//go:linkname Fn15764 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15764
+func Fn15764(*base.Module, int32, int32)
 
-//go:linkname Fn15759 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15759
-func Fn15759(*base.Module, int32, int32)
+//go:linkname Fn15765 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15765
+func Fn15765(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn15766 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15766
-func Fn15766(*base.Module, int32, int32)
+//go:linkname Fn15766 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15766
+func Fn15766(*base.Module, int32, int32, int32)
 
-//go:linkname Fn15767 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15767
-func Fn15767(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn15781 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15781
+func Fn15781(*base.Module, int32)
 
-//go:linkname Fn15768 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15768
-func Fn15768(*base.Module, int32, int32, int32)
+//go:linkname Fn15782 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15782
+func Fn15782(*base.Module, int32, int32)
 
-//go:linkname Fn15783 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15783
-func Fn15783(*base.Module, int32)
+//go:linkname Fn15794 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15794
+func Fn15794(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn15784 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15784
-func Fn15784(*base.Module, int32, int32)
+//go:linkname Fn15796 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15796
+func Fn15796(*base.Module, int32)
 
-//go:linkname Fn15796 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15796
-func Fn15796(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn15799 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15799
+func Fn15799(*base.Module, int32)
 
-//go:linkname Fn15798 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15798
-func Fn15798(*base.Module, int32)
+//go:linkname Fn15800 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15800
+func Fn15800(*base.Module, int32, int32)
 
-//go:linkname Fn15801 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15801
-func Fn15801(*base.Module, int32)
+//go:linkname Fn15807 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15807
+func Fn15807(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn15802 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15802
-func Fn15802(*base.Module, int32, int32)
+//go:linkname Fn15816 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15816
+func Fn15816(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn15809 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15809
-func Fn15809(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn15820 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15820
+func Fn15820(*base.Module, int32, int32)
 
-//go:linkname Fn15818 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15818
-func Fn15818(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn15826 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15826
+func Fn15826(*base.Module, int32) int32
 
-//go:linkname Fn15822 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15822
-func Fn15822(*base.Module, int32, int32)
+//go:linkname Fn15833 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15833
+func Fn15833(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn15828 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15828
-func Fn15828(*base.Module, int32) int32
+//go:linkname Fn15834 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn15834
+func Fn15834(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn15835 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15835
-func Fn15835(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn15863 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15863
+func Fn15863(*base.Module, int32, int32, int32)
 
-//go:linkname Fn15836 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn15836
-func Fn15836(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn15869 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15869
+func Fn15869(*base.Module, int32)
 
-//go:linkname Fn15865 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15865
-func Fn15865(*base.Module, int32, int32, int32)
+//go:linkname Fn15874 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15874
+func Fn15874(*base.Module, int32) int32
 
-//go:linkname Fn15871 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15871
-func Fn15871(*base.Module, int32)
+//go:linkname Fn15881 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15881
+func Fn15881(*base.Module, int32, int32) int32
 
-//go:linkname Fn15876 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15876
-func Fn15876(*base.Module, int32) int32
+//go:linkname Fn15882 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15882
+func Fn15882(*base.Module, int32, int32)
 
-//go:linkname Fn15883 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15883
-func Fn15883(*base.Module, int32, int32) int32
+//go:linkname Fn15891 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15891
+func Fn15891(*base.Module, int32, int32) int32
 
-//go:linkname Fn15884 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn15884
-func Fn15884(*base.Module, int32, int32)
+//go:linkname Fn15910 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15910
+func Fn15910(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn15893 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15893
-func Fn15893(*base.Module, int32, int32) int32
+//go:linkname Fn15913 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15913
+func Fn15913(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn15912 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15912
-func Fn15912(*base.Module, int32, int32, int32) int32
+//go:linkname Fn15923 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15923
+func Fn15923(*base.Module, int32)
 
-//go:linkname Fn15915 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15915
-func Fn15915(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn15951 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn15951
+func Fn15951(*base.Module, int32, int32, int32)
 
-//go:linkname Fn15925 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15925
-func Fn15925(*base.Module, int32)
+//go:linkname Fn15961 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15961
+func Fn15961(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn15953 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn15953
-func Fn15953(*base.Module, int32, int32, int32)
+//go:linkname Fn15970 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15970
+func Fn15970(*base.Module, int32) int32
 
-//go:linkname Fn15963 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn15963
-func Fn15963(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn15972 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15972
+func Fn15972(*base.Module, int32)
 
-//go:linkname Fn15972 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn15972
-func Fn15972(*base.Module, int32) int32
+//go:linkname Fn15989 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15989
+func Fn15989(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn15974 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15974
-func Fn15974(*base.Module, int32)
-
-//go:linkname Fn15991 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn15991
-func Fn15991(*base.Module, int32, int32, int32) int32
+//go:linkname Fn16022 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16022
+func Fn16022(*base.Module, int32, int32)
 
 //go:linkname Fn16024 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16024
-func Fn16024(*base.Module, int32, int32)
+func Fn16024(*base.Module, int32, int32) int32
 
-//go:linkname Fn16026 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16026
-func Fn16026(*base.Module, int32, int32) int32
+//go:linkname Fn16028 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn16028
+func Fn16028(*base.Module, int32, int32)
 
-//go:linkname Fn16030 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn16030
-func Fn16030(*base.Module, int32, int32)
+//go:linkname Fn16107 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn16107
+func Fn16107(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn16109 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn16109
-func Fn16109(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn16157 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16157
+func Fn16157(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16159 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16159
-func Fn16159(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16329 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16329
+func Fn16329(*base.Module, int32, int32)
 
-//go:linkname Fn16331 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16331
-func Fn16331(*base.Module, int32, int32)
+//go:linkname Fn16345 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16345
+func Fn16345(*base.Module, int32)
 
-//go:linkname Fn16347 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16347
-func Fn16347(*base.Module, int32)
+//go:linkname Fn16362 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16362
+func Fn16362(*base.Module, int32)
 
-//go:linkname Fn16364 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16364
-func Fn16364(*base.Module, int32)
+//go:linkname Fn16402 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16402
+func Fn16402(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16404 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16404
-func Fn16404(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16436 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16436
+func Fn16436(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn16438 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16438
-func Fn16438(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn16439 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16439
+func Fn16439(*base.Module, int32)
 
-//go:linkname Fn16441 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16441
-func Fn16441(*base.Module, int32)
+//go:linkname Fn16440 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16440
+func Fn16440(*base.Module, int32)
 
-//go:linkname Fn16442 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16442
-func Fn16442(*base.Module, int32)
+//go:linkname Fn16447 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16447
+func Fn16447(*base.Module, int32)
 
-//go:linkname Fn16449 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16449
-func Fn16449(*base.Module, int32)
+//go:linkname Fn16452 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16452
+func Fn16452(*base.Module, int32, int32)
 
-//go:linkname Fn16454 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16454
-func Fn16454(*base.Module, int32, int32)
+//go:linkname Fn16457 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16457
+func Fn16457(*base.Module, int32) int32
 
-//go:linkname Fn16459 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16459
-func Fn16459(*base.Module, int32) int32
+//go:linkname Fn16461 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16461
+func Fn16461(*base.Module, int32)
 
-//go:linkname Fn16463 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16463
-func Fn16463(*base.Module, int32)
+//go:linkname Fn16474 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16474
+func Fn16474(*base.Module, int32) int32
 
-//go:linkname Fn16476 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16476
-func Fn16476(*base.Module, int32) int32
+//go:linkname Fn16486 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16486
+func Fn16486(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16488 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16488
-func Fn16488(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16492 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16492
+func Fn16492(*base.Module, int32)
 
-//go:linkname Fn16494 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16494
-func Fn16494(*base.Module, int32)
+//go:linkname Fn16493 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16493
+func Fn16493(*base.Module, int32)
 
-//go:linkname Fn16495 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16495
-func Fn16495(*base.Module, int32)
+//go:linkname Fn16500 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16500
+func Fn16500(*base.Module, int32)
 
-//go:linkname Fn16502 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16502
-func Fn16502(*base.Module, int32)
+//go:linkname Fn16508 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16508
+func Fn16508(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn16510 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16510
-func Fn16510(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn16518 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16518
+func Fn16518(*base.Module, int32) int32
 
-//go:linkname Fn16520 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16520
-func Fn16520(*base.Module, int32) int32
+//go:linkname Fn16524 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16524
+func Fn16524(*base.Module, int32) int32
 
-//go:linkname Fn16526 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16526
-func Fn16526(*base.Module, int32) int32
+//go:linkname Fn16527 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16527
+func Fn16527(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16529 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16529
-func Fn16529(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16529 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16529
+func Fn16529(*base.Module, int32)
 
-//go:linkname Fn16531 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16531
-func Fn16531(*base.Module, int32)
+//go:linkname Fn16530 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16530
+func Fn16530(*base.Module, int32) int32
 
-//go:linkname Fn16532 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16532
-func Fn16532(*base.Module, int32) int32
+//go:linkname Fn16537 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16537
+func Fn16537(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn16539 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16539
-func Fn16539(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn16556 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16556
+func Fn16556(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16558 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16558
-func Fn16558(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16566 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16566
+func Fn16566(*base.Module, int32) int32
 
-//go:linkname Fn16568 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16568
-func Fn16568(*base.Module, int32) int32
+//go:linkname Fn16585 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16585
+func Fn16585(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16587 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16587
+//go:linkname Fn16587 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn16587
 func Fn16587(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16589 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn16589
+//go:linkname Fn16589 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16589
 func Fn16589(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16591 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16591
-func Fn16591(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16592 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16592
+func Fn16592(*base.Module, int32)
 
-//go:linkname Fn16594 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16594
-func Fn16594(*base.Module, int32)
+//go:linkname Fn16594 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16594
+func Fn16594(*base.Module, int32, int32, int32)
 
-//go:linkname Fn16596 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16596
-func Fn16596(*base.Module, int32, int32, int32)
+//go:linkname Fn16609 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn16609
+func Fn16609(*base.Module, int32, int32, int32)
 
-//go:linkname Fn16611 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn16611
-func Fn16611(*base.Module, int32, int32, int32)
+//go:linkname Fn16610 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn16610
+func Fn16610(*base.Module, int32, int32)
 
-//go:linkname Fn16612 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn16612
+//go:linkname Fn16612 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16612
 func Fn16612(*base.Module, int32, int32)
 
-//go:linkname Fn16614 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16614
-func Fn16614(*base.Module, int32, int32)
+//go:linkname Fn16618 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16618
+func Fn16618(*base.Module, int32)
 
-//go:linkname Fn16620 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16620
-func Fn16620(*base.Module, int32)
+//go:linkname Fn16623 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16623
+func Fn16623(*base.Module, int32)
 
-//go:linkname Fn16625 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16625
-func Fn16625(*base.Module, int32)
+//go:linkname Fn16654 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn16654
+func Fn16654(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16656 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn16656
-func Fn16656(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16656 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16656
+func Fn16656(*base.Module, int32) int32
 
-//go:linkname Fn16658 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16658
-func Fn16658(*base.Module, int32) int32
+//go:linkname Fn16657 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16657
+func Fn16657(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16659 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16659
-func Fn16659(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16660 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16660
+func Fn16660(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16662 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16662
-func Fn16662(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16678 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16678
+func Fn16678(*base.Module, int32)
 
-//go:linkname Fn16680 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16680
+//go:linkname Fn16679 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16679
+func Fn16679(*base.Module, int32)
+
+//go:linkname Fn16680 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16680
 func Fn16680(*base.Module, int32)
 
-//go:linkname Fn16681 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16681
-func Fn16681(*base.Module, int32)
-
-//go:linkname Fn16682 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16682
+//go:linkname Fn16682 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16682
 func Fn16682(*base.Module, int32)
 
-//go:linkname Fn16684 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16684
+//go:linkname Fn16683 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16683
+func Fn16683(*base.Module, int32)
+
+//go:linkname Fn16684 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16684
 func Fn16684(*base.Module, int32)
 
-//go:linkname Fn16685 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16685
-func Fn16685(*base.Module, int32)
+//go:linkname Fn16689 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16689
+func Fn16689(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16686 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16686
-func Fn16686(*base.Module, int32)
+//go:linkname Fn16704 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16704
+func Fn16704(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16691 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16691
-func Fn16691(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16709 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16709
+func Fn16709(*base.Module, int32)
 
-//go:linkname Fn16706 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16706
-func Fn16706(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16710 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16710
+func Fn16710(*base.Module, int32)
 
 //go:linkname Fn16711 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16711
-func Fn16711(*base.Module, int32)
+func Fn16711(*base.Module, int32) int32
 
-//go:linkname Fn16712 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16712
-func Fn16712(*base.Module, int32)
+//go:linkname Fn16732 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16732
+func Fn16732(*base.Module, int32) int32
 
-//go:linkname Fn16713 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16713
-func Fn16713(*base.Module, int32) int32
+//go:linkname Fn16743 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16743
+func Fn16743(*base.Module, int32) int32
 
-//go:linkname Fn16734 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16734
-func Fn16734(*base.Module, int32) int32
+//go:linkname Fn16747 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16747
+func Fn16747(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16745 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16745
-func Fn16745(*base.Module, int32) int32
-
-//go:linkname Fn16749 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16749
-func Fn16749(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16753 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16753
+func Fn16753(*base.Module, int32)
 
 //go:linkname Fn16755 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16755
 func Fn16755(*base.Module, int32)
 
-//go:linkname Fn16757 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16757
-func Fn16757(*base.Module, int32)
+//go:linkname Fn16763 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16763
+func Fn16763(*base.Module, int32) int32
 
-//go:linkname Fn16765 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16765
-func Fn16765(*base.Module, int32) int32
+//go:linkname Fn16777 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16777
+func Fn16777(*base.Module, int32) int32
 
-//go:linkname Fn16779 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16779
-func Fn16779(*base.Module, int32) int32
+//go:linkname Fn16785 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16785
+func Fn16785(*base.Module, int32) int32
 
-//go:linkname Fn16787 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16787
-func Fn16787(*base.Module, int32) int32
+//go:linkname Fn16806 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16806
+func Fn16806(*base.Module, int32) int32
 
-//go:linkname Fn16808 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16808
-func Fn16808(*base.Module, int32) int32
+//go:linkname Fn16838 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16838
+func Fn16838(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16840 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16840
-func Fn16840(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16840 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16840
+func Fn16840(*base.Module, int32, int64)
 
-//go:linkname Fn16842 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16842
-func Fn16842(*base.Module, int32, int64)
+//go:linkname Fn16849 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16849
+func Fn16849(*base.Module, int32)
+
+//go:linkname Fn16850 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16850
+func Fn16850(*base.Module, int32)
 
 //go:linkname Fn16851 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16851
-func Fn16851(*base.Module, int32)
+func Fn16851(*base.Module, int32) int32
 
-//go:linkname Fn16852 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16852
-func Fn16852(*base.Module, int32)
+//go:linkname Fn16871 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16871
+func Fn16871(*base.Module, int32) int32
 
-//go:linkname Fn16853 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16853
-func Fn16853(*base.Module, int32) int32
+//go:linkname Fn16874 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16874
+func Fn16874(*base.Module, int32, int32, int32)
 
-//go:linkname Fn16873 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16873
-func Fn16873(*base.Module, int32) int32
+//go:linkname Fn16881 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16881
+func Fn16881(*base.Module, int32) int32
 
-//go:linkname Fn16876 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16876
-func Fn16876(*base.Module, int32, int32, int32)
+//go:linkname Fn16893 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16893
+func Fn16893(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16883 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16883
-func Fn16883(*base.Module, int32) int32
+//go:linkname Fn16914 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16914
+func Fn16914(*base.Module, int32)
 
-//go:linkname Fn16895 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn16895
-func Fn16895(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn16932 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16932
+func Fn16932(*base.Module, int32, int32)
 
-//go:linkname Fn16916 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16916
-func Fn16916(*base.Module, int32)
+//go:linkname Fn16939 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16939
+func Fn16939(*base.Module, int32) int32
 
-//go:linkname Fn16934 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn16934
-func Fn16934(*base.Module, int32, int32)
+//go:linkname Fn16951 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16951
+func Fn16951(*base.Module, int32, int32)
 
-//go:linkname Fn16941 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16941
-func Fn16941(*base.Module, int32) int32
+//go:linkname Fn16964 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16964
+func Fn16964(*base.Module, int32) int32
 
-//go:linkname Fn16953 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16953
-func Fn16953(*base.Module, int32, int32)
+//go:linkname Fn16978 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn16978
+func Fn16978(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn16966 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn16966
-func Fn16966(*base.Module, int32) int32
-
-//go:linkname Fn16980 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn16980
-func Fn16980(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17025 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17025
+func Fn17025(*base.Module, int32)
 
 //go:linkname Fn17027 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17027
 func Fn17027(*base.Module, int32)
 
-//go:linkname Fn17029 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17029
-func Fn17029(*base.Module, int32)
+//go:linkname Fn17033 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17033
+func Fn17033(*base.Module, int32) int32
 
-//go:linkname Fn17035 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17035
-func Fn17035(*base.Module, int32) int32
+//go:linkname Fn17062 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17062
+func Fn17062(*base.Module, int32) int32
 
-//go:linkname Fn17064 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17064
-func Fn17064(*base.Module, int32) int32
+//go:linkname Fn17083 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17083
+func Fn17083(*base.Module, int32) int32
 
-//go:linkname Fn17085 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17085
-func Fn17085(*base.Module, int32) int32
+//go:linkname Fn17105 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17105
+func Fn17105(*base.Module, int32, int32, int32)
 
-//go:linkname Fn17107 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17107
-func Fn17107(*base.Module, int32, int32, int32)
+//go:linkname Fn17109 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17109
+func Fn17109(*base.Module, int32)
 
-//go:linkname Fn17111 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17111
-func Fn17111(*base.Module, int32)
+//go:linkname Fn17110 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17110
+func Fn17110(*base.Module, int32)
 
-//go:linkname Fn17112 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17112
-func Fn17112(*base.Module, int32)
+//go:linkname Fn17117 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17117
+func Fn17117(*base.Module, int32) int32
 
-//go:linkname Fn17119 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17119
-func Fn17119(*base.Module, int32) int32
+//go:linkname Fn17131 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17131
+func Fn17131(*base.Module, int32) int32
 
-//go:linkname Fn17133 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17133
-func Fn17133(*base.Module, int32) int32
+//go:linkname Fn17142 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17142
+func Fn17142(*base.Module, int32) int32
 
-//go:linkname Fn17144 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17144
-func Fn17144(*base.Module, int32) int32
+//go:linkname Fn17145 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17145
+func Fn17145(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17147 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17147
-func Fn17147(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17150 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17150
+func Fn17150(*base.Module, int32)
 
-//go:linkname Fn17152 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17152
-func Fn17152(*base.Module, int32)
+//go:linkname Fn17151 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17151
+func Fn17151(*base.Module, int32)
 
 //go:linkname Fn17153 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17153
-func Fn17153(*base.Module, int32)
+func Fn17153(*base.Module, int32) int32
 
-//go:linkname Fn17155 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17155
-func Fn17155(*base.Module, int32) int32
+//go:linkname Fn17165 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17165
+func Fn17165(*base.Module, int32) int32
 
-//go:linkname Fn17167 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17167
-func Fn17167(*base.Module, int32) int32
+//go:linkname Fn17170 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17170
+func Fn17170(*base.Module, int32, int32, int32)
 
-//go:linkname Fn17172 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17172
-func Fn17172(*base.Module, int32, int32, int32)
+//go:linkname Fn17176 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17176
+func Fn17176(*base.Module, int32) int32
 
-//go:linkname Fn17178 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17178
-func Fn17178(*base.Module, int32) int32
+//go:linkname Fn17187 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17187
+func Fn17187(*base.Module, int32) int32
 
-//go:linkname Fn17189 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17189
-func Fn17189(*base.Module, int32) int32
+//go:linkname Fn17200 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17200
+func Fn17200(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17202 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17202
-func Fn17202(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17201 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17201
+func Fn17201(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17203 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17203
-func Fn17203(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17205 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17205
+func Fn17205(*base.Module, int32, int32, int32)
 
-//go:linkname Fn17207 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17207
-func Fn17207(*base.Module, int32, int32, int32)
+//go:linkname Fn17227 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17227
+func Fn17227(*base.Module, int32, int32, int32)
 
-//go:linkname Fn17229 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17229
-func Fn17229(*base.Module, int32, int32, int32)
+//go:linkname Fn17237 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17237
+func Fn17237(*base.Module, int32) int32
 
-//go:linkname Fn17239 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17239
-func Fn17239(*base.Module, int32) int32
+//go:linkname Fn17259 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17259
+func Fn17259(*base.Module, int32)
 
-//go:linkname Fn17261 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17261
-func Fn17261(*base.Module, int32)
+//go:linkname Fn17262 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17262
+func Fn17262(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17264 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17264
-func Fn17264(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17276 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17276
+func Fn17276(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17278 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17278
-func Fn17278(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17277 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17277
+func Fn17277(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17279 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17279
-func Fn17279(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17292 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17292
+func Fn17292(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17294 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17294
-func Fn17294(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17298 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17298
+func Fn17298(*base.Module, int32) int32
 
-//go:linkname Fn17300 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17300
-func Fn17300(*base.Module, int32) int32
+//go:linkname Fn17301 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17301
+func Fn17301(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17303 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17303
-func Fn17303(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17316 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17316
+func Fn17316(*base.Module, int32) int32
 
-//go:linkname Fn17318 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17318
-func Fn17318(*base.Module, int32) int32
+//go:linkname Fn17319 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17319
+func Fn17319(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17321 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17321
-func Fn17321(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17329 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17329
+func Fn17329(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17331 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17331
-func Fn17331(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17343 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17343
+func Fn17343(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17345 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17345
-func Fn17345(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17352 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17352
+func Fn17352(*base.Module, int32) int32
 
-//go:linkname Fn17354 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17354
-func Fn17354(*base.Module, int32) int32
+//go:linkname Fn17355 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17355
+func Fn17355(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17357 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17357
-func Fn17357(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17359 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17359
+func Fn17359(*base.Module, int32)
 
-//go:linkname Fn17361 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17361
-func Fn17361(*base.Module, int32)
+//go:linkname Fn17360 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17360
+func Fn17360(*base.Module, int32)
 
-//go:linkname Fn17362 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17362
-func Fn17362(*base.Module, int32)
+//go:linkname Fn17364 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17364
+func Fn17364(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17366 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17366
-func Fn17366(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17365 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17365
+func Fn17365(*base.Module, int32) int32
 
-//go:linkname Fn17367 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17367
-func Fn17367(*base.Module, int32) int32
+//go:linkname Fn17398 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17398
+func Fn17398(*base.Module, int32) int32
 
-//go:linkname Fn17400 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17400
-func Fn17400(*base.Module, int32) int32
+//go:linkname Fn17409 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17409
+func Fn17409(*base.Module, int32) int32
 
-//go:linkname Fn17411 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17411
-func Fn17411(*base.Module, int32) int32
+//go:linkname Fn17419 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17419
+func Fn17419(*base.Module, int32, int32, int32)
 
-//go:linkname Fn17421 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17421
-func Fn17421(*base.Module, int32, int32, int32)
+//go:linkname Fn17421 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17421
+func Fn17421(*base.Module, int32, int32)
 
-//go:linkname Fn17423 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17423
-func Fn17423(*base.Module, int32, int32)
+//go:linkname Fn17424 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17424
+func Fn17424(*base.Module, int32) int32
 
-//go:linkname Fn17426 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17426
-func Fn17426(*base.Module, int32) int32
+//go:linkname Fn17483 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17483
+func Fn17483(*base.Module, int32)
 
-//go:linkname Fn17485 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17485
-func Fn17485(*base.Module, int32)
+//go:linkname Fn17484 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17484
+func Fn17484(*base.Module, int32)
 
-//go:linkname Fn17486 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17486
-func Fn17486(*base.Module, int32)
+//go:linkname Fn17494 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17494
+func Fn17494(*base.Module, int32, int32)
 
-//go:linkname Fn17496 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17496
+//go:linkname Fn17496 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17496
 func Fn17496(*base.Module, int32, int32)
 
-//go:linkname Fn17498 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17498
-func Fn17498(*base.Module, int32, int32)
+//go:linkname Fn17499 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17499
+func Fn17499(*base.Module, int32) int32
 
-//go:linkname Fn17501 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17501
-func Fn17501(*base.Module, int32) int32
+//go:linkname Fn17517 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17517
+func Fn17517(*base.Module, int32) int32
 
-//go:linkname Fn17519 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17519
-func Fn17519(*base.Module, int32) int32
+//go:linkname Fn17545 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17545
+func Fn17545(*base.Module, int32) int32
 
-//go:linkname Fn17547 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17547
-func Fn17547(*base.Module, int32) int32
+//go:linkname Fn17555 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17555
+func Fn17555(*base.Module, int32) int32
 
-//go:linkname Fn17557 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17557
-func Fn17557(*base.Module, int32) int32
+//go:linkname Fn17566 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17566
+func Fn17566(*base.Module, int32) int32
 
-//go:linkname Fn17568 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17568
-func Fn17568(*base.Module, int32) int32
+//go:linkname Fn17569 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17569
+func Fn17569(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17571 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17571
-func Fn17571(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17576 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17576
+func Fn17576(*base.Module, int32)
 
 //go:linkname Fn17578 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17578
 func Fn17578(*base.Module, int32)
 
-//go:linkname Fn17580 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17580
-func Fn17580(*base.Module, int32)
+//go:linkname Fn17579 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17579
+func Fn17579(*base.Module, int32) int32
 
-//go:linkname Fn17581 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17581
-func Fn17581(*base.Module, int32) int32
+//go:linkname Fn17591 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17591
+func Fn17591(*base.Module, int32) int32
 
-//go:linkname Fn17593 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17593
-func Fn17593(*base.Module, int32) int32
+//go:linkname Fn17622 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17622
+func Fn17622(*base.Module, int32, int32)
 
-//go:linkname Fn17624 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17624
-func Fn17624(*base.Module, int32, int32)
+//go:linkname Fn17644 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17644
+func Fn17644(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17646 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17646
-func Fn17646(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17684 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17684
+func Fn17684(*base.Module, int32) int32
 
-//go:linkname Fn17686 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17686
-func Fn17686(*base.Module, int32) int32
+//go:linkname Fn17696 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17696
+func Fn17696(*base.Module, int32) int32
 
-//go:linkname Fn17698 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17698
-func Fn17698(*base.Module, int32) int32
+//go:linkname Fn17714 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17714
+func Fn17714(*base.Module, int32, int32) int32
 
-//go:linkname Fn17716 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17716
-func Fn17716(*base.Module, int32, int32) int32
+//go:linkname Fn17724 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17724
+func Fn17724(*base.Module, int32, int32)
 
-//go:linkname Fn17726 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17726
-func Fn17726(*base.Module, int32, int32)
+//go:linkname Fn17727 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17727
+func Fn17727(*base.Module, int32)
 
-//go:linkname Fn17729 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17729
-func Fn17729(*base.Module, int32)
+//go:linkname Fn17728 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17728
+func Fn17728(*base.Module, int32)
 
-//go:linkname Fn17730 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn17730
-func Fn17730(*base.Module, int32)
+//go:linkname Fn17746 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17746
+func Fn17746(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17748 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn17748
-func Fn17748(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17762 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17762
+func Fn17762(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17764 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17764
-func Fn17764(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17813 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17813
+func Fn17813(*base.Module, int32) int32
 
-//go:linkname Fn17815 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17815
-func Fn17815(*base.Module, int32) int32
+//go:linkname Fn17824 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17824
+func Fn17824(*base.Module, int32) int32
 
-//go:linkname Fn17826 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17826
-func Fn17826(*base.Module, int32) int32
+//go:linkname Fn17835 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17835
+func Fn17835(*base.Module, int32) int32
 
-//go:linkname Fn17837 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17837
-func Fn17837(*base.Module, int32) int32
+//go:linkname Fn17849 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17849
+func Fn17849(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17851 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17851
-func Fn17851(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17859 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17859
+func Fn17859(*base.Module, int32) int32
 
-//go:linkname Fn17861 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17861
-func Fn17861(*base.Module, int32) int32
+//go:linkname Fn17863 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17863
+func Fn17863(*base.Module, int32)
 
-//go:linkname Fn17865 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17865
-func Fn17865(*base.Module, int32)
+//go:linkname Fn17874 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17874
+func Fn17874(*base.Module, int32) int32
 
-//go:linkname Fn17876 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17876
-func Fn17876(*base.Module, int32) int32
+//go:linkname Fn17882 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17882
+func Fn17882(*base.Module, int32) int32
 
-//go:linkname Fn17884 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17884
-func Fn17884(*base.Module, int32) int32
+//go:linkname Fn17894 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17894
+func Fn17894(*base.Module, int32) int32
 
-//go:linkname Fn17896 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17896
-func Fn17896(*base.Module, int32) int32
+//go:linkname Fn17908 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17908
+func Fn17908(*base.Module, int32) int32
 
-//go:linkname Fn17910 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17910
-func Fn17910(*base.Module, int32) int32
+//go:linkname Fn17919 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17919
+func Fn17919(*base.Module, int32) int32
 
-//go:linkname Fn17921 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17921
-func Fn17921(*base.Module, int32) int32
+//go:linkname Fn17935 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17935
+func Fn17935(*base.Module, int32) int32
 
-//go:linkname Fn17937 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17937
-func Fn17937(*base.Module, int32) int32
+//go:linkname Fn17938 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17938
+func Fn17938(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn17940 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn17940
-func Fn17940(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn17959 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17959
+func Fn17959(*base.Module, int32) int32
 
-//go:linkname Fn17961 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17961
-func Fn17961(*base.Module, int32) int32
+//go:linkname Fn17995 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17995
+func Fn17995(*base.Module, int32) int32
 
-//go:linkname Fn17997 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn17997
-func Fn17997(*base.Module, int32) int32
+//go:linkname Fn18010 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18010
+func Fn18010(*base.Module, int32) int32
 
-//go:linkname Fn18012 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18012
-func Fn18012(*base.Module, int32) int32
+//go:linkname Fn18017 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18017
+func Fn18017(*base.Module, int32) int32
 
-//go:linkname Fn18019 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18019
-func Fn18019(*base.Module, int32) int32
+//go:linkname Fn18020 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18020
+func Fn18020(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18022 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18022
-func Fn18022(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18025 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18025
+func Fn18025(*base.Module, int32)
 
-//go:linkname Fn18027 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18027
-func Fn18027(*base.Module, int32)
+//go:linkname Fn18026 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18026
+func Fn18026(*base.Module, int32)
 
 //go:linkname Fn18028 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18028
-func Fn18028(*base.Module, int32)
+func Fn18028(*base.Module, int32) int32
 
-//go:linkname Fn18030 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18030
-func Fn18030(*base.Module, int32) int32
+//go:linkname Fn18044 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18044
+func Fn18044(*base.Module, int32)
 
-//go:linkname Fn18046 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18046
-func Fn18046(*base.Module, int32)
+//go:linkname Fn18047 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18047
+func Fn18047(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18049 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18049
-func Fn18049(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18050 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18050
+func Fn18050(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18052 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18052
+//go:linkname Fn18051 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18051
+func Fn18051(*base.Module, int32, int32, int32, int32)
+
+//go:linkname Fn18052 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18052
 func Fn18052(*base.Module, int32, int32, int32, int32)
 
 //go:linkname Fn18053 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18053
 func Fn18053(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18054 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18054
+//go:linkname Fn18054 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18054
 func Fn18054(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18055 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18055
-func Fn18055(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18068 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18068
+func Fn18068(*base.Module, int32)
 
-//go:linkname Fn18056 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn18056
-func Fn18056(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18074 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18074
+func Fn18074(*base.Module, int32)
 
-//go:linkname Fn18070 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18070
-func Fn18070(*base.Module, int32)
+//go:linkname Fn18092 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18092
+func Fn18092(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18076 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18076
-func Fn18076(*base.Module, int32)
+//go:linkname Fn18106 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18106
+func Fn18106(*base.Module, int32)
 
-//go:linkname Fn18094 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18094
-func Fn18094(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18113 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18113
+func Fn18113(*base.Module, int32) int32
 
-//go:linkname Fn18108 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18108
-func Fn18108(*base.Module, int32)
+//go:linkname Fn18145 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18145
+func Fn18145(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18115 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18115
-func Fn18115(*base.Module, int32) int32
+//go:linkname Fn18214 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18214
+func Fn18214(*base.Module, int32) int32
 
-//go:linkname Fn18147 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn18147
-func Fn18147(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18236 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18236
+func Fn18236(*base.Module, int32, int32)
 
-//go:linkname Fn18216 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18216
-func Fn18216(*base.Module, int32) int32
+//go:linkname Fn18242 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18242
+func Fn18242(*base.Module, int32) int32
 
-//go:linkname Fn18238 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18238
-func Fn18238(*base.Module, int32, int32)
+//go:linkname Fn18258 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18258
+func Fn18258(*base.Module, int32) int32
 
-//go:linkname Fn18244 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18244
-func Fn18244(*base.Module, int32) int32
+//go:linkname Fn18297 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18297
+func Fn18297(*base.Module, int32) int32
 
-//go:linkname Fn18260 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18260
-func Fn18260(*base.Module, int32) int32
+//go:linkname Fn18311 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18311
+func Fn18311(*base.Module, int32) int32
 
-//go:linkname Fn18299 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18299
-func Fn18299(*base.Module, int32) int32
+//go:linkname Fn18325 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18325
+func Fn18325(*base.Module, int32) int32
 
-//go:linkname Fn18313 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18313
-func Fn18313(*base.Module, int32) int32
+//go:linkname Fn18337 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18337
+func Fn18337(*base.Module, int32) int32
 
-//go:linkname Fn18327 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18327
-func Fn18327(*base.Module, int32) int32
+//go:linkname Fn18345 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18345
+func Fn18345(*base.Module, int32) int32
 
-//go:linkname Fn18339 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18339
-func Fn18339(*base.Module, int32) int32
+//go:linkname Fn18355 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18355
+func Fn18355(*base.Module, int32) int32
 
-//go:linkname Fn18347 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18347
-func Fn18347(*base.Module, int32) int32
+//go:linkname Fn18372 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18372
+func Fn18372(*base.Module, int32) int32
 
-//go:linkname Fn18357 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18357
-func Fn18357(*base.Module, int32) int32
+//go:linkname Fn18382 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18382
+func Fn18382(*base.Module, int32) int32
 
-//go:linkname Fn18374 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18374
-func Fn18374(*base.Module, int32) int32
+//go:linkname Fn18398 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18398
+func Fn18398(*base.Module, int32) int32
 
-//go:linkname Fn18384 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18384
-func Fn18384(*base.Module, int32) int32
+//go:linkname Fn18407 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18407
+func Fn18407(*base.Module, int32) int32
 
-//go:linkname Fn18400 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18400
-func Fn18400(*base.Module, int32) int32
+//go:linkname Fn18418 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18418
+func Fn18418(*base.Module, int32) int32
 
-//go:linkname Fn18409 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18409
-func Fn18409(*base.Module, int32) int32
+//go:linkname Fn18431 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18431
+func Fn18431(*base.Module, int32) int32
 
-//go:linkname Fn18420 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18420
-func Fn18420(*base.Module, int32) int32
+//go:linkname Fn18457 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18457
+func Fn18457(*base.Module, int32) int32
 
-//go:linkname Fn18433 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18433
-func Fn18433(*base.Module, int32) int32
+//go:linkname Fn18481 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18481
+func Fn18481(*base.Module, int32) int32
 
-//go:linkname Fn18459 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18459
-func Fn18459(*base.Module, int32) int32
+//go:linkname Fn18492 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18492
+func Fn18492(*base.Module, int32) int32
 
-//go:linkname Fn18483 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18483
-func Fn18483(*base.Module, int32) int32
+//go:linkname Fn18514 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18514
+func Fn18514(*base.Module, int32) int32
 
-//go:linkname Fn18494 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18494
-func Fn18494(*base.Module, int32) int32
+//go:linkname Fn18546 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18546
+func Fn18546(*base.Module, int32) int32
 
-//go:linkname Fn18516 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18516
-func Fn18516(*base.Module, int32) int32
+//go:linkname Fn18557 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18557
+func Fn18557(*base.Module, int32) int32
 
-//go:linkname Fn18548 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18548
-func Fn18548(*base.Module, int32) int32
+//go:linkname Fn18573 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18573
+func Fn18573(*base.Module, int32) int32
 
-//go:linkname Fn18559 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18559
-func Fn18559(*base.Module, int32) int32
+//go:linkname Fn18596 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn18596
+func Fn18596(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18575 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18575
-func Fn18575(*base.Module, int32) int32
+//go:linkname Fn18636 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18636
+func Fn18636(*base.Module, int32) int32
 
-//go:linkname Fn18598 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn18598
-func Fn18598(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18650 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18650
+func Fn18650(*base.Module, int32) int32
 
-//go:linkname Fn18638 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18638
-func Fn18638(*base.Module, int32) int32
+//go:linkname Fn18680 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18680
+func Fn18680(*base.Module, int32) int32
 
-//go:linkname Fn18652 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18652
-func Fn18652(*base.Module, int32) int32
+//go:linkname Fn18709 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18709
+func Fn18709(*base.Module, int32) int32
 
-//go:linkname Fn18682 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18682
-func Fn18682(*base.Module, int32) int32
+//go:linkname Fn18720 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18720
+func Fn18720(*base.Module, int32) int32
 
-//go:linkname Fn18711 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18711
-func Fn18711(*base.Module, int32) int32
+//go:linkname Fn18740 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18740
+func Fn18740(*base.Module, int32) int32
 
-//go:linkname Fn18722 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18722
-func Fn18722(*base.Module, int32) int32
+//go:linkname Fn18810 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18810
+func Fn18810(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18742 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18742
-func Fn18742(*base.Module, int32) int32
+//go:linkname Fn18829 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18829
+func Fn18829(*base.Module, int32, int32, int32)
 
-//go:linkname Fn18812 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18812
-func Fn18812(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18854 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18854
+func Fn18854(*base.Module, int32) int32
 
-//go:linkname Fn18831 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18831
-func Fn18831(*base.Module, int32, int32, int32)
+//go:linkname Fn18864 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18864
+func Fn18864(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18856 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18856
-func Fn18856(*base.Module, int32) int32
+//go:linkname Fn18868 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18868
+func Fn18868(*base.Module, int32) int32
 
-//go:linkname Fn18866 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18866
-func Fn18866(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18900 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18900
+func Fn18900(*base.Module, int32) int32
 
-//go:linkname Fn18870 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18870
-func Fn18870(*base.Module, int32) int32
+//go:linkname Fn18912 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn18912
+func Fn18912(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18902 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18902
-func Fn18902(*base.Module, int32) int32
+//go:linkname Fn18935 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn18935
+func Fn18935(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18914 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn18914
-func Fn18914(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18938 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18938
+func Fn18938(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18937 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn18937
-func Fn18937(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18939 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18939
+func Fn18939(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn18940 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18940
-func Fn18940(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn18976 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18976
+func Fn18976(*base.Module, int32) int32
 
-//go:linkname Fn18941 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn18941
-func Fn18941(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19015 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19015
+func Fn19015(*base.Module, int32) int32
 
-//go:linkname Fn18978 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn18978
-func Fn18978(*base.Module, int32) int32
+//go:linkname Fn19025 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19025
+func Fn19025(*base.Module, int32) int32
 
-//go:linkname Fn19017 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19017
-func Fn19017(*base.Module, int32) int32
+//go:linkname Fn19036 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19036
+func Fn19036(*base.Module, int32) int32
 
-//go:linkname Fn19027 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19027
-func Fn19027(*base.Module, int32) int32
+//go:linkname Fn19047 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19047
+func Fn19047(*base.Module, int32) int32
 
-//go:linkname Fn19038 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19038
-func Fn19038(*base.Module, int32) int32
+//go:linkname Fn19051 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn19051
+func Fn19051(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn19049 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19049
-func Fn19049(*base.Module, int32) int32
+//go:linkname Fn19071 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn19071
+func Fn19071(*base.Module, int32)
 
-//go:linkname Fn19053 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn19053
-func Fn19053(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19074 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn19074
+func Fn19074(*base.Module, int32)
 
-//go:linkname Fn19073 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn19073
-func Fn19073(*base.Module, int32)
+//go:linkname Fn19099 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19099
+func Fn19099(*base.Module, int32) int32
 
-//go:linkname Fn19076 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn19076
-func Fn19076(*base.Module, int32)
+//go:linkname Fn19119 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn19119
+func Fn19119(*base.Module, int32, int32)
 
-//go:linkname Fn19101 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19101
-func Fn19101(*base.Module, int32) int32
+//go:linkname Fn19133 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19133
+func Fn19133(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn19121 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn19121
-func Fn19121(*base.Module, int32, int32)
+//go:linkname Fn19144 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn19144
+func Fn19144(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn19135 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19135
-func Fn19135(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19155 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19155
+func Fn19155(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn19146 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn19146
-func Fn19146(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19172 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19172
+func Fn19172(*base.Module, int32) int32
 
-//go:linkname Fn19157 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19157
-func Fn19157(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19204 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19204
+func Fn19204(*base.Module, int32) int32
 
-//go:linkname Fn19174 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19174
-func Fn19174(*base.Module, int32) int32
+//go:linkname Fn19215 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19215
+func Fn19215(*base.Module, int32) int32
 
-//go:linkname Fn19206 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19206
-func Fn19206(*base.Module, int32) int32
+//go:linkname Fn19231 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19231
+func Fn19231(*base.Module, int32) int32
 
-//go:linkname Fn19217 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19217
-func Fn19217(*base.Module, int32) int32
+//go:linkname Fn19240 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19240
+func Fn19240(*base.Module, int32) int32
 
-//go:linkname Fn19233 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19233
-func Fn19233(*base.Module, int32) int32
+//go:linkname Fn19253 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19253
+func Fn19253(*base.Module, int32) int32
 
-//go:linkname Fn19242 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19242
-func Fn19242(*base.Module, int32) int32
+//go:linkname Fn19257 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn19257
+func Fn19257(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn19255 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19255
-func Fn19255(*base.Module, int32) int32
+//go:linkname Fn19267 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19267
+func Fn19267(*base.Module, int32) int32
 
-//go:linkname Fn19259 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn19259
-func Fn19259(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19270 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19270
+func Fn19270(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn19269 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19269
-func Fn19269(*base.Module, int32) int32
+//go:linkname Fn19297 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19297
+func Fn19297(*base.Module, int32) int32
 
-//go:linkname Fn19272 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19272
-func Fn19272(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19314 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19314
+func Fn19314(*base.Module, int32) int32
 
-//go:linkname Fn19299 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19299
-func Fn19299(*base.Module, int32) int32
+//go:linkname Fn19323 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19323
+func Fn19323(*base.Module, int32) int32
 
-//go:linkname Fn19316 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19316
-func Fn19316(*base.Module, int32) int32
+//go:linkname Fn19332 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19332
+func Fn19332(*base.Module, int32) int32
 
-//go:linkname Fn19325 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19325
-func Fn19325(*base.Module, int32) int32
+//go:linkname Fn19346 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19346
+func Fn19346(*base.Module, int32) int32
 
-//go:linkname Fn19334 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19334
-func Fn19334(*base.Module, int32) int32
+//go:linkname Fn19367 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19367
+func Fn19367(*base.Module, int32) int32
 
-//go:linkname Fn19348 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19348
-func Fn19348(*base.Module, int32) int32
+//go:linkname Fn19378 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19378
+func Fn19378(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn19369 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19369
-func Fn19369(*base.Module, int32) int32
+//go:linkname Fn19383 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19383
+func Fn19383(*base.Module, int32)
 
-//go:linkname Fn19380 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19380
-func Fn19380(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19384 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19384
+func Fn19384(*base.Module, int32)
 
 //go:linkname Fn19385 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19385
-func Fn19385(*base.Module, int32)
+func Fn19385(*base.Module, int32) int32
 
-//go:linkname Fn19386 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19386
-func Fn19386(*base.Module, int32)
+//go:linkname Fn19404 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19404
+func Fn19404(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn19387 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19387
-func Fn19387(*base.Module, int32) int32
+//go:linkname Fn19411 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19411
+func Fn19411(*base.Module, int32)
 
-//go:linkname Fn19406 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn19406
-func Fn19406(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn19412 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19412
+func Fn19412(*base.Module, int32)
 
 //go:linkname Fn19413 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19413
-func Fn19413(*base.Module, int32)
+func Fn19413(*base.Module, int32) int32
 
-//go:linkname Fn19414 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19414
-func Fn19414(*base.Module, int32)
-
-//go:linkname Fn19415 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn19415
-func Fn19415(*base.Module, int32) int32
+//go:linkname Fn20032 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20032
+func Fn20032(*base.Module, int32) int32
 
 //go:linkname Fn20034 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20034
-func Fn20034(*base.Module, int32) int32
+func Fn20034(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn20036 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20036
-func Fn20036(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn20046 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20046
+func Fn20046(*base.Module, int32) int32
 
-//go:linkname Fn20048 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20048
-func Fn20048(*base.Module, int32) int32
+//go:linkname Fn20049 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20049
+func Fn20049(*base.Module, int32) int32
 
-//go:linkname Fn20051 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20051
-func Fn20051(*base.Module, int32) int32
+//go:linkname Fn20063 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20063
+func Fn20063(*base.Module, int32) int32
 
-//go:linkname Fn20065 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20065
-func Fn20065(*base.Module, int32) int32
+//go:linkname Fn20125 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20125
+func Fn20125(*base.Module, int32, int32)
 
-//go:linkname Fn20127 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20127
-func Fn20127(*base.Module, int32, int32)
+//go:linkname Fn20134 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20134
+func Fn20134(*base.Module, int32, int32) int32
 
 //go:linkname Fn20136 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20136
 func Fn20136(*base.Module, int32, int32) int32
@@ -5959,71 +5965,71 @@ func Fn20138(*base.Module, int32, int32) int32
 //go:linkname Fn20140 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20140
 func Fn20140(*base.Module, int32, int32) int32
 
-//go:linkname Fn20142 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20142
-func Fn20142(*base.Module, int32, int32) int32
+//go:linkname Fn20151 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20151
+func Fn20151(*base.Module, int32) int32
 
-//go:linkname Fn20153 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20153
-func Fn20153(*base.Module, int32) int32
+//go:linkname Fn20208 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20208
+func Fn20208(*base.Module, int32)
 
-//go:linkname Fn20210 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20210
-func Fn20210(*base.Module, int32)
+//go:linkname Fn20273 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20273
+func Fn20273(*base.Module, int32) int32
 
 //go:linkname Fn20275 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20275
 func Fn20275(*base.Module, int32) int32
 
-//go:linkname Fn20277 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20277
-func Fn20277(*base.Module, int32) int32
+//go:linkname Fn20329 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20329
+func Fn20329(*base.Module, int32) int32
 
-//go:linkname Fn20331 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20331
-func Fn20331(*base.Module, int32) int32
+//go:linkname Fn20351 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20351
+func Fn20351(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20353 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20353
-func Fn20353(*base.Module, int32, int32, int32)
+//go:linkname Fn20396 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn20396
+func Fn20396(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20398 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn20398
-func Fn20398(*base.Module, int32, int32, int32)
+//go:linkname Fn20406 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn20406
+func Fn20406(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20408 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn20408
-func Fn20408(*base.Module, int32, int32, int32)
+//go:linkname Fn20444 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20444
+func Fn20444(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20446 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20446
+//go:linkname Fn20446 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn20446
 func Fn20446(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20448 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn20448
-func Fn20448(*base.Module, int32, int32, int32)
+//go:linkname Fn20464 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20464
+func Fn20464(*base.Module, int32, int32, int32)
 
 //go:linkname Fn20466 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20466
 func Fn20466(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20468 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20468
-func Fn20468(*base.Module, int32, int32, int32)
+//go:linkname Fn20707 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn20707
+func Fn20707(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20709 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn20709
-func Fn20709(*base.Module, int32, int32, int32)
+//go:linkname Fn20789 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20789
+func Fn20789(*base.Module, int32) int32
 
-//go:linkname Fn20791 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20791
-func Fn20791(*base.Module, int32) int32
+//go:linkname Fn20804 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20804
+func Fn20804(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20806 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20806
-func Fn20806(*base.Module, int32, int32, int32)
+//go:linkname Fn20821 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20821
+func Fn20821(*base.Module, int32, int32)
 
-//go:linkname Fn20823 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20823
-func Fn20823(*base.Module, int32, int32)
+//go:linkname Fn20825 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20825
+func Fn20825(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn20827 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20827
-func Fn20827(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn20827 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20827
+func Fn20827(*base.Module, int32, int32)
 
-//go:linkname Fn20829 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20829
-func Fn20829(*base.Module, int32, int32)
+//go:linkname Fn20828 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20828
+func Fn20828(*base.Module, int32, int32)
 
-//go:linkname Fn20830 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20830
-func Fn20830(*base.Module, int32, int32)
+//go:linkname Fn20830 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn20830
+func Fn20830(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn20832 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn20832
-func Fn20832(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn20836 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20836
+func Fn20836(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20838 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20838
-func Fn20838(*base.Module, int32, int32, int32)
+//go:linkname Fn20837 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20837
+func Fn20837(*base.Module, int32, int32, int32)
 
 //go:linkname Fn20839 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20839
 func Fn20839(*base.Module, int32, int32, int32)
@@ -6031,1043 +6037,1049 @@ func Fn20839(*base.Module, int32, int32, int32)
 //go:linkname Fn20841 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20841
 func Fn20841(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20843 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn20843
-func Fn20843(*base.Module, int32, int32, int32)
+//go:linkname Fn20848 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20848
+func Fn20848(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn20850 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20850
-func Fn20850(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn20853 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn20853
+func Fn20853(*base.Module, int32, int32)
 
-//go:linkname Fn20855 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn20855
-func Fn20855(*base.Module, int32, int32)
+//go:linkname Fn20856 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20856
+func Fn20856(*base.Module, int32, int32)
 
-//go:linkname Fn20858 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20858
-func Fn20858(*base.Module, int32, int32)
+//go:linkname Fn20875 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn20875
+func Fn20875(*base.Module, int32, int32, int32)
 
-//go:linkname Fn20877 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn20877
-func Fn20877(*base.Module, int32, int32, int32)
+//go:linkname Fn20980 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn20980
+func Fn20980(*base.Module, int32)
 
-//go:linkname Fn20982 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn20982
-func Fn20982(*base.Module, int32)
+//go:linkname Fn20984 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20984
+func Fn20984(*base.Module, int32)
 
-//go:linkname Fn20986 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20986
-func Fn20986(*base.Module, int32)
+//go:linkname Fn20985 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20985
+func Fn20985(*base.Module, int32) int32
 
-//go:linkname Fn20987 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20987
-func Fn20987(*base.Module, int32) int32
+//go:linkname Fn20988 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20988
+func Fn20988(*base.Module, int32)
 
-//go:linkname Fn20990 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn20990
-func Fn20990(*base.Module, int32)
+//go:linkname Fn20989 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20989
+func Fn20989(*base.Module, int32) int32
 
-//go:linkname Fn20991 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn20991
-func Fn20991(*base.Module, int32) int32
+//go:linkname Fn21029 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21029
+func Fn21029(*base.Module, int32) int32
 
-//go:linkname Fn21031 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21031
-func Fn21031(*base.Module, int32) int32
+//go:linkname Fn21090 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21090
+func Fn21090(*base.Module, int32)
 
-//go:linkname Fn21092 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21092
-func Fn21092(*base.Module, int32)
+//go:linkname Fn21099 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21099
+func Fn21099(*base.Module, int32) int32
 
-//go:linkname Fn21101 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21101
-func Fn21101(*base.Module, int32) int32
+//go:linkname Fn21103 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn21103
+func Fn21103(*base.Module, int32)
 
-//go:linkname Fn21105 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn21105
-func Fn21105(*base.Module, int32)
+//go:linkname Fn21115 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21115
+func Fn21115(*base.Module, int32)
 
-//go:linkname Fn21117 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21117
-func Fn21117(*base.Module, int32)
+//go:linkname Fn21118 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21118
+func Fn21118(*base.Module, int32) int32
 
-//go:linkname Fn21120 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21120
-func Fn21120(*base.Module, int32) int32
+//go:linkname Fn21123 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21123
+func Fn21123(*base.Module, int32) int32
 
-//go:linkname Fn21125 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21125
-func Fn21125(*base.Module, int32) int32
+//go:linkname Fn21191 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21191
+func Fn21191(*base.Module, int32) int32
 
-//go:linkname Fn21193 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21193
-func Fn21193(*base.Module, int32) int32
+//go:linkname Fn21201 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21201
+func Fn21201(*base.Module, int32) int32
 
-//go:linkname Fn21203 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21203
-func Fn21203(*base.Module, int32) int32
+//go:linkname Fn21254 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn21254
+func Fn21254(*base.Module, int32)
 
-//go:linkname Fn21256 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn21256
-func Fn21256(*base.Module, int32)
+//go:linkname Fn21287 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21287
+func Fn21287(*base.Module, int32)
 
-//go:linkname Fn21289 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21289
-func Fn21289(*base.Module, int32)
+//go:linkname Fn21290 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn21290
+func Fn21290(*base.Module, int32)
 
-//go:linkname Fn21292 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn21292
-func Fn21292(*base.Module, int32)
+//go:linkname Fn21489 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn21489
+func Fn21489(*base.Module, int32)
 
-//go:linkname Fn21491 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn21491
-func Fn21491(*base.Module, int32)
+//go:linkname Fn21646 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn21646
+func Fn21646(*base.Module, int32)
 
-//go:linkname Fn21648 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn21648
-func Fn21648(*base.Module, int32)
+//go:linkname Fn21718 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21718
+func Fn21718(*base.Module, int32) int32
 
-//go:linkname Fn21720 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21720
-func Fn21720(*base.Module, int32) int32
+//go:linkname Fn21719 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn21719
+func Fn21719(*base.Module, int32) int32
 
-//go:linkname Fn21721 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn21721
-func Fn21721(*base.Module, int32) int32
+//go:linkname Fn21730 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21730
+func Fn21730(*base.Module, int32) int32
 
-//go:linkname Fn21732 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn21732
-func Fn21732(*base.Module, int32) int32
+//go:linkname Fn21840 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn21840
+func Fn21840(*base.Module, int32, int32, int32)
 
-//go:linkname Fn21842 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn21842
-func Fn21842(*base.Module, int32, int32, int32)
+//go:linkname Fn21913 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn21913
+func Fn21913(*base.Module, int32, int32, int32)
 
-//go:linkname Fn21915 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn21915
-func Fn21915(*base.Module, int32, int32, int32)
+//go:linkname Fn21973 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn21973
+func Fn21973(*base.Module, int32, int32, int32)
 
-//go:linkname Fn21975 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn21975
-func Fn21975(*base.Module, int32, int32, int32)
+//go:linkname Fn21997 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn21997
+func Fn21997(*base.Module, int32, int32, int32)
 
-//go:linkname Fn21999 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn21999
-func Fn21999(*base.Module, int32, int32, int32)
+//go:linkname Fn22015 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn22015
+func Fn22015(*base.Module, int32, int32, int32)
 
-//go:linkname Fn22017 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn22017
-func Fn22017(*base.Module, int32, int32, int32)
+//go:linkname Fn22549 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22549
+func Fn22549(*base.Module, int32, int32)
 
-//go:linkname Fn22551 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22551
-func Fn22551(*base.Module, int32, int32)
+//go:linkname Fn22550 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22550
+func Fn22550(*base.Module, int32, int32)
 
-//go:linkname Fn22552 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22552
-func Fn22552(*base.Module, int32, int32)
+//go:linkname Fn22561 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn22561
+func Fn22561(*base.Module, int32, int32)
 
-//go:linkname Fn22563 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn22563
-func Fn22563(*base.Module, int32, int32)
+//go:linkname Fn22580 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22580
+func Fn22580(*base.Module, int32)
 
-//go:linkname Fn22582 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22582
-func Fn22582(*base.Module, int32)
+//go:linkname Fn22613 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22613
+func Fn22613(*base.Module, int32)
 
-//go:linkname Fn22615 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22615
-func Fn22615(*base.Module, int32)
+//go:linkname Fn22669 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22669
+func Fn22669(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn22671 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22671
-func Fn22671(*base.Module, int32, int32, int32) int32
+//go:linkname Fn22674 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22674
+func Fn22674(*base.Module, int32, int32)
 
-//go:linkname Fn22676 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22676
-func Fn22676(*base.Module, int32, int32)
+//go:linkname Fn22678 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22678
+func Fn22678(*base.Module, int32)
 
-//go:linkname Fn22680 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22680
-func Fn22680(*base.Module, int32)
+//go:linkname Fn22680 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn22680
+func Fn22680(*base.Module, int32, int32, int32)
 
-//go:linkname Fn22682 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn22682
-func Fn22682(*base.Module, int32, int32, int32)
+//go:linkname Fn22715 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn22715
+func Fn22715(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn22717 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn22717
-func Fn22717(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn22724 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22724
+func Fn22724(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn22726 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22726
-func Fn22726(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn22759 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn22759
+func Fn22759(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn22761 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn22761
-func Fn22761(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn22771 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22771
+func Fn22771(*base.Module, int32) int32
 
-//go:linkname Fn22773 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22773
-func Fn22773(*base.Module, int32) int32
+//go:linkname Fn22846 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn22846
+func Fn22846(*base.Module, int32, int32, int32)
 
-//go:linkname Fn22848 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn22848
-func Fn22848(*base.Module, int32, int32, int32)
+//go:linkname Fn22859 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22859
+func Fn22859(*base.Module, int32)
 
-//go:linkname Fn22861 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22861
-func Fn22861(*base.Module, int32)
+//go:linkname Fn22865 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn22865
+func Fn22865(*base.Module, int32, int32, int32)
 
-//go:linkname Fn22867 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn22867
-func Fn22867(*base.Module, int32, int32, int32)
+//go:linkname Fn22866 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22866
+func Fn22866(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn22868 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22868
-func Fn22868(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn22923 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn22923
+func Fn22923(*base.Module, int32)
 
-//go:linkname Fn22925 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn22925
+//go:linkname Fn22925 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22925
 func Fn22925(*base.Module, int32)
 
-//go:linkname Fn22927 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22927
-func Fn22927(*base.Module, int32)
+//go:linkname Fn22931 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22931
+func Fn22931(*base.Module, int32) int32
 
-//go:linkname Fn22933 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22933
-func Fn22933(*base.Module, int32) int32
+//go:linkname Fn22932 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn22932
+func Fn22932(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn22934 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn22934
-func Fn22934(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn22967 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn22967
+func Fn22967(*base.Module, int32, int32, int32)
 
-//go:linkname Fn22969 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn22969
-func Fn22969(*base.Module, int32, int32, int32)
+//go:linkname Fn22983 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22983
+func Fn22983(*base.Module, int32) int32
 
-//go:linkname Fn22985 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn22985
-func Fn22985(*base.Module, int32) int32
+//go:linkname Fn23018 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23018
+func Fn23018(*base.Module, int32, int32, int32)
 
-//go:linkname Fn23020 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23020
-func Fn23020(*base.Module, int32, int32, int32)
+//go:linkname Fn23035 github.com/tyzerrr/spanneranalyzerwasm2go/p0.Fn23035
+func Fn23035(*base.Module, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn23037 github.com/tyzerrr/spanneranalyzerwasm2go/p0.Fn23037
-func Fn23037(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn23125 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn23125
+func Fn23125(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn23127 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn23127
-func Fn23127(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn23139 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn23139
+func Fn23139(*base.Module, int32)
 
-//go:linkname Fn23141 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn23141
-func Fn23141(*base.Module, int32)
+//go:linkname Fn23181 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23181
+func Fn23181(*base.Module, int32) int32
 
-//go:linkname Fn23183 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23183
-func Fn23183(*base.Module, int32) int32
+//go:linkname Fn23184 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23184
+func Fn23184(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn23186 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23186
-func Fn23186(*base.Module, int32, int32, int32) int32
+//go:linkname Fn23218 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn23218
+func Fn23218(*base.Module, int32, int32)
 
-//go:linkname Fn23220 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn23220
-func Fn23220(*base.Module, int32, int32)
+//go:linkname Fn23232 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23232
+func Fn23232(*base.Module, int32, int32)
 
-//go:linkname Fn23234 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23234
-func Fn23234(*base.Module, int32, int32)
+//go:linkname Fn23244 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23244
+func Fn23244(*base.Module, int32, int32)
 
-//go:linkname Fn23246 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23246
-func Fn23246(*base.Module, int32, int32)
+//go:linkname Fn23250 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23250
+func Fn23250(*base.Module, int32, int32)
 
 //go:linkname Fn23252 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23252
 func Fn23252(*base.Module, int32, int32)
 
-//go:linkname Fn23254 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23254
-func Fn23254(*base.Module, int32, int32)
+//go:linkname Fn23426 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23426
+func Fn23426(*base.Module, int32, int32, int32)
 
-//go:linkname Fn23428 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23428
-func Fn23428(*base.Module, int32, int32, int32)
+//go:linkname Fn23435 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23435
+func Fn23435(*base.Module, int32, int32)
 
-//go:linkname Fn23437 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23437
-func Fn23437(*base.Module, int32, int32)
+//go:linkname Fn23516 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23516
+func Fn23516(*base.Module, int32, int32)
 
-//go:linkname Fn23518 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23518
-func Fn23518(*base.Module, int32, int32)
+//go:linkname Fn23665 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23665
+func Fn23665(*base.Module, int32, int32)
 
-//go:linkname Fn23667 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23667
-func Fn23667(*base.Module, int32, int32)
+//go:linkname Fn23685 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn23685
+func Fn23685(*base.Module, int32, int32)
 
-//go:linkname Fn23687 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn23687
-func Fn23687(*base.Module, int32, int32)
+//go:linkname Fn23688 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23688
+func Fn23688(*base.Module, int32) int32
 
-//go:linkname Fn23690 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23690
-func Fn23690(*base.Module, int32) int32
+//go:linkname Fn23692 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23692
+func Fn23692(*base.Module, int32) int32
 
-//go:linkname Fn23694 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23694
-func Fn23694(*base.Module, int32) int32
+//go:linkname Fn23701 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn23701
+func Fn23701(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn23703 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn23703
-func Fn23703(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn23705 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23705
+func Fn23705(*base.Module, int32)
 
-//go:linkname Fn23707 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23707
-func Fn23707(*base.Module, int32)
+//go:linkname Fn23773 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23773
+func Fn23773(*base.Module, int32) int32
 
-//go:linkname Fn23775 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23775
-func Fn23775(*base.Module, int32) int32
+//go:linkname Fn23868 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23868
+func Fn23868(*base.Module, int32, int32) int32
 
-//go:linkname Fn23870 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23870
-func Fn23870(*base.Module, int32, int32) int32
+//go:linkname Fn23898 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23898
+func Fn23898(*base.Module, int32, int32, int32)
 
-//go:linkname Fn23900 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23900
-func Fn23900(*base.Module, int32, int32, int32)
+//go:linkname Fn23907 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23907
+func Fn23907(*base.Module, int32, int32, int32)
 
-//go:linkname Fn23909 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23909
-func Fn23909(*base.Module, int32, int32, int32)
+//go:linkname Fn23932 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23932
+func Fn23932(*base.Module, int32)
 
-//go:linkname Fn23934 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23934
-func Fn23934(*base.Module, int32)
+//go:linkname Fn23939 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23939
+func Fn23939(*base.Module, int32, int32)
 
-//go:linkname Fn23941 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23941
-func Fn23941(*base.Module, int32, int32)
+//go:linkname Fn23942 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23942
+func Fn23942(*base.Module, int32, int32, int32)
 
-//go:linkname Fn23944 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn23944
-func Fn23944(*base.Module, int32, int32, int32)
+//go:linkname Fn23948 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn23948
+func Fn23948(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn23950 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn23950
-func Fn23950(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn23981 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23981
+func Fn23981(*base.Module, int32)
 
-//go:linkname Fn23983 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23983
-func Fn23983(*base.Module, int32)
+//go:linkname Fn23985 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23985
+func Fn23985(*base.Module, int32, int32)
 
-//go:linkname Fn23987 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn23987
-func Fn23987(*base.Module, int32, int32)
+//go:linkname Fn24029 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn24029
+func Fn24029(*base.Module, int32, int32)
 
-//go:linkname Fn24031 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn24031
-func Fn24031(*base.Module, int32, int32)
+//go:linkname Fn24032 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24032
+func Fn24032(*base.Module, int32, int32, int32)
 
-//go:linkname Fn24034 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24034
-func Fn24034(*base.Module, int32, int32, int32)
+//go:linkname Fn24053 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24053
+func Fn24053(*base.Module, int32, int32)
 
-//go:linkname Fn24055 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24055
-func Fn24055(*base.Module, int32, int32)
+//go:linkname Fn24059 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24059
+func Fn24059(*base.Module, int32, int32)
 
-//go:linkname Fn24061 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24061
-func Fn24061(*base.Module, int32, int32)
+//go:linkname Fn24064 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn24064
+func Fn24064(*base.Module, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn24066 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn24066
-func Fn24066(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn24072 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24072
+func Fn24072(*base.Module, int32, int32)
 
 //go:linkname Fn24074 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24074
-func Fn24074(*base.Module, int32, int32)
+func Fn24074(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn24076 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24076
-func Fn24076(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn24075 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24075
+func Fn24075(*base.Module, int32, int32, int32)
 
-//go:linkname Fn24077 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24077
-func Fn24077(*base.Module, int32, int32, int32)
+//go:linkname Fn24108 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn24108
+func Fn24108(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn24110 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn24110
-func Fn24110(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn24134 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn24134
+func Fn24134(*base.Module, int32, int32)
 
-//go:linkname Fn24136 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn24136
-func Fn24136(*base.Module, int32, int32)
+//go:linkname Fn24168 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24168
+func Fn24168(*base.Module, int32)
 
-//go:linkname Fn24170 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24170
-func Fn24170(*base.Module, int32)
+//go:linkname Fn24341 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn24341
+func Fn24341(*base.Module, int32, int32, int32)
 
-//go:linkname Fn24343 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn24343
-func Fn24343(*base.Module, int32, int32, int32)
+//go:linkname Fn24483 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn24483
+func Fn24483(*base.Module, int32, int32, int32)
 
-//go:linkname Fn24485 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn24485
-func Fn24485(*base.Module, int32, int32, int32)
+//go:linkname Fn24641 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn24641
+func Fn24641(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn24643 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn24643
-func Fn24643(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn24684 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn24684
+func Fn24684(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn24686 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn24686
-func Fn24686(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn24726 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24726
+func Fn24726(*base.Module, int32)
 
-//go:linkname Fn24728 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24728
-func Fn24728(*base.Module, int32)
+//go:linkname Fn24732 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24732
+func Fn24732(*base.Module, int32, int32)
 
-//go:linkname Fn24734 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24734
-func Fn24734(*base.Module, int32, int32)
+//go:linkname Fn24733 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24733
+func Fn24733(*base.Module, int32, int32)
 
-//go:linkname Fn24735 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24735
-func Fn24735(*base.Module, int32, int32)
+//go:linkname Fn24736 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24736
+func Fn24736(*base.Module, int32) int32
 
-//go:linkname Fn24738 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24738
-func Fn24738(*base.Module, int32) int32
+//go:linkname Fn24761 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn24761
+func Fn24761(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn24763 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn24763
-func Fn24763(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn24780 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn24780
+func Fn24780(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn24782 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn24782
-func Fn24782(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn24803 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24803
+func Fn24803(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn24805 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24805
-func Fn24805(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn24825 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24825
+func Fn24825(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn24827 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24827
-func Fn24827(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn24864 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn24864
+func Fn24864(*base.Module, int32, int32, int32)
 
-//go:linkname Fn24866 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn24866
-func Fn24866(*base.Module, int32, int32, int32)
+//go:linkname Fn24894 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn24894
+func Fn24894(*base.Module, int32, int32) int32
 
-//go:linkname Fn24896 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn24896
-func Fn24896(*base.Module, int32, int32) int32
+//go:linkname Fn24914 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24914
+func Fn24914(*base.Module, int32, int32, int32)
 
-//go:linkname Fn24916 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn24916
-func Fn24916(*base.Module, int32, int32, int32)
+//go:linkname Fn24931 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24931
+func Fn24931(*base.Module, int32, int32)
 
-//go:linkname Fn24933 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24933
-func Fn24933(*base.Module, int32, int32)
+//go:linkname Fn24987 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24987
+func Fn24987(*base.Module, int32, int32, int32)
 
-//go:linkname Fn24989 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn24989
-func Fn24989(*base.Module, int32, int32, int32)
+//go:linkname Fn25007 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25007
+func Fn25007(*base.Module, int32)
 
-//go:linkname Fn25009 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25009
-func Fn25009(*base.Module, int32)
+//go:linkname Fn25021 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25021
+func Fn25021(*base.Module, int32)
 
-//go:linkname Fn25023 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25023
-func Fn25023(*base.Module, int32)
+//go:linkname Fn25024 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25024
+func Fn25024(*base.Module, int32)
 
-//go:linkname Fn25026 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25026
-func Fn25026(*base.Module, int32)
+//go:linkname Fn25035 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn25035
+func Fn25035(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn25037 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn25037
-func Fn25037(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn25038 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25038
+func Fn25038(*base.Module, int32, int32)
 
-//go:linkname Fn25040 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25040
-func Fn25040(*base.Module, int32, int32)
+//go:linkname Fn25050 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25050
+func Fn25050(*base.Module, int32, int32) int32
 
-//go:linkname Fn25052 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25052
+//go:linkname Fn25052 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25052
 func Fn25052(*base.Module, int32, int32) int32
 
-//go:linkname Fn25054 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25054
-func Fn25054(*base.Module, int32, int32) int32
+//go:linkname Fn25070 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25070
+func Fn25070(*base.Module, int32) int32
 
-//go:linkname Fn25072 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25072
-func Fn25072(*base.Module, int32) int32
+//go:linkname Fn25109 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25109
+func Fn25109(*base.Module, int32, int32) int32
 
-//go:linkname Fn25111 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25111
-func Fn25111(*base.Module, int32, int32) int32
+//go:linkname Fn25138 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25138
+func Fn25138(*base.Module, int32, int32, int32)
 
-//go:linkname Fn25140 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25140
-func Fn25140(*base.Module, int32, int32, int32)
+//go:linkname Fn25201 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25201
+func Fn25201(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn25204 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25204
-func Fn25204(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn25226 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25226
+func Fn25226(*base.Module, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn25229 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25229
-func Fn25229(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn25363 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25363
+func Fn25363(*base.Module, int32, int32) int32
 
-//go:linkname Fn25366 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25366
-func Fn25366(*base.Module, int32, int32) int32
+//go:linkname Fn25438 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25438
+func Fn25438(*base.Module, int32, int32) int32
 
-//go:linkname Fn25441 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25441
-func Fn25441(*base.Module, int32, int32) int32
+//go:linkname Fn25452 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25452
+func Fn25452(*base.Module, int32, int32)
 
-//go:linkname Fn25455 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25455
-func Fn25455(*base.Module, int32, int32)
+//go:linkname Fn25465 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25465
+func Fn25465(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn25468 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25468
-func Fn25468(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn25469 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn25469
+func Fn25469(*base.Module, int32, int32, int32, int32, int32, int32, int32, int64)
 
-//go:linkname Fn25472 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn25472
-func Fn25472(*base.Module, int32, int32, int32, int32, int32, int32, int32, int64)
+//go:linkname Fn25474 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25474
+func Fn25474(*base.Module, int32) int64
 
-//go:linkname Fn25477 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25477
-func Fn25477(*base.Module, int32) int64
+//go:linkname Fn25546 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25546
+func Fn25546(*base.Module, int32)
 
-//go:linkname Fn25549 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25549
-func Fn25549(*base.Module, int32)
+//go:linkname Fn25552 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25552
+func Fn25552(*base.Module, int32)
 
-//go:linkname Fn25555 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25555
-func Fn25555(*base.Module, int32)
+//go:linkname Fn25557 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25557
+func Fn25557(*base.Module, int32, int32)
 
-//go:linkname Fn25560 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25560
-func Fn25560(*base.Module, int32, int32)
+//go:linkname Fn25559 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn25559
+func Fn25559(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn25562 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn25562
-func Fn25562(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn25595 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25595
+func Fn25595(*base.Module, int32, int32)
 
-//go:linkname Fn25598 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn25598
-func Fn25598(*base.Module, int32, int32)
+//go:linkname Fn25626 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn25626
+func Fn25626(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn25629 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn25629
-func Fn25629(*base.Module, int32, int32, int32) int32
+//go:linkname Fn25634 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25634
+func Fn25634(*base.Module, int32, int32)
 
-//go:linkname Fn25637 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25637
-func Fn25637(*base.Module, int32, int32)
+//go:linkname Fn25636 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25636
+func Fn25636(*base.Module, int32, int32)
 
-//go:linkname Fn25639 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25639
-func Fn25639(*base.Module, int32, int32)
+//go:linkname Fn25643 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25643
+func Fn25643(*base.Module, int32)
 
-//go:linkname Fn25646 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25646
-func Fn25646(*base.Module, int32)
+//go:linkname Fn25644 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25644
+func Fn25644(*base.Module, int32) int32
 
-//go:linkname Fn25647 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25647
-func Fn25647(*base.Module, int32) int32
+//go:linkname Fn25667 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25667
+func Fn25667(*base.Module, int32) int32
 
-//go:linkname Fn25670 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25670
-func Fn25670(*base.Module, int32) int32
+//go:linkname Fn25687 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25687
+func Fn25687(*base.Module, int32) int32
 
-//go:linkname Fn25690 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25690
-func Fn25690(*base.Module, int32) int32
+//go:linkname Fn25737 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25737
+func Fn25737(*base.Module, int32, int32) int32
 
-//go:linkname Fn25740 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25740
-func Fn25740(*base.Module, int32, int32) int32
+//go:linkname Fn25739 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25739
+func Fn25739(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn25742 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn25742
-func Fn25742(*base.Module, int32, int32, int32) int32
+//go:linkname Fn25765 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn25765
+func Fn25765(*base.Module, int32, int32, int32)
 
-//go:linkname Fn25768 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn25768
-func Fn25768(*base.Module, int32, int32, int32)
+//go:linkname Fn25777 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25777
+func Fn25777(*base.Module, int32, int32)
 
-//go:linkname Fn25780 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25780
-func Fn25780(*base.Module, int32, int32)
+//go:linkname Fn25867 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25867
+func Fn25867(*base.Module, int32, int32, int32)
 
-//go:linkname Fn25870 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25870
-func Fn25870(*base.Module, int32, int32, int32)
+//go:linkname Fn25923 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25923
+func Fn25923(*base.Module, int32) int32
 
-//go:linkname Fn25926 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn25926
-func Fn25926(*base.Module, int32) int32
+//go:linkname Fn25961 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25961
+func Fn25961(*base.Module, int32)
 
-//go:linkname Fn25964 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn25964
-func Fn25964(*base.Module, int32)
+//go:linkname Fn26000 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26000
+func Fn26000(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26003 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26003
-func Fn26003(*base.Module, int32, int32, int32)
+//go:linkname Fn26061 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26061
+func Fn26061(*base.Module, int32) int32
 
-//go:linkname Fn26064 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26064
-func Fn26064(*base.Module, int32) int32
+//go:linkname Fn26069 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26069
+func Fn26069(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26072 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26072
-func Fn26072(*base.Module, int32, int32, int32)
+//go:linkname Fn26089 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn26089
+func Fn26089(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26092 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn26092
-func Fn26092(*base.Module, int32, int32, int32)
+//go:linkname Fn26090 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26090
+func Fn26090(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26093 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26093
-func Fn26093(*base.Module, int32, int32, int32)
+//go:linkname Fn26094 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26094
+func Fn26094(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn26097 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26097
-func Fn26097(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn26134 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26134
+func Fn26134(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26137 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26137
-func Fn26137(*base.Module, int32, int32, int32)
+//go:linkname Fn26141 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26141
+func Fn26141(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26144 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26144
-func Fn26144(*base.Module, int32, int32, int32)
+//go:linkname Fn26153 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26153
+func Fn26153(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26156 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26156
-func Fn26156(*base.Module, int32, int32, int32)
+//go:linkname Fn26157 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26157
+func Fn26157(*base.Module, int32)
 
-//go:linkname Fn26160 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26160
-func Fn26160(*base.Module, int32)
+//go:linkname Fn26209 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26209
+func Fn26209(*base.Module, int32, int32) int32
 
-//go:linkname Fn26212 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26212
-func Fn26212(*base.Module, int32, int32) int32
+//go:linkname Fn26210 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26210
+func Fn26210(*base.Module, int32, int32)
 
-//go:linkname Fn26213 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26213
-func Fn26213(*base.Module, int32, int32)
+//go:linkname Fn26223 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26223
+func Fn26223(*base.Module, int32, int32, int32)
+
+//go:linkname Fn26224 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26224
+func Fn26224(*base.Module, int32, int32)
 
 //go:linkname Fn26225 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26225
 func Fn26225(*base.Module, int32)
 
 //go:linkname Fn26226 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26226
-func Fn26226(*base.Module, int32, int32, int32)
+func Fn26226(*base.Module, int32, int32)
 
-//go:linkname Fn26227 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26227
-func Fn26227(*base.Module, int32, int32)
+//go:linkname Fn26235 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn26235
+func Fn26235(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn26228 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26228
-func Fn26228(*base.Module, int32)
+//go:linkname Fn26236 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26236
+func Fn26236(*base.Module, int32) int32
 
-//go:linkname Fn26229 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26229
-func Fn26229(*base.Module, int32, int32)
+//go:linkname Fn26250 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26250
+func Fn26250(*base.Module, int32, int32)
 
-//go:linkname Fn26239 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26239
-func Fn26239(*base.Module, int32) int32
-
-//go:linkname Fn26253 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26253
+//go:linkname Fn26253 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26253
 func Fn26253(*base.Module, int32, int32)
+
+//go:linkname Fn26254 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26254
+func Fn26254(*base.Module, int32, int32)
+
+//go:linkname Fn26255 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26255
+func Fn26255(*base.Module, int32, int32)
 
 //go:linkname Fn26256 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26256
 func Fn26256(*base.Module, int32, int32)
 
-//go:linkname Fn26257 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26257
-func Fn26257(*base.Module, int32, int32)
+//go:linkname Fn26273 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26273
+func Fn26273(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn26258 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26258
-func Fn26258(*base.Module, int32, int32)
+//go:linkname Fn26277 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26277
+func Fn26277(*base.Module, int32, int32)
 
-//go:linkname Fn26259 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26259
-func Fn26259(*base.Module, int32, int32)
+//go:linkname Fn26281 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26281
+func Fn26281(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26276 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26276
-func Fn26276(*base.Module, int32, int32, int32) int32
+//go:linkname Fn26316 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26316
+func Fn26316(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn26280 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26280
-func Fn26280(*base.Module, int32, int32)
+//go:linkname Fn26343 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn26343
+func Fn26343(*base.Module, float64, int32, int32) int32
 
-//go:linkname Fn26284 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26284
-func Fn26284(*base.Module, int32, int32, int32)
+//go:linkname Fn26345 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26345
+func Fn26345(*base.Module, float64, int32, int32) int32
 
-//go:linkname Fn26319 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26319
-func Fn26319(*base.Module, int32, int32, int32) int32
+//go:linkname Fn26348 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26348
+func Fn26348(*base.Module, int32, int32)
 
-//go:linkname Fn26346 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn26346
-func Fn26346(*base.Module, float64, int32, int32) int32
+//go:linkname Fn26368 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26368
+func Fn26368(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26348 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26348
-func Fn26348(*base.Module, float64, int32, int32) int32
+//go:linkname Fn26372 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26372
+func Fn26372(*base.Module) int32
 
-//go:linkname Fn26351 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26351
-func Fn26351(*base.Module, int32, int32)
+//go:linkname Fn26373 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26373
+func Fn26373(*base.Module, int32, int32)
 
-//go:linkname Fn26371 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26371
-func Fn26371(*base.Module, int32, int32, int32)
+//go:linkname Fn26374 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26374
+func Fn26374(*base.Module, int32)
 
-//go:linkname Fn26375 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26375
-func Fn26375(*base.Module) int32
+//go:linkname Fn26383 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26383
+func Fn26383(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn26376 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26376
-func Fn26376(*base.Module, int32, int32)
+//go:linkname Fn26398 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26398
+func Fn26398(*base.Module, int32, int64, int64, int32, int32) int32
 
-//go:linkname Fn26377 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26377
-func Fn26377(*base.Module, int32)
+//go:linkname Fn26408 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26408
+func Fn26408(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn26386 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26386
-func Fn26386(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn26424 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26424
+func Fn26424(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn26401 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26401
-func Fn26401(*base.Module, int32, int64, int64, int32, int32) int32
+//go:linkname Fn26429 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26429
+func Fn26429(*base.Module, int32, int64, int64)
 
-//go:linkname Fn26411 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26411
-func Fn26411(*base.Module, int32, int32, int32) int32
+//go:linkname Fn26432 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26432
+func Fn26432(*base.Module, int32, int64, int32, int32, int32, int32) int32
 
-//go:linkname Fn26427 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26427
-func Fn26427(*base.Module, int32, int32, int32) int32
+//go:linkname Fn26456 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26456
+func Fn26456(*base.Module, int32, int32, int64) int32
 
-//go:linkname Fn26432 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26432
-func Fn26432(*base.Module, int32, int64, int64)
+//go:linkname Fn26458 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26458
+func Fn26458(*base.Module, int32, int32, int32, int64) int32
 
-//go:linkname Fn26435 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26435
-func Fn26435(*base.Module, int32, int64, int32, int32, int32, int32) int32
+//go:linkname Fn26459 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26459
+func Fn26459(*base.Module, int32, int32, int32, int64) int32
 
-//go:linkname Fn26459 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26459
-func Fn26459(*base.Module, int32, int32, int64) int32
+//go:linkname Fn26476 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26476
+func Fn26476(*base.Module, int32, int32) int32
 
-//go:linkname Fn26461 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26461
-func Fn26461(*base.Module, int32, int32, int32, int64) int32
+//go:linkname Fn26519 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26519
+func Fn26519(*base.Module, int32)
 
-//go:linkname Fn26462 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26462
-func Fn26462(*base.Module, int32, int32, int32, int64) int32
+//go:linkname Fn26526 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26526
+func Fn26526(*base.Module, int64, int32, int32, int32) int32
 
-//go:linkname Fn26479 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26479
-func Fn26479(*base.Module, int32, int32) int32
+//go:linkname Fn26534 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26534
+func Fn26534(*base.Module, int64, int32, int32, int32) int32
 
-//go:linkname Fn26522 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26522
-func Fn26522(*base.Module, int32)
+//go:linkname Fn26536 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26536
+func Fn26536(*base.Module, int32, int32) int32
 
-//go:linkname Fn26529 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26529
-func Fn26529(*base.Module, int64, int32, int32, int32) int32
+//go:linkname Fn26546 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26546
+func Fn26546(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26537 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26537
-func Fn26537(*base.Module, int64, int32, int32, int32) int32
+//go:linkname Fn26547 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26547
+func Fn26547(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26539 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26539
-func Fn26539(*base.Module, int32, int32) int32
+//go:linkname Fn26554 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26554
+func Fn26554(*base.Module, int32, int32)
 
-//go:linkname Fn26549 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26549
-func Fn26549(*base.Module, int32, int32, int32)
+//go:linkname Fn26558 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26558
+func Fn26558(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn26550 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26550
-func Fn26550(*base.Module, int32, int32, int32)
+//go:linkname Fn26559 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26559
+func Fn26559(*base.Module, int32, int32)
 
-//go:linkname Fn26557 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26557
-func Fn26557(*base.Module, int32, int32)
+//go:linkname Fn26563 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26563
+func Fn26563(*base.Module, int32, int32) int32
 
-//go:linkname Fn26561 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26561
-func Fn26561(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn26577 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26577
+func Fn26577(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn26562 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26562
-func Fn26562(*base.Module, int32, int32)
+//go:linkname Fn26594 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26594
+func Fn26594(*base.Module, int64, int32) int32
 
-//go:linkname Fn26566 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26566
-func Fn26566(*base.Module, int32, int32) int32
+//go:linkname Fn26596 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26596
+func Fn26596(*base.Module, int64, int32) int32
 
-//go:linkname Fn26580 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26580
-func Fn26580(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn26599 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26599
+func Fn26599(*base.Module, float64, int32) int32
 
-//go:linkname Fn26597 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26597
-func Fn26597(*base.Module, int64, int32) int32
+//go:linkname Fn26602 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26602
+func Fn26602(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26599 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26599
-func Fn26599(*base.Module, int64, int32) int32
+//go:linkname Fn26603 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26603
+func Fn26603(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn26602 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26602
-func Fn26602(*base.Module, float64, int32) int32
+//go:linkname Fn26604 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26604
+func Fn26604(*base.Module, int32, int32, int32, int32, int32)
 
 //go:linkname Fn26605 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26605
-func Fn26605(*base.Module, int32, int32, int32)
-
-//go:linkname Fn26606 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26606
-func Fn26606(*base.Module, int32, int32, int32, int32)
+func Fn26605(*base.Module, int32, int32)
 
 //go:linkname Fn26607 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26607
-func Fn26607(*base.Module, int32, int32, int32, int32, int32)
+func Fn26607(*base.Module, int32, int32)
 
 //go:linkname Fn26608 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26608
-func Fn26608(*base.Module, int32, int32)
+func Fn26608(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26610 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26610
-func Fn26610(*base.Module, int32, int32)
+//go:linkname Fn26609 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26609
+func Fn26609(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn26611 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26611
-func Fn26611(*base.Module, int32, int32, int32)
+//go:linkname Fn26613 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26613
+func Fn26613(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26612 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26612
-func Fn26612(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn26615 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26615
+func Fn26615(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn26616 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26616
-func Fn26616(*base.Module, int32, int32, int32)
+//go:linkname Fn26617 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26617
+func Fn26617(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn26618 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26618
-func Fn26618(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn26621 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26621
+func Fn26621(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26620 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26620
-func Fn26620(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn26622 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26622
+func Fn26622(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn26624 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26624
-func Fn26624(*base.Module, int32, int32, int32)
+//go:linkname Fn26624 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26624
+func Fn26624(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn26625 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26625
-func Fn26625(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn26630 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26630
+func Fn26630(*base.Module, int32, int32)
 
-//go:linkname Fn26627 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26627
-func Fn26627(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn26631 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26631
+func Fn26631(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26633 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26633
-func Fn26633(*base.Module, int32, int32)
+//go:linkname Fn26635 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26635
+func Fn26635(*base.Module, int32) int32
 
-//go:linkname Fn26634 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26634
-func Fn26634(*base.Module, int32, int32, int32)
+//go:linkname Fn26639 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26639
+func Fn26639(*base.Module, int32, int32)
 
-//go:linkname Fn26638 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26638
-func Fn26638(*base.Module, int32) int32
+//go:linkname Fn26646 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26646
+func Fn26646(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn26642 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26642
-func Fn26642(*base.Module, int32, int32)
+//go:linkname Fn26647 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26647
+func Fn26647(*base.Module, int32, int32) int32
 
-//go:linkname Fn26649 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26649
-func Fn26649(*base.Module, int32, int32, int32) int32
+//go:linkname Fn26649 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26649
+func Fn26649(*base.Module, int32) int32
 
-//go:linkname Fn26650 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26650
-func Fn26650(*base.Module, int32, int32) int32
+//go:linkname Fn26656 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26656
+func Fn26656(*base.Module, int32) int32
 
-//go:linkname Fn26652 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26652
-func Fn26652(*base.Module, int32) int32
+//go:linkname Fn26658 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26658
+func Fn26658(*base.Module, int32, int32)
 
-//go:linkname Fn26659 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26659
-func Fn26659(*base.Module, int32) int32
+//go:linkname Fn26694 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26694
+func Fn26694(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26661 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn26661
-func Fn26661(*base.Module, int32, int32)
+//go:linkname Fn26726 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26726
+func Fn26726(*base.Module, int32) int32
 
-//go:linkname Fn26697 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26697
-func Fn26697(*base.Module, int32, int32, int32)
+//go:linkname Fn26727 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26727
+func Fn26727(*base.Module, int32) int32
 
-//go:linkname Fn26729 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26729
-func Fn26729(*base.Module, int32) int32
+//go:linkname Fn26736 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26736
+func Fn26736(*base.Module, int32)
 
-//go:linkname Fn26730 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26730
-func Fn26730(*base.Module, int32) int32
+//go:linkname Fn26744 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26744
+func Fn26744(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26739 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26739
-func Fn26739(*base.Module, int32)
+//go:linkname Fn26782 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26782
+func Fn26782(*base.Module, int32, int32) int32
 
-//go:linkname Fn26747 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26747
-func Fn26747(*base.Module, int32, int32, int32)
+//go:linkname Fn26787 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26787
+func Fn26787(*base.Module, int32, int32) int32
 
-//go:linkname Fn26785 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26785
-func Fn26785(*base.Module, int32, int32) int32
-
-//go:linkname Fn26790 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26790
-func Fn26790(*base.Module, int32, int32) int32
+//go:linkname Fn26816 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26816
+func Fn26816(*base.Module, int32, int32)
 
 //go:linkname Fn26819 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26819
 func Fn26819(*base.Module, int32, int32)
 
-//go:linkname Fn26822 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn26822
-func Fn26822(*base.Module, int32, int32)
+//go:linkname Fn26827 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26827
+func Fn26827(*base.Module, int32)
 
-//go:linkname Fn26830 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26830
-func Fn26830(*base.Module, int32)
+//go:linkname Fn26886 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26886
+func Fn26886(*base.Module, int32)
 
-//go:linkname Fn26889 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26889
-func Fn26889(*base.Module, int32)
+//go:linkname Fn26890 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26890
+func Fn26890(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn26893 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26893
-func Fn26893(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn26891 github.com/tyzerrr/spanneranalyzerwasm2go/p0.Fn26891
+func Fn26891(*base.Module, int32, int32, int32, int32) int64
 
-//go:linkname Fn26894 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26894
-func Fn26894(*base.Module, int32, int32, int32, int32) int64
+//go:linkname Fn26892 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26892
+func Fn26892(*base.Module, int32, int32) int32
 
-//go:linkname Fn26895 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26895
-func Fn26895(*base.Module, int32, int32) int32
+//go:linkname Fn26900 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn26900
+func Fn26900(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn26903 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn26903
-func Fn26903(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn26908 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26908
+func Fn26908(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26911 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26911
-func Fn26911(*base.Module, int32, int32, int32)
+//go:linkname Fn26909 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26909
+func Fn26909(*base.Module, int32) int32
 
-//go:linkname Fn26912 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26912
-func Fn26912(*base.Module, int32) int32
+//go:linkname Fn26913 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26913
+func Fn26913(*base.Module, int32, int32)
 
-//go:linkname Fn26916 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26916
-func Fn26916(*base.Module, int32, int32)
+//go:linkname Fn26924 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26924
+func Fn26924(*base.Module, int32, int32)
 
-//go:linkname Fn26927 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26927
-func Fn26927(*base.Module, int32, int32)
+//go:linkname Fn26935 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26935
+func Fn26935(*base.Module, int32, int32)
 
-//go:linkname Fn26938 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn26938
-func Fn26938(*base.Module, int32, int32)
+//go:linkname Fn26963 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26963
+func Fn26963(*base.Module, int32)
 
-//go:linkname Fn26966 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26966
-func Fn26966(*base.Module, int32)
+//go:linkname Fn26975 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn26975
+func Fn26975(*base.Module, int32, int32) int32
 
-//go:linkname Fn26978 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn26978
-func Fn26978(*base.Module, int32, int32) int32
+//go:linkname Fn26979 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26979
+func Fn26979(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26982 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn26982
-func Fn26982(*base.Module, int32, int32, int32)
+//go:linkname Fn26986 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26986
+func Fn26986(*base.Module, int32, int32, int32)
 
-//go:linkname Fn26989 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn26989
-func Fn26989(*base.Module, int32, int32, int32)
+//go:linkname Fn27033 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27033
+func Fn27033(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn27036 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27036
-func Fn27036(*base.Module, int32, int32, int32) int32
+//go:linkname Fn27039 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27039
+func Fn27039(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn27042 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27042
-func Fn27042(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn27044 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27044
+func Fn27044(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn27047 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27047
-func Fn27047(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn27093 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27093
+func Fn27093(*base.Module, int32, int32) int32
 
 //go:linkname Fn27096 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27096
 func Fn27096(*base.Module, int32, int32) int32
 
-//go:linkname Fn27099 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27099
-func Fn27099(*base.Module, int32, int32) int32
+//go:linkname Fn27115 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27115
+func Fn27115(*base.Module, int32, int32) int32
 
-//go:linkname Fn27118 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27118
-func Fn27118(*base.Module, int32, int32) int32
+//go:linkname Fn27135 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27135
+func Fn27135(*base.Module, int32, int32) int32
 
 //go:linkname Fn27138 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27138
-func Fn27138(*base.Module, int32, int32) int32
+func Fn27138(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn27141 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27141
-func Fn27141(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn27139 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27139
+func Fn27139(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn27142 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27142
-func Fn27142(*base.Module, int32, int32, int32) int32
+//go:linkname Fn27167 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27167
+func Fn27167(*base.Module, int32, int32) int32
 
-//go:linkname Fn27170 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27170
-func Fn27170(*base.Module, int32, int32) int32
+//go:linkname Fn27168 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27168
+func Fn27168(*base.Module, int32, int32) int32
 
-//go:linkname Fn27171 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27171
-func Fn27171(*base.Module, int32, int32) int32
+//go:linkname Fn27233 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27233
+func Fn27233(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn27236 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27236
-func Fn27236(*base.Module, int32, int32, int32) int32
+//go:linkname Fn27270 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27270
+func Fn27270(*base.Module, int32, int32) int32
 
-//go:linkname Fn27273 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27273
-func Fn27273(*base.Module, int32, int32) int32
+//go:linkname Fn27322 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27322
+func Fn27322(*base.Module, int32, int32) int32
 
-//go:linkname Fn27325 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27325
-func Fn27325(*base.Module, int32, int32) int32
+//go:linkname Fn27334 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27334
+func Fn27334(*base.Module, int32, int32) int32
 
-//go:linkname Fn27337 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27337
-func Fn27337(*base.Module, int32, int32) int32
+//go:linkname Fn27352 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27352
+func Fn27352(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn27355 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27355
-func Fn27355(*base.Module, int32, int32, int32) int32
+//go:linkname Fn27372 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27372
+func Fn27372(*base.Module, int32, int32) int32
 
-//go:linkname Fn27375 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27375
-func Fn27375(*base.Module, int32, int32) int32
+//go:linkname Fn27420 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27420
+func Fn27420(*base.Module, int32, int32) int32
 
-//go:linkname Fn27423 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27423
-func Fn27423(*base.Module, int32, int32) int32
+//go:linkname Fn27468 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27468
+func Fn27468(*base.Module, int32, int32) int32
 
-//go:linkname Fn27471 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27471
-func Fn27471(*base.Module, int32, int32) int32
+//go:linkname Fn27489 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27489
+func Fn27489(*base.Module, int32, int32) int32
 
-//go:linkname Fn27492 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27492
-func Fn27492(*base.Module, int32, int32) int32
+//go:linkname Fn27506 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27506
+func Fn27506(*base.Module, int32, int32) int32
 
-//go:linkname Fn27509 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27509
-func Fn27509(*base.Module, int32, int32) int32
+//go:linkname Fn27517 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27517
+func Fn27517(*base.Module, int32, int32) int32
 
-//go:linkname Fn27520 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27520
-func Fn27520(*base.Module, int32, int32) int32
+//go:linkname Fn27576 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27576
+func Fn27576(*base.Module, int32, int32) int32
 
-//go:linkname Fn27579 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27579
-func Fn27579(*base.Module, int32, int32) int32
+//go:linkname Fn27581 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27581
+func Fn27581(*base.Module, int32, int32) int32
 
-//go:linkname Fn27584 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27584
-func Fn27584(*base.Module, int32, int32) int32
+//go:linkname Fn27587 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27587
+func Fn27587(*base.Module, int32, int32) int32
 
-//go:linkname Fn27590 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27590
-func Fn27590(*base.Module, int32, int32) int32
+//go:linkname Fn27593 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27593
+func Fn27593(*base.Module, int32, int32) int32
 
 //go:linkname Fn27596 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27596
 func Fn27596(*base.Module, int32, int32) int32
 
-//go:linkname Fn27599 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27599
-func Fn27599(*base.Module, int32, int32) int32
+//go:linkname Fn27666 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27666
+func Fn27666(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn27669 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27669
-func Fn27669(*base.Module, int32, int32, int32) int32
+//go:linkname Fn27790 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27790
+func Fn27790(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn27793 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27793
-func Fn27793(*base.Module, int32, int32, int32) int32
+//go:linkname Fn27791 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27791
+func Fn27791(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn27794 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27794
-func Fn27794(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn27795 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27795
+func Fn27795(*base.Module, int32, int32) int32
 
-//go:linkname Fn27798 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27798
-func Fn27798(*base.Module, int32, int32) int32
+//go:linkname Fn27817 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27817
+func Fn27817(*base.Module, int32, int32) int32
 
-//go:linkname Fn27820 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27820
-func Fn27820(*base.Module, int32, int32) int32
+//go:linkname Fn27822 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27822
+func Fn27822(*base.Module, int32, int32) int32
 
-//go:linkname Fn27825 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27825
-func Fn27825(*base.Module, int32, int32) int32
+//go:linkname Fn27850 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27850
+func Fn27850(*base.Module, int32, int32) int32
 
-//go:linkname Fn27853 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27853
-func Fn27853(*base.Module, int32, int32) int32
+//go:linkname Fn27867 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27867
+func Fn27867(*base.Module, int32, int32) int32
 
-//go:linkname Fn27870 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn27870
-func Fn27870(*base.Module, int32, int32) int32
+//go:linkname Fn27898 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27898
+func Fn27898(*base.Module, int32, int32) int32
 
-//go:linkname Fn27901 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27901
-func Fn27901(*base.Module, int32, int32) int32
+//go:linkname Fn27900 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27900
+func Fn27900(*base.Module, int32, int32) int32
 
-//go:linkname Fn27903 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27903
-func Fn27903(*base.Module, int32, int32) int32
+//go:linkname Fn27933 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27933
+func Fn27933(*base.Module, int32, int32) int32
 
-//go:linkname Fn27936 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27936
-func Fn27936(*base.Module, int32, int32) int32
+//go:linkname Fn27941 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27941
+func Fn27941(*base.Module, int32, int32) int32
 
-//go:linkname Fn27944 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27944
-func Fn27944(*base.Module, int32, int32) int32
+//go:linkname Fn27947 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27947
+func Fn27947(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn27950 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn27950
-func Fn27950(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn27971 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn27971
+func Fn27971(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn27974 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn27974
-func Fn27974(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn28089 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28089
+func Fn28089(*base.Module, int32, int32) int32
 
-//go:linkname Fn28092 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28092
-func Fn28092(*base.Module, int32, int32) int32
+//go:linkname Fn28158 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28158
+func Fn28158(*base.Module, int32, int32) int32
 
 //go:linkname Fn28161 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28161
 func Fn28161(*base.Module, int32, int32) int32
 
-//go:linkname Fn28164 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28164
-func Fn28164(*base.Module, int32, int32) int32
+//go:linkname Fn28174 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28174
+func Fn28174(*base.Module, int32, int32) int32
 
-//go:linkname Fn28177 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28177
-func Fn28177(*base.Module, int32, int32) int32
+//go:linkname Fn28198 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28198
+func Fn28198(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn28201 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28201
-func Fn28201(*base.Module, int32, int32, int32) int32
+//go:linkname Fn28230 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28230
+func Fn28230(*base.Module, int32, int32)
 
-//go:linkname Fn28233 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28233
-func Fn28233(*base.Module, int32, int32)
+//go:linkname Fn28231 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28231
+func Fn28231(*base.Module, int32, int32, int32)
 
-//go:linkname Fn28234 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28234
-func Fn28234(*base.Module, int32, int32, int32)
+//go:linkname Fn28398 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28398
+func Fn28398(*base.Module, int32, int32)
 
-//go:linkname Fn28401 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28401
-func Fn28401(*base.Module, int32, int32)
+//go:linkname Fn28404 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28404
+func Fn28404(*base.Module, int32, int32)
 
-//go:linkname Fn28407 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28407
-func Fn28407(*base.Module, int32, int32)
+//go:linkname Fn28405 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28405
+func Fn28405(*base.Module, int32, int32, int32)
 
 //go:linkname Fn28408 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28408
-func Fn28408(*base.Module, int32, int32, int32)
+func Fn28408(*base.Module, int32, int32) int32
 
-//go:linkname Fn28411 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28411
-func Fn28411(*base.Module, int32, int32) int32
+//go:linkname Fn28410 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28410
+func Fn28410(*base.Module, int32, int32, int32)
 
-//go:linkname Fn28413 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28413
-func Fn28413(*base.Module, int32, int32, int32)
+//go:linkname Fn28459 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28459
+func Fn28459(*base.Module, int32, int32) int32
 
-//go:linkname Fn28462 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28462
-func Fn28462(*base.Module, int32, int32) int32
+//go:linkname Fn28463 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28463
+func Fn28463(*base.Module, int32, int32)
 
-//go:linkname Fn28463 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28463
-func Fn28463(*base.Module, int32, int64)
+//go:linkname Fn28472 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28472
+func Fn28472(*base.Module, int32, int64)
 
-//go:linkname Fn28467 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn28467
-func Fn28467(*base.Module, int32, int32)
+//go:linkname Fn28476 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn28476
+func Fn28476(*base.Module, int32, int32)
 
-//go:linkname Fn28474 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28474
-func Fn28474(*base.Module, int32, int32)
+//go:linkname Fn28488 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28488
+func Fn28488(*base.Module, int32) int32
 
-//go:linkname Fn28491 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28491
-func Fn28491(*base.Module, int32) int32
+//go:linkname Fn28501 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn28501
+func Fn28501(*base.Module, int32)
 
-//go:linkname Fn28504 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn28504
-func Fn28504(*base.Module, int32)
+//go:linkname Fn28504 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28504
+func Fn28504(*base.Module, int32, int64, int32) int32
 
-//go:linkname Fn28507 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28507
-func Fn28507(*base.Module, int32, int64, int32) int32
+//go:linkname Fn28530 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28530
+func Fn28530(*base.Module, int32) int64
 
-//go:linkname Fn28533 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28533
-func Fn28533(*base.Module, int32) int64
+//go:linkname Fn28531 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28531
+func Fn28531(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn28534 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28534
-func Fn28534(*base.Module, int32, int32, int32) int32
+//go:linkname Fn28532 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28532
+func Fn28532(*base.Module, int32, int32) int32
 
-//go:linkname Fn28535 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28535
-func Fn28535(*base.Module, int32, int32) int32
+//go:linkname Fn28557 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28557
+func Fn28557(*base.Module, int32, int32, int32)
 
-//go:linkname Fn28560 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28560
-func Fn28560(*base.Module, int32, int32, int32)
+//go:linkname Fn28561 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn28561
+func Fn28561(*base.Module, int32, int32)
 
-//go:linkname Fn28564 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn28564
-func Fn28564(*base.Module, int32, int32)
+//go:linkname Fn28635 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28635
+func Fn28635(*base.Module, int32)
 
-//go:linkname Fn28638 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28638
-func Fn28638(*base.Module, int32)
+//go:linkname Fn28714 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn28714
+func Fn28714(*base.Module, int32, int32, int32)
 
-//go:linkname Fn28717 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn28717
-func Fn28717(*base.Module, int32, int32, int32)
+//go:linkname Fn28724 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn28724
+func Fn28724(*base.Module, int32, int32)
 
-//go:linkname Fn28727 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn28727
-func Fn28727(*base.Module, int32, int32)
+//go:linkname Fn28737 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28737
+func Fn28737(*base.Module, int32, int32)
 
-//go:linkname Fn28740 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28740
-func Fn28740(*base.Module, int32, int32)
+//go:linkname Fn28770 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28770
+func Fn28770(*base.Module, int32, int32) int32
 
-//go:linkname Fn28773 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28773
-func Fn28773(*base.Module, int32, int32) int32
+//go:linkname Fn28776 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28776
+func Fn28776(*base.Module, int32) int32
 
 //go:linkname Fn28779 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28779
 func Fn28779(*base.Module, int32) int32
 
-//go:linkname Fn28782 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28782
-func Fn28782(*base.Module, int32) int32
+//go:linkname Fn28795 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28795
+func Fn28795(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn28798 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28798
-func Fn28798(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn28807 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28807
+func Fn28807(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn28810 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28810
-func Fn28810(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn28827 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28827
+func Fn28827(*base.Module, int32)
 
-//go:linkname Fn28830 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28830
-func Fn28830(*base.Module, int32)
+//go:linkname Fn28828 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28828
+func Fn28828(*base.Module, int32)
 
-//go:linkname Fn28831 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28831
-func Fn28831(*base.Module, int32)
+//go:linkname Fn28830 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28830
+func Fn28830(*base.Module, int32) int32
 
-//go:linkname Fn28833 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28833
-func Fn28833(*base.Module, int32) int32
+//go:linkname Fn28842 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28842
+func Fn28842(*base.Module, int32, int32, int32)
 
-//go:linkname Fn28845 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28845
-func Fn28845(*base.Module, int32, int32, int32)
+//go:linkname Fn28844 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28844
+func Fn28844(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn28847 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn28847
-func Fn28847(*base.Module, int32, int32, int32) int32
+//go:linkname Fn28862 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28862
+func Fn28862(*base.Module, int32, int32, int32) int32
 
 //go:linkname Fn28865 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28865
-func Fn28865(*base.Module, int32, int32, int32) int32
+func Fn28865(*base.Module, int32) int32
 
-//go:linkname Fn28868 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28868
-func Fn28868(*base.Module, int32) int32
+//go:linkname Fn28866 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28866
+func Fn28866(*base.Module, int32) int32
 
-//go:linkname Fn28869 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28869
-func Fn28869(*base.Module, int32) int32
+//go:linkname Fn28891 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn28891
+func Fn28891(*base.Module, int32, int32, int32)
 
-//go:linkname Fn28894 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn28894
-func Fn28894(*base.Module, int32, int32, int32)
+//go:linkname Fn28893 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28893
+func Fn28893(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn28896 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28896
-func Fn28896(*base.Module, int32, int32, int32) int32
+//go:linkname Fn28895 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28895
+func Fn28895(*base.Module, int32, int32)
 
-//go:linkname Fn28898 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn28898
-func Fn28898(*base.Module, int32, int32)
+//go:linkname Fn28937 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn28937
+func Fn28937(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn28940 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn28940
-func Fn28940(*base.Module, int32, int32, int32) int32
+//go:linkname Fn28946 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn28946
+func Fn28946(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn28949 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn28949
-func Fn28949(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn28990 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28990
+func Fn28990(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn28993 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn28993
-func Fn28993(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn29044 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29044
+func Fn29044(*base.Module, int32) int32
 
-//go:linkname Fn29047 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29047
-func Fn29047(*base.Module, int32) int32
+//go:linkname Fn29051 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29051
+func Fn29051(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn29054 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29054
-func Fn29054(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn29082 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29082
+func Fn29082(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn29085 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29085
-func Fn29085(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn29085 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29085
+func Fn29085(*base.Module) int32
+
+//go:linkname Fn29087 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29087
+func Fn29087(*base.Module) int32
 
 //go:linkname Fn29088 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29088
 func Fn29088(*base.Module) int32
+
+//go:linkname Fn29089 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29089
+func Fn29089(*base.Module) int32
 
 //go:linkname Fn29090 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29090
 func Fn29090(*base.Module) int32
@@ -7120,572 +7132,566 @@ func Fn29105(*base.Module) int32
 //go:linkname Fn29106 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29106
 func Fn29106(*base.Module) int32
 
-//go:linkname Fn29107 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29107
-func Fn29107(*base.Module) int32
+//go:linkname Fn29108 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29108
+func Fn29108(*base.Module, int32) int32
 
-//go:linkname Fn29108 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29108
-func Fn29108(*base.Module) int32
+//go:linkname Fn29109 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29109
+func Fn29109(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn29109 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29109
-func Fn29109(*base.Module) int32
+//go:linkname Fn29119 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29119
+func Fn29119(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn29111 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29111
-func Fn29111(*base.Module, int32) int32
+//go:linkname Fn29120 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29120
+func Fn29120(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn29112 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29112
-func Fn29112(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn29133 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29133
+func Fn29133(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn29122 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29122
-func Fn29122(*base.Module, int32, int32, int32) int32
+//go:linkname Fn29142 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29142
+func Fn29142(*base.Module, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn29123 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29123
-func Fn29123(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn29201 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29201
+func Fn29201(*base.Module, int32) int32
 
-//go:linkname Fn29136 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29136
-func Fn29136(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn29211 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29211
+func Fn29211(*base.Module, int32) int32
 
-//go:linkname Fn29145 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29145
-func Fn29145(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn29219 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29219
+func Fn29219(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29204 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29204
-func Fn29204(*base.Module, int32) int32
+//go:linkname Fn29225 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29225
+func Fn29225(*base.Module, int32)
 
-//go:linkname Fn29214 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29214
-func Fn29214(*base.Module, int32) int32
+//go:linkname Fn29231 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29231
+func Fn29231(*base.Module, int32)
 
-//go:linkname Fn29222 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29222
-func Fn29222(*base.Module, int32, int32, int32)
-
-//go:linkname Fn29228 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29228
-func Fn29228(*base.Module, int32)
-
-//go:linkname Fn29234 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29234
-func Fn29234(*base.Module, int32)
+//go:linkname Fn29251 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29251
+func Fn29251(*base.Module, int32, int32) int32
 
 //go:linkname Fn29254 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29254
 func Fn29254(*base.Module, int32, int32) int32
 
-//go:linkname Fn29257 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29257
-func Fn29257(*base.Module, int32, int32) int32
+//go:linkname Fn29256 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29256
+func Fn29256(*base.Module, int32, int32) int32
+
+//go:linkname Fn29258 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29258
+func Fn29258(*base.Module, int32, int32) int32
 
 //go:linkname Fn29259 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29259
 func Fn29259(*base.Module, int32, int32) int32
 
-//go:linkname Fn29261 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29261
-func Fn29261(*base.Module, int32, int32) int32
+//go:linkname Fn29260 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29260
+func Fn29260(*base.Module, int32) int32
 
-//go:linkname Fn29262 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29262
-func Fn29262(*base.Module, int32, int32) int32
+//go:linkname Fn29261 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29261
+func Fn29261(*base.Module, int32) int32
+
+//go:linkname Fn29262 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29262
+func Fn29262(*base.Module, int32) int32
 
 //go:linkname Fn29263 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29263
 func Fn29263(*base.Module, int32) int32
 
-//go:linkname Fn29264 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29264
-func Fn29264(*base.Module, int32) int32
-
-//go:linkname Fn29265 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29265
+//go:linkname Fn29265 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29265
 func Fn29265(*base.Module, int32) int32
 
-//go:linkname Fn29266 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29266
-func Fn29266(*base.Module, int32) int32
+//go:linkname Fn29267 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29267
+func Fn29267(*base.Module, int32) int32
 
 //go:linkname Fn29268 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29268
 func Fn29268(*base.Module, int32) int32
 
+//go:linkname Fn29269 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29269
+func Fn29269(*base.Module, int32) int32
+
 //go:linkname Fn29270 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29270
 func Fn29270(*base.Module, int32) int32
 
-//go:linkname Fn29271 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29271
-func Fn29271(*base.Module, int32) int32
+//go:linkname Fn29271 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29271
+func Fn29271(*base.Module, int32, int32)
 
-//go:linkname Fn29272 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29272
-func Fn29272(*base.Module, int32) int32
+//go:linkname Fn29281 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29281
+func Fn29281(*base.Module, int32)
 
-//go:linkname Fn29273 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29273
-func Fn29273(*base.Module, int32) int32
+//go:linkname Fn29282 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29282
+func Fn29282(*base.Module, int32)
 
-//go:linkname Fn29274 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29274
-func Fn29274(*base.Module, int32, int32)
+//go:linkname Fn29286 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29286
+func Fn29286(*base.Module, int32)
 
-//go:linkname Fn29284 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29284
-func Fn29284(*base.Module, int32)
+//go:linkname Fn29288 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29288
+func Fn29288(*base.Module, int32)
 
-//go:linkname Fn29285 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29285
-func Fn29285(*base.Module, int32)
+//go:linkname Fn29290 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29290
+func Fn29290(*base.Module, int32) int32
 
-//go:linkname Fn29289 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29289
-func Fn29289(*base.Module, int32)
+//go:linkname Fn29301 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29301
+func Fn29301(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29291 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29291
-func Fn29291(*base.Module, int32)
+//go:linkname Fn29327 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29327
+func Fn29327(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29293 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29293
-func Fn29293(*base.Module, int32) int32
+//go:linkname Fn29380 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29380
+func Fn29380(*base.Module, int32, int32)
 
-//go:linkname Fn29304 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29304
-func Fn29304(*base.Module, int32, int32, int32)
+//go:linkname Fn29414 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29414
+func Fn29414(*base.Module, int32, int32) int32
 
-//go:linkname Fn29330 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29330
-func Fn29330(*base.Module, int32, int32, int32)
+//go:linkname Fn29416 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29416
+func Fn29416(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn29383 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29383
-func Fn29383(*base.Module, int32, int32)
+//go:linkname Fn29417 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29417
+func Fn29417(*base.Module, int32) int32
 
-//go:linkname Fn29417 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29417
-func Fn29417(*base.Module, int32, int32) int32
+//go:linkname Fn29426 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29426
+func Fn29426(*base.Module, int32, int32)
 
-//go:linkname Fn29419 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29419
-func Fn29419(*base.Module, int32, int32, int32) int32
+//go:linkname Fn29429 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29429
+func Fn29429(*base.Module, int32, int64, int64, int64, int64, int32)
 
-//go:linkname Fn29420 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29420
-func Fn29420(*base.Module, int32) int32
+//go:linkname Fn29430 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29430
+func Fn29430(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29429 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29429
-func Fn29429(*base.Module, int32, int32)
+//go:linkname Fn29435 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29435
+func Fn29435(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn29432 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29432
-func Fn29432(*base.Module, int32, int64, int64, int64, int64, int32)
+//go:linkname Fn29462 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29462
+func Fn29462(*base.Module, int32, int32)
 
-//go:linkname Fn29433 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29433
-func Fn29433(*base.Module, int32, int32, int32)
+//go:linkname Fn29517 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29517
+func Fn29517(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn29438 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29438
-func Fn29438(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn29586 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29586
+func Fn29586(*base.Module, int32, int32) int32
 
-//go:linkname Fn29465 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29465
-func Fn29465(*base.Module, int32, int32)
+//go:linkname Fn29587 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29587
+func Fn29587(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn29520 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29520
-func Fn29520(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn29590 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29590
+func Fn29590(*base.Module, int32, int32) int32
 
-//go:linkname Fn29589 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29589
-func Fn29589(*base.Module, int32, int32) int32
+//go:linkname Fn29641 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29641
+func Fn29641(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29590 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29590
-func Fn29590(*base.Module, int32, int32, int32) int32
+//go:linkname Fn29642 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29642
+func Fn29642(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn29593 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29593
-func Fn29593(*base.Module, int32, int32) int32
-
-//go:linkname Fn29644 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29644
-func Fn29644(*base.Module, int32, int32, int32)
+//go:linkname Fn29644 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29644
+func Fn29644(*base.Module, int32, int32)
 
 //go:linkname Fn29645 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29645
-func Fn29645(*base.Module, int32, int32, int32, int32)
+func Fn29645(*base.Module, int32) int32
 
-//go:linkname Fn29647 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29647
-func Fn29647(*base.Module, int32, int32)
+//go:linkname Fn29646 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29646
+func Fn29646(*base.Module, int32) int32
 
-//go:linkname Fn29648 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29648
-func Fn29648(*base.Module, int32) int32
-
-//go:linkname Fn29649 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29649
+//go:linkname Fn29649 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29649
 func Fn29649(*base.Module, int32) int32
 
-//go:linkname Fn29652 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29652
-func Fn29652(*base.Module, int32) int32
+//go:linkname Fn29651 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29651
+func Fn29651(*base.Module, int32, int32) int32
 
-//go:linkname Fn29654 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29654
-func Fn29654(*base.Module, int32, int32) int32
+//go:linkname Fn29659 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29659
+func Fn29659(*base.Module, int32) int32
 
-//go:linkname Fn29662 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29662
-func Fn29662(*base.Module, int32) int32
+//go:linkname Fn29660 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29660
+func Fn29660(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn29663 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29663
-func Fn29663(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn29661 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29661
+func Fn29661(*base.Module, int32) int32
 
-//go:linkname Fn29664 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29664
-func Fn29664(*base.Module, int32) int32
+//go:linkname Fn29663 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29663
+func Fn29663(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn29666 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29666
-func Fn29666(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn29665 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn29665
+func Fn29665(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn29668 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn29668
-func Fn29668(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn29671 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn29671
+func Fn29671(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29674 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn29674
-func Fn29674(*base.Module, int32, int32, int32)
+//go:linkname Fn29672 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29672
+func Fn29672(*base.Module, int32) int32
 
-//go:linkname Fn29675 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29675
-func Fn29675(*base.Module, int32) int32
+//go:linkname Fn29673 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29673
+func Fn29673(*base.Module, int32) int32
 
-//go:linkname Fn29676 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29676
-func Fn29676(*base.Module, int32) int32
+//go:linkname Fn29694 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29694
+func Fn29694(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29697 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29697
-func Fn29697(*base.Module, int32, int32, int32)
+//go:linkname Fn29699 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29699
+func Fn29699(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29702 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29702
-func Fn29702(*base.Module, int32, int32, int32)
+//go:linkname Fn29765 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29765
+func Fn29765(*base.Module, int32) int32
 
-//go:linkname Fn29768 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29768
-func Fn29768(*base.Module, int32) int32
+//go:linkname Fn29771 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29771
+func Fn29771(*base.Module, int32) int32
 
-//go:linkname Fn29774 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29774
-func Fn29774(*base.Module, int32) int32
+//go:linkname Fn29774 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29774
+func Fn29774(*base.Module, int32, int32)
 
-//go:linkname Fn29777 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29777
-func Fn29777(*base.Module, int32, int32)
+//go:linkname Fn29777 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29777
+func Fn29777(*base.Module, int32)
 
-//go:linkname Fn29780 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29780
-func Fn29780(*base.Module, int32)
+//go:linkname Fn29778 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29778
+func Fn29778(*base.Module, int32)
 
-//go:linkname Fn29781 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29781
-func Fn29781(*base.Module, int32)
+//go:linkname Fn29786 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29786
+func Fn29786(*base.Module, int32, int32) int32
 
-//go:linkname Fn29789 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29789
-func Fn29789(*base.Module, int32, int32) int32
+//go:linkname Fn29793 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29793
+func Fn29793(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29796 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29796
-func Fn29796(*base.Module, int32, int32, int32)
+//go:linkname Fn29806 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29806
+func Fn29806(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn29809 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn29809
-func Fn29809(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn29858 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29858
+func Fn29858(*base.Module, int32, int32)
 
-//go:linkname Fn29861 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29861
-func Fn29861(*base.Module, int32, int32)
+//go:linkname Fn29898 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29898
+func Fn29898(*base.Module, int32)
 
-//go:linkname Fn29901 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29901
-func Fn29901(*base.Module, int32)
+//go:linkname Fn29899 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29899
+func Fn29899(*base.Module, int32)
 
-//go:linkname Fn29902 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn29902
-func Fn29902(*base.Module, int32)
+//go:linkname Fn29906 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29906
+func Fn29906(*base.Module, int32, int32, int32)
 
-//go:linkname Fn29909 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn29909
-func Fn29909(*base.Module, int32, int32, int32)
+//go:linkname Fn29968 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29968
+func Fn29968(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn29971 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29971
-func Fn29971(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn29975 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29975
+func Fn29975(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn29978 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn29978
-func Fn29978(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn29982 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn29982
+func Fn29982(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn29985 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn29985
-func Fn29985(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn29990 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29990
+func Fn29990(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn29993 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn29993
-func Fn29993(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn30008 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30008
+func Fn30008(*base.Module, int32) int32
 
-//go:linkname Fn30011 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30011
-func Fn30011(*base.Module, int32) int32
+//go:linkname Fn30016 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30016
+func Fn30016(*base.Module, int32, int32) int32
 
-//go:linkname Fn30019 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30019
-func Fn30019(*base.Module, int32, int32) int32
+//go:linkname Fn30043 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30043
+func Fn30043(*base.Module, int32, int32) int32
 
-//go:linkname Fn30046 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30046
-func Fn30046(*base.Module, int32, int32) int32
+//go:linkname Fn30044 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30044
+func Fn30044(*base.Module, int32, int32) int32
 
-//go:linkname Fn30047 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30047
-func Fn30047(*base.Module, int32, int32) int32
+//go:linkname Fn30063 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30063
+func Fn30063(*base.Module, int32, int32) int32
 
-//go:linkname Fn30066 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30066
+//go:linkname Fn30066 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30066
 func Fn30066(*base.Module, int32, int32) int32
 
-//go:linkname Fn30069 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30069
-func Fn30069(*base.Module, int32, int32) int32
+//go:linkname Fn30086 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30086
+func Fn30086(*base.Module, int32, int32) int32
 
-//go:linkname Fn30089 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30089
-func Fn30089(*base.Module, int32, int32) int32
+//go:linkname Fn30087 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30087
+func Fn30087(*base.Module, int32, int32) int32
 
-//go:linkname Fn30090 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30090
-func Fn30090(*base.Module, int32, int32) int32
+//go:linkname Fn30099 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30099
+func Fn30099(*base.Module, int32) int32
 
-//go:linkname Fn30102 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30102
-func Fn30102(*base.Module, int32) int32
+//go:linkname Fn30103 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30103
+func Fn30103(*base.Module, int32, int32, int32, int32) int32
+
+//go:linkname Fn30105 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30105
+func Fn30105(*base.Module, int32, int32, int32, int32) int32
 
 //go:linkname Fn30106 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30106
 func Fn30106(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30108 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30108
-func Fn30108(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30119 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30119
+func Fn30119(*base.Module, int32) int32
 
-//go:linkname Fn30109 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30109
-func Fn30109(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30133 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30133
+func Fn30133(*base.Module, int32, int32) int32
 
-//go:linkname Fn30122 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30122
-func Fn30122(*base.Module, int32) int32
+//go:linkname Fn30140 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30140
+func Fn30140(*base.Module, int32, int32)
 
-//go:linkname Fn30136 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30136
-func Fn30136(*base.Module, int32, int32) int32
+//go:linkname Fn30155 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30155
+func Fn30155(*base.Module, int32) int32
 
-//go:linkname Fn30143 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30143
-func Fn30143(*base.Module, int32, int32)
+//go:linkname Fn30157 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30157
+func Fn30157(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn30158 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30158
-func Fn30158(*base.Module, int32) int32
+//go:linkname Fn30158 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30158
+func Fn30158(*base.Module, int32, int32) int32
 
-//go:linkname Fn30160 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30160
-func Fn30160(*base.Module, int32, int32, int32) int32
+//go:linkname Fn30168 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30168
+func Fn30168(*base.Module, int32, int32) int32
 
-//go:linkname Fn30161 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30161
-func Fn30161(*base.Module, int32, int32) int32
+//go:linkname Fn30169 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30169
+func Fn30169(*base.Module, int32, int32) int32
 
-//go:linkname Fn30171 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30171
-func Fn30171(*base.Module, int32, int32) int32
+//go:linkname Fn30180 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30180
+func Fn30180(*base.Module, int32, int32)
 
-//go:linkname Fn30172 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30172
-func Fn30172(*base.Module, int32, int32) int32
+//go:linkname Fn30182 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30182
+func Fn30182(*base.Module) int32
 
-//go:linkname Fn30183 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30183
-func Fn30183(*base.Module, int32, int32)
+//go:linkname Fn30186 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30186
+func Fn30186(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn30185 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30185
-func Fn30185(*base.Module) int32
+//go:linkname Fn30195 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30195
+func Fn30195(*base.Module, int32)
 
-//go:linkname Fn30189 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30189
-func Fn30189(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn30211 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30211
+func Fn30211(*base.Module, int32)
 
-//go:linkname Fn30198 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30198
-func Fn30198(*base.Module, int32)
+//go:linkname Fn30217 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30217
+func Fn30217(*base.Module, int32) int32
 
-//go:linkname Fn30214 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30214
-func Fn30214(*base.Module, int32)
+//go:linkname Fn30219 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30219
+func Fn30219(*base.Module, int32) int32
 
-//go:linkname Fn30220 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30220
-func Fn30220(*base.Module, int32) int32
+//go:linkname Fn30266 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30266
+func Fn30266(*base.Module, int32) int32
 
-//go:linkname Fn30222 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30222
-func Fn30222(*base.Module, int32) int32
+//go:linkname Fn30277 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn30277
+func Fn30277(*base.Module, int32, int32)
 
-//go:linkname Fn30269 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30269
-func Fn30269(*base.Module, int32) int32
+//go:linkname Fn30281 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30281
+func Fn30281(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30280 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn30280
-func Fn30280(*base.Module, int32, int32)
+//go:linkname Fn30284 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30284
+func Fn30284(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30284 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30284
-func Fn30284(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30286 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30286
+func Fn30286(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30287 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30287
-func Fn30287(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30290 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30290
+func Fn30290(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30289 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30289
-func Fn30289(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30291 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn30291
+func Fn30291(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30293 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30293
-func Fn30293(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30315 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30315
+func Fn30315(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30294 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn30294
-func Fn30294(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30317 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30317
+func Fn30317(*base.Module, int32, int32, int32)
 
-//go:linkname Fn30318 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30318
-func Fn30318(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30384 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30384
+func Fn30384(*base.Module, int32)
 
-//go:linkname Fn30320 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30320
-func Fn30320(*base.Module, int32, int32, int32)
+//go:linkname Fn30406 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30406
+func Fn30406(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30387 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30387
-func Fn30387(*base.Module, int32)
+//go:linkname Fn30410 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30410
+func Fn30410(*base.Module, int32)
 
-//go:linkname Fn30409 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30409
-func Fn30409(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30411 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30411
+func Fn30411(*base.Module, int32, int32) int32
 
-//go:linkname Fn30413 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30413
-func Fn30413(*base.Module, int32)
+//go:linkname Fn30414 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30414
+func Fn30414(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30414 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30414
-func Fn30414(*base.Module, int32, int32) int32
+//go:linkname Fn30420 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30420
+func Fn30420(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30417 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30417
-func Fn30417(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30433 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30433
+func Fn30433(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30423 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30423
-func Fn30423(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30440 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30440
+func Fn30440(*base.Module, int32) int32
 
-//go:linkname Fn30436 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30436
-func Fn30436(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30446 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30446
+func Fn30446(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30443 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30443
-func Fn30443(*base.Module, int32) int32
+//go:linkname Fn30454 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30454
+func Fn30454(*base.Module, int32, int32) int32
 
-//go:linkname Fn30449 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30449
-func Fn30449(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30456 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30456
+func Fn30456(*base.Module, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn30457 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30457
-func Fn30457(*base.Module, int32, int32) int32
+//go:linkname Fn30457 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30457
+func Fn30457(*base.Module, int32, int32, int32)
 
-//go:linkname Fn30459 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30459
-func Fn30459(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn30469 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30469
+func Fn30469(*base.Module, int32, int32, int32)
 
-//go:linkname Fn30460 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30460
-func Fn30460(*base.Module, int32, int32, int32)
+//go:linkname Fn30470 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30470
+func Fn30470(*base.Module, int32, int32, int32)
 
-//go:linkname Fn30472 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30472
-func Fn30472(*base.Module, int32, int32, int32)
+//go:linkname Fn30488 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30488
+func Fn30488(*base.Module, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn30473 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30473
-func Fn30473(*base.Module, int32, int32, int32)
+//go:linkname Fn30489 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30489
+func Fn30489(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn30491 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30491
-func Fn30491(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn30493 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30493
+func Fn30493(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn30492 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30492
-func Fn30492(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn30548 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30548
+func Fn30548(*base.Module, int32)
 
-//go:linkname Fn30496 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30496
-func Fn30496(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn30550 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30550
+func Fn30550(*base.Module, int32)
 
-//go:linkname Fn30551 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30551
-func Fn30551(*base.Module, int32)
+//go:linkname Fn30554 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30554
+func Fn30554(*base.Module, int32, int32) int32
 
-//go:linkname Fn30553 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30553
-func Fn30553(*base.Module, int32)
+//go:linkname Fn30556 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30556
+func Fn30556(*base.Module, int32)
 
-//go:linkname Fn30557 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30557
-func Fn30557(*base.Module, int32, int32) int32
+//go:linkname Fn30565 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30565
+func Fn30565(*base.Module, int32, int32) int32
 
-//go:linkname Fn30559 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30559
-func Fn30559(*base.Module, int32)
+//go:linkname Fn30566 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30566
+func Fn30566(*base.Module, int32, int32, int32)
 
-//go:linkname Fn30568 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30568
-func Fn30568(*base.Module, int32, int32) int32
+//go:linkname Fn30567 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30567
+func Fn30567(*base.Module, int32, int32)
 
-//go:linkname Fn30569 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30569
-func Fn30569(*base.Module, int32, int32, int32)
+//go:linkname Fn30595 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30595
+func Fn30595(*base.Module, int32, int32)
 
-//go:linkname Fn30570 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30570
-func Fn30570(*base.Module, int32, int32)
+//go:linkname Fn30600 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30600
+func Fn30600(*base.Module, int32, int32) int32
 
-//go:linkname Fn30598 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30598
-func Fn30598(*base.Module, int32, int32)
+//go:linkname Fn30603 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30603
+func Fn30603(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn30603 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30603
-func Fn30603(*base.Module, int32, int32) int32
+//go:linkname Fn30613 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30613
+func Fn30613(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn30606 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30606
-func Fn30606(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn30616 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn30616
+func Fn30616(*base.Module, int32)
 
-//go:linkname Fn30616 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30616
-func Fn30616(*base.Module, int32, int32, int32) int32
+//go:linkname Fn30618 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn30618
+func Fn30618(*base.Module, int32, int32, int32, int32) int32
 
 //go:linkname Fn30619 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn30619
-func Fn30619(*base.Module, int32)
+func Fn30619(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30621 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn30621
-func Fn30621(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30628 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30628
+func Fn30628(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30622 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn30622
-func Fn30622(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30632 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30632
+func Fn30632(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30631 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30631
-func Fn30631(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30634 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30634
+func Fn30634(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn30635 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30635
-func Fn30635(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30636 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30636
+func Fn30636(*base.Module, int32, int32) int32
 
-//go:linkname Fn30637 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30637
-func Fn30637(*base.Module, int32, int32, int32) int32
+//go:linkname Fn30637 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30637
+func Fn30637(*base.Module, int32, int32) int32
 
-//go:linkname Fn30639 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30639
-func Fn30639(*base.Module, int32, int32) int32
+//go:linkname Fn30638 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30638
+func Fn30638(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30640 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30640
-func Fn30640(*base.Module, int32, int32) int32
+//go:linkname Fn30642 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn30642
+func Fn30642(*base.Module, int32, int32)
 
-//go:linkname Fn30641 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30641
-func Fn30641(*base.Module, int32, int32, int32, int32, int32, int32) int32
-
-//go:linkname Fn30645 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn30645
+//go:linkname Fn30645 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30645
 func Fn30645(*base.Module, int32, int32)
 
-//go:linkname Fn30648 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30648
-func Fn30648(*base.Module, int32, int32)
+//go:linkname Fn30656 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30656
+func Fn30656(*base.Module, int32, int32)
 
-//go:linkname Fn30659 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30659
-func Fn30659(*base.Module, int32, int32)
+//go:linkname Fn30657 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30657
+func Fn30657(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30660 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30660
-func Fn30660(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30666 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30666
+func Fn30666(*base.Module, int32, int32)
 
-//go:linkname Fn30669 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30669
-func Fn30669(*base.Module, int32, int32)
+//go:linkname Fn30669 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30669
+func Fn30669(*base.Module, int32)
 
-//go:linkname Fn30672 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30672
-func Fn30672(*base.Module, int32)
+//go:linkname Fn30720 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30720
+func Fn30720(*base.Module, int32)
 
-//go:linkname Fn30723 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30723
-func Fn30723(*base.Module, int32)
+//go:linkname Fn30722 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30722
+func Fn30722(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn30725 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30725
-func Fn30725(*base.Module, int32, int32, int32) int32
+//go:linkname Fn30731 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30731
+func Fn30731(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30734 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30734
-func Fn30734(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30732 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30732
+func Fn30732(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30735 github.com/tyzerrr/spanneranalyzerwasm2go/p2.Fn30735
-func Fn30735(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30772 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30772
+func Fn30772(*base.Module, int32, int32, int32, int32, int32) int32
 
 //go:linkname Fn30775 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30775
-func Fn30775(*base.Module, int32, int32, int32, int32, int32) int32
+func Fn30775(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30778 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30778
-func Fn30778(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30776 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30776
+func Fn30776(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn30779 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30779
-func Fn30779(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn30796 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30796
+func Fn30796(*base.Module, int32) int32
 
-//go:linkname Fn30799 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30799
-func Fn30799(*base.Module, int32) int32
+//go:linkname Fn30816 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30816
+func Fn30816(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn30819 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30819
-func Fn30819(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn30840 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30840
+func Fn30840(*base.Module, int32, int32) int32
 
-//go:linkname Fn30843 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30843
-func Fn30843(*base.Module, int32, int32) int32
+//go:linkname Fn30853 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn30853
+func Fn30853(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn30854 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn30854
-func Fn30854(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn30860 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30860
+func Fn30860(*base.Module, int32, int32) int32
 
-//go:linkname Fn30861 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30861
-func Fn30861(*base.Module, int32, int32) int32
+//go:linkname Fn30861 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30861
+func Fn30861(*base.Module, int32) int32
 
-//go:linkname Fn30862 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn30862
-func Fn30862(*base.Module, int32) int32
+//go:linkname Fn30866 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30866
+func Fn30866(*base.Module)
 
-//go:linkname Fn30867 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30867
-func Fn30867(*base.Module)
+//go:linkname Fn30869 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30869
+func Fn30869(*base.Module)
 
 //go:linkname Fn30870 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30870
-func Fn30870(*base.Module)
+func Fn30870(*base.Module, int32) int32
 
-//go:linkname Fn30871 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30871
-func Fn30871(*base.Module, int32) int32
+//go:linkname Fn30872 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30872
+func Fn30872(*base.Module, int32, int32, int32)
 
 //go:linkname Fn30873 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30873
 func Fn30873(*base.Module, int32, int32, int32)
 
-//go:linkname Fn30874 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30874
-func Fn30874(*base.Module, int32, int32, int32)
+//go:linkname Fn30875 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30875
+func Fn30875(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn30876 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30876
-func Fn30876(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn30878 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30878
+func Fn30878(*base.Module, int32, int32)
 
 //go:linkname Fn30879 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30879
-func Fn30879(*base.Module, int32, int32)
+func Fn30879(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn30880 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30880
-func Fn30880(*base.Module, int32, int32, int32) int32
+//go:linkname Fn30885 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30885
+func Fn30885(*base.Module, int32)
 
-//go:linkname Fn30886 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30886
-func Fn30886(*base.Module, int32)
+//go:linkname Fn30892 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30892
+func Fn30892(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn30893 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30893
-func Fn30893(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn30893 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30893
+func Fn30893(*base.Module)
 
-//go:linkname Fn30894 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30894
-func Fn30894(*base.Module)
+//go:linkname Fn30896 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30896
+func Fn30896(*base.Module, int32, int32)
 
-//go:linkname Fn30897 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30897
-func Fn30897(*base.Module, int32, int32)
+//go:linkname Fn30897 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30897
+func Fn30897(*base.Module, int32, int32) int32
 
-//go:linkname Fn30898 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn30898
-func Fn30898(*base.Module, int32, int32) int32
+//go:linkname Fn30903 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30903
+func Fn30903(*base.Module, int32, int32)
 
-//go:linkname Fn30904 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30904
-func Fn30904(*base.Module, int32, int32)
+//go:linkname Fn30905 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30905
+func Fn30905(*base.Module, int32, int32)
 
 //go:linkname Fn30906 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30906
-func Fn30906(*base.Module, int32, int32)
+func Fn30906(*base.Module, int32)
 
 //go:linkname Fn30907 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30907
 func Fn30907(*base.Module, int32)
@@ -7693,218 +7699,215 @@ func Fn30907(*base.Module, int32)
 //go:linkname Fn30908 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30908
 func Fn30908(*base.Module, int32)
 
-//go:linkname Fn30909 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30909
-func Fn30909(*base.Module, int32)
+//go:linkname Fn30910 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30910
+func Fn30910(*base.Module, int32) int32
 
-//go:linkname Fn30911 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30911
-func Fn30911(*base.Module, int32) int32
+//go:linkname Fn30914 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30914
+func Fn30914(*base.Module, int32)
 
 //go:linkname Fn30915 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30915
-func Fn30915(*base.Module, int32)
+func Fn30915(*base.Module, int32) int32
 
-//go:linkname Fn30916 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30916
-func Fn30916(*base.Module, int32) int32
+//go:linkname Fn30930 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30930
+func Fn30930(*base.Module, int32) int32
 
-//go:linkname Fn30931 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30931
-func Fn30931(*base.Module, int32) int32
+//go:linkname Fn30936 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30936
+func Fn30936(*base.Module, int32, int32)
 
 //go:linkname Fn30937 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30937
 func Fn30937(*base.Module, int32, int32)
 
 //go:linkname Fn30938 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30938
-func Fn30938(*base.Module, int32, int32)
+func Fn30938(*base.Module, int32, int32) int32
 
 //go:linkname Fn30939 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30939
-func Fn30939(*base.Module, int32, int32) int32
+func Fn30939(*base.Module, int32, int64)
 
 //go:linkname Fn30940 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30940
 func Fn30940(*base.Module, int32, int64)
 
 //go:linkname Fn30941 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30941
-func Fn30941(*base.Module, int32, int64)
+func Fn30941(*base.Module, int32, float64)
 
-//go:linkname Fn30942 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30942
-func Fn30942(*base.Module, int32, float64)
+//go:linkname Fn30943 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30943
+func Fn30943(*base.Module, int32, int32)
 
-//go:linkname Fn30944 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn30944
-func Fn30944(*base.Module, int32, int32)
+//go:linkname Fn30962 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30962
+func Fn30962(*base.Module, int32) int32
 
-//go:linkname Fn30963 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn30963
-func Fn30963(*base.Module, int32) int32
+//go:linkname Fn30965 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30965
+func Fn30965(*base.Module)
 
-//go:linkname Fn30966 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn30966
-func Fn30966(*base.Module)
+//go:linkname Fn31020 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn31020
+func Fn31020(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn31021 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn31021
-func Fn31021(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn31036 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn31036
+func Fn31036(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn31037 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn31037
-func Fn31037(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn31052 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31052
+func Fn31052(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn31053 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31053
-func Fn31053(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn31066 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31066
+func Fn31066(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn31067 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31067
-func Fn31067(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn31072 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31072
+func Fn31072(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn31073 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31073
-func Fn31073(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn31081 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31081
+func Fn31081(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn31082 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31082
-func Fn31082(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn31111 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn31111
+func Fn31111(*base.Module)
 
-//go:linkname Fn31112 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn31112
-func Fn31112(*base.Module)
+//go:linkname Fn31117 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31117
+func Fn31117(*base.Module, int32, int32) int32
 
-//go:linkname Fn31118 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31118
-func Fn31118(*base.Module, int32, int32) int32
+//go:linkname Fn31207 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31207
+func Fn31207(*base.Module, int32) int32
 
-//go:linkname Fn31119 github.com/tyzerrr/spanneranalyzerwasm2go/p3.Fn31119
-func Fn31119(*base.Module, int32)
+//go:linkname Fn31212 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31212
+func Fn31212(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn31208 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31208
-func Fn31208(*base.Module, int32) int32
+//go:linkname Fn31228 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31228
+func Fn31228(*base.Module)
 
-//go:linkname Fn31213 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31213
-func Fn31213(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn31231 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31231
+func Fn31231(*base.Module, int32, int32) int32
 
-//go:linkname Fn31229 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31229
-func Fn31229(*base.Module)
+//go:linkname Fn31232 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31232
+func Fn31232(*base.Module, int32) int32
 
-//go:linkname Fn31232 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31232
-func Fn31232(*base.Module, int32, int32) int32
-
-//go:linkname Fn31233 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31233
-func Fn31233(*base.Module, int32) int32
+//go:linkname Fn31235 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31235
+func Fn31235(*base.Module, int32, int32) int32
 
 //go:linkname Fn31236 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31236
-func Fn31236(*base.Module, int32, int32) int32
+func Fn31236(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn31237 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31237
-func Fn31237(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn31241 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31241
+func Fn31241(*base.Module, int32) int32
 
-//go:linkname Fn31242 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31242
-func Fn31242(*base.Module, int32) int32
+//go:linkname Fn31245 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31245
+func Fn31245(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn31246 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31246
-func Fn31246(*base.Module, int32, int32, int32) int32
+//go:linkname Fn31246 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31246
+func Fn31246(*base.Module, int32) int32
 
-//go:linkname Fn31247 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31247
-func Fn31247(*base.Module, int32) int32
+//go:linkname Fn31251 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn31251
+func Fn31251(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn31252 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn31252
-func Fn31252(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn31259 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31259
+func Fn31259(*base.Module, int32, int32) int32
 
-//go:linkname Fn31260 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31260
-func Fn31260(*base.Module, int32, int32) int32
+//go:linkname Fn31264 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31264
+func Fn31264(*base.Module) int32
 
-//go:linkname Fn31265 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31265
-func Fn31265(*base.Module) int32
+//go:linkname Fn31271 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn31271
+func Fn31271(*base.Module, float64, int32) int32
 
-//go:linkname Fn31272 github.com/tyzerrr/spanneranalyzerwasm2go/p5.Fn31272
-func Fn31272(*base.Module, float64, int32) int32
+//go:linkname Fn31274 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31274
+func Fn31274(*base.Module, float64) float64
 
-//go:linkname Fn31275 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31275
-func Fn31275(*base.Module, float64) float64
+//go:linkname Fn31277 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31277
+func Fn31277(*base.Module, int32) float64
 
 //go:linkname Fn31278 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31278
 func Fn31278(*base.Module, int32) float64
 
-//go:linkname Fn31279 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31279
-func Fn31279(*base.Module, int32) float64
+//go:linkname Fn31279 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31279
+func Fn31279(*base.Module, float64) float64
 
 //go:linkname Fn31280 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31280
 func Fn31280(*base.Module, float64) float64
 
-//go:linkname Fn31281 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31281
-func Fn31281(*base.Module, float64) float64
+//go:linkname Fn31285 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31285
+func Fn31285(*base.Module, float64, int32) float64
 
-//go:linkname Fn31286 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31286
-func Fn31286(*base.Module, float64, int32) float64
+//go:linkname Fn31287 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31287
+func Fn31287(*base.Module, float64) float64
 
-//go:linkname Fn31288 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31288
-func Fn31288(*base.Module, float64) float64
+//go:linkname Fn31290 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31290
+func Fn31290(*base.Module, float64, float64) float64
 
-//go:linkname Fn31291 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31291
-func Fn31291(*base.Module, float64, float64) float64
+//go:linkname Fn31297 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31297
+func Fn31297(*base.Module, float64, float64, int32) float64
 
-//go:linkname Fn31298 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31298
-func Fn31298(*base.Module, float64, float64, int32) float64
+//go:linkname Fn31306 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31306
+func Fn31306(*base.Module, int32) int32
 
-//go:linkname Fn31307 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31307
-func Fn31307(*base.Module, int32) int32
+//go:linkname Fn31315 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31315
+func Fn31315(*base.Module, int32, int32) int32
 
-//go:linkname Fn31316 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31316
-func Fn31316(*base.Module, int32, int32) int32
+//go:linkname Fn31327 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31327
+func Fn31327(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn31328 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31328
-func Fn31328(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn31340 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31340
+func Fn31340(*base.Module, int32, int32, int32, int64) int64
 
-//go:linkname Fn31341 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31341
-func Fn31341(*base.Module, int32, int32, int32, int64) int64
+//go:linkname Fn31345 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31345
+func Fn31345(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn31346 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31346
-func Fn31346(*base.Module, int32, int32, int32) int32
+//go:linkname Fn31348 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31348
+func Fn31348(*base.Module, int32, int32) int32
 
-//go:linkname Fn31349 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31349
-func Fn31349(*base.Module, int32, int32) int32
+//go:linkname Fn31350 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31350
+func Fn31350(*base.Module, int32, int32) int32
 
-//go:linkname Fn31351 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31351
-func Fn31351(*base.Module, int32, int32) int32
+//go:linkname Fn31357 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31357
+func Fn31357(*base.Module, int32) int32
 
-//go:linkname Fn31358 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31358
-func Fn31358(*base.Module, int32) int32
+//go:linkname Fn31360 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31360
+func Fn31360(*base.Module, int32) int32
 
-//go:linkname Fn31361 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31361
-func Fn31361(*base.Module, int32) int32
+//go:linkname Fn31361 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31361
+func Fn31361(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn31362 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31362
-func Fn31362(*base.Module, int32, int32, int32) int32
+//go:linkname Fn31366 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn31366
+func Fn31366(*base.Module, int32, int32, int32) float64
 
-//go:linkname Fn31367 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn31367
-func Fn31367(*base.Module, int32, int32, int32) float64
+//go:linkname Fn31371 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn31371
+func Fn31371(*base.Module, int32) int32
 
-//go:linkname Fn31372 github.com/tyzerrr/spanneranalyzerwasm2go/p4.Fn31372
-func Fn31372(*base.Module, int32) int32
+//go:linkname Fn31372 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31372
+func Fn31372(*base.Module, int32)
 
-//go:linkname Fn31373 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31373
-func Fn31373(*base.Module, int32)
+//go:linkname Fn31374 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31374
+func Fn31374(*base.Module, int32, int32) int32
 
-//go:linkname Fn31375 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31375
-func Fn31375(*base.Module, int32, int32) int32
+//go:linkname Fn31375 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31375
+func Fn31375(*base.Module, int32, int32)
 
-//go:linkname Fn31376 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31376
-func Fn31376(*base.Module, int32, int32)
+//go:linkname Fn31377 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31377
+func Fn31377(*base.Module, int32, int64, int64, int64, int64)
 
-//go:linkname Fn31378 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31378
-func Fn31378(*base.Module, int32, int64, int64, int64, int64)
+//go:linkname Fn31378 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31378
+func Fn31378(*base.Module, int64, int64, int64, int64) int32
 
-//go:linkname Fn31379 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31379
-func Fn31379(*base.Module, int64, int64, int64, int64) int32
+//go:linkname Fn31386 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31386
+func Fn31386(*base.Module, int32, int64, int64, int64, int64)
 
-//go:linkname Fn31387 github.com/tyzerrr/spanneranalyzerwasm2go/p6.Fn31387
-func Fn31387(*base.Module, int32, int64, int64, int64, int64)
+//go:linkname Fn31392 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31392
+func Fn31392(*base.Module, int64, int64) float64
 
-//go:linkname Fn31393 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31393
-func Fn31393(*base.Module, int64, int64) float64
+//go:linkname Fn31396 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31396
+func Fn31396(*base.Module, int32, int64, int64, int64, int64, int32)
 
-//go:linkname Fn31397 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31397
-func Fn31397(*base.Module, int32, int64, int64, int64, int64, int32)
+//go:linkname Fn31399 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31399
+func Fn31399(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn31400 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31400
-func Fn31400(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn31409 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31409
+func Fn31409(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn31410 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31410
-func Fn31410(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn31443 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31443
+func Fn31443(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn31444 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn31444
-func Fn31444(*base.Module, int32, int32, int32) int32
+//go:linkname Fn31470 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31470
+func Fn31470(*base.Module, int32, int32)
 
-//go:linkname Fn31471 github.com/tyzerrr/spanneranalyzerwasm2go/p7.Fn31471
-func Fn31471(*base.Module, int32, int32)
+//go:linkname Fn31472 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31472
+func Fn31472(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn31473 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31473
-func Fn31473(*base.Module, int32, int32, int32) int32
+//go:linkname Fn31478 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn31478
+func Fn31478(*base.Module, int32, int32, int32) int32
 
 //go:linkname Fn31488 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn31488
 func Fn31488(*base.Module, int32, int32, int32, int32)

@@ -32,9 +32,6 @@ func Fn89(*base.Module) int32
 //go:linkname Fn90 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn90
 func Fn90(*base.Module)
 
-//go:linkname InitElemSeg_0_0 github.com/tyzerrr/spanneranalyzerwasm2go/p0.InitElemSeg_0_0
-func InitElemSeg_0_0(m *base.Module)
-
 //go:linkname InitElemSeg_10_0 github.com/tyzerrr/spanneranalyzerwasm2go/p10.InitElemSeg_10_0
 func InitElemSeg_10_0(m *base.Module)
 

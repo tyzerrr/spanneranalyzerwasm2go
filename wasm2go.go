@@ -32,7 +32,6 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	m.T0 = make([]any, 22053)
 	m.G0 = int32(33554432)
 	initElemImports_0(m)
-	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
@@ -128,7 +127,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_11_51(m)
 	InitElemSeg_11_52(m)
 	InitElemSeg_11_53(m)
-	m.DataEnd = 39387141
+	m.DataEnd = 39387109
 	initData_0(m)
 	return m
 }
@@ -177,7 +176,6 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	m.T0 = make([]any, 22053)
 	m.G0 = int32(33554432)
 	initElemImports_0(m)
-	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
@@ -273,7 +271,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	InitElemSeg_11_51(m)
 	InitElemSeg_11_52(m)
 	InitElemSeg_11_53(m)
-	m.DataEnd = 39387141
+	m.DataEnd = 39387109
 	return m
 }
 func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env base.EnvImports, memory []byte, memSize uint64, globals []uint64) *base.Module {
@@ -301,7 +299,6 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	m.T0 = make([]any, 22053)
 	m.G0 = int32(33554432)
 	initElemImports_0(m)
-	InitElemSeg_0_0(m)
 	InitElemSeg_1_0(m)
 	InitElemSeg_2_0(m)
 	InitElemSeg_3_0(m)
@@ -397,7 +394,7 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_11_51(m)
 	InitElemSeg_11_52(m)
 	InitElemSeg_11_53(m)
-	m.DataEnd = 39387141
+	m.DataEnd = 39387109
 	base.RestoreGlobals(m, globals)
 	return m
 }
@@ -416,8 +413,8 @@ func initElemImports_0(m *base.Module) {
 	}
 }
 func initData_0(m *base.Module) {
-	copy(m.Memory[33554432:], wasm2goData_data_bin[0:4617718])
-	copy(m.Memory[38173888:], wasm2goData_data_bin[4617718:5830971])
+	copy(m.Memory[33554432:], wasm2goData_data_bin[0:4617702])
+	copy(m.Memory[38173872:], wasm2goData_data_bin[4617702:5830939])
 }
 
 // InstallDataSegments copies the module's active data segments into
