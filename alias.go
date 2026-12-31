@@ -20,17 +20,20 @@ func Fn64(*base.Module, int32, int32) int64
 //go:linkname Fn85 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn85
 func Fn85(*base.Module, int32, int32) int64
 
-//go:linkname Fn86 github.com/tyzerrr/spanneranalyzerwasm2go/p8.Fn86
+//go:linkname Fn86 github.com/tyzerrr/spanneranalyzerwasm2go/p10.Fn86
 func Fn86(*base.Module, int32, int32) int64
 
-//go:linkname Fn87 github.com/tyzerrr/spanneranalyzerwasm2go/p10.Fn87
+//go:linkname Fn87 github.com/tyzerrr/spanneranalyzerwasm2go/p9.Fn87
 func Fn87(*base.Module, int32, int32) int64
 
-//go:linkname Fn89 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn89
-func Fn89(*base.Module) int32
+//go:linkname Fn88 github.com/tyzerrr/spanneranalyzerwasm2go/p10.Fn88
+func Fn88(*base.Module, int32, int32) int64
 
 //go:linkname Fn90 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn90
-func Fn90(*base.Module)
+func Fn90(*base.Module) int32
+
+//go:linkname Fn91 github.com/tyzerrr/spanneranalyzerwasm2go/p11.Fn91
+func Fn91(*base.Module)
 
 //go:linkname InitElemSeg_10_0 github.com/tyzerrr/spanneranalyzerwasm2go/p10.InitElemSeg_10_0
 func InitElemSeg_10_0(m *base.Module)
@@ -64,9 +67,6 @@ func InitElemSeg_10_17(m *base.Module)
 
 //go:linkname InitElemSeg_10_18 github.com/tyzerrr/spanneranalyzerwasm2go/p10.InitElemSeg_10_18
 func InitElemSeg_10_18(m *base.Module)
-
-//go:linkname InitElemSeg_10_19 github.com/tyzerrr/spanneranalyzerwasm2go/p10.InitElemSeg_10_19
-func InitElemSeg_10_19(m *base.Module)
 
 //go:linkname InitElemSeg_10_2 github.com/tyzerrr/spanneranalyzerwasm2go/p10.InitElemSeg_10_2
 func InitElemSeg_10_2(m *base.Module)

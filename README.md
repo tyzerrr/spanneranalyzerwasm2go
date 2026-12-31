@@ -24,9 +24,9 @@ built from the emulator instead.
 
 | Source | Version |
 |---|---|
-| cloud-spanner-emulator | `fc811a1` (patched to drop the PostgreSQL dialect, gRPC, and google-cloud-cpp, to end two checks that never returned, and to look up schema nodes in hash sets — see `patches/` in go-spanner-analyzer) |
+| cloud-spanner-emulator | `fc811a1` (patched to drop the PostgreSQL dialect, gRPC, and google-cloud-cpp, to end two checks that never returned, to look up schema nodes in hash sets, and to keep schemas between checks — see `patches/` in go-spanner-analyzer) |
 | ICU | 76.1 (data trimmed to case folding, basic normalization, and the root collation only — see `tools/icu-keep.txt`) |
-| go-spanner-analyzer (generation config) | v0.3.1 |
+| go-spanner-analyzer (generation config) | v0.4.0 |
 | wasmify | v0.8.0 (`7578e43`), which brings wasm2go v0.9.1; run with the step budget on (`WASM2GO_STEP_BUDGET=1`) |
 | wasm input | 17.4 MB → this Go output |
 
@@ -34,6 +34,44 @@ The generation pipeline (wasmify config, patches, ICU build, wasm2go
 invocation) lives in go-spanner-analyzer's `Makefile` and `tools/`. This
 repository is the pipeline's output, published on its own so consumers don't
 need Bazel, wasmify, or wasm2go to `go get` the result.
+
+### What v0.4.0 changes
+
+The engine keeps the schema that the DDL of a check built, and goes on from
+it when a later check starts with the same statements. It also does less for
+each check that reuses nothing, and no longer keeps the schema after every
+statement, which made memory grow with the statements. The answers are the
+same, with one addition: a DDL error says which statement it is in
+(`statement_index`, from 0; before, it was -1).
+
+Measured on one core of an Apple M-series processor, reusing nothing:
+
+| Check | v0.3.1 | v0.4.0 |
+|---|---|---|
+| A small query | 0.6 million steps | 0.04 million steps |
+| `ValidateDDL`: 50 tables of 5 columns, 1 index each | 18 million steps, 0.15 s | 13 million steps, 0.1 s |
+| `ValidateDDL`: 62 tables of 32 columns, 3 indexes each | 0.33 billion steps, 2.2 s | 0.21 billion steps, 1.5 s |
+| `ValidateDDL`: 62 tables of 102 columns, 3 indexes each | 0.91 billion steps, 4.5 s | 0.56 billion steps, 3.8 s |
+| `ValidateDDL`: 62 tables of 302 columns, 3 indexes each | 2.6 billion steps, 13 s | 1.6 billion steps, 10 s |
+| `ValidateDDL`: 250 tables of 32 columns, no index | 0.65 billion steps, 3.2 s | 0.40 billion steps, 2.5 s |
+| `ValidateDDL`: 100 tables of 1,002 columns, most memory in use | 1.7 GB | 135 MB |
+| `ValidateDDL`: 200 tables of 1,002 columns, most memory in use | out of memory (4 GB) | 220 MB |
+
+With a schema to reuse, a query on 50 small tables takes 0.16 million steps
+where it took 13 million, and DDL that was validated before about a hundred.
+
+The new export `SetSchemaCacheLimit` sets how many schemas are kept: 0 keeps
+none, and a negative number goes back to the default of 256. Use
+`Checker.SchemaCacheLimit` of go-spanner-analyzer and not the export.
+
+- `0002-add-facade.patch`: keeps the schemas, with the statements that built
+  them, and the types and built-in functions of the instance.
+- `0005-reduce-per-node-validation-work.patch`: less work for every node of
+  the schema, for every statement.
+- `0006-reuse-google-sql-functions.patch`: builds the built-in functions
+  once. That was most of the work of a small query.
+- `0007-resume-ddl-validation.patch`: validates DDL from a schema that is
+  kept, says which statement failed, and lets the schemas in between go.
 
 ### What v0.3.1 changes
 
